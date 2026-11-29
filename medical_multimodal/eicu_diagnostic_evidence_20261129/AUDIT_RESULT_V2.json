@@ -1,0 +1,105 @@
+{
+  "cohort": {
+    "source": "eICU Demo v2.0.1",
+    "eligible_unique_patients": 1841,
+    "unique_apache_descriptions_including_blank": 220,
+    "missing_apache_description": 139,
+    "unmapped_nonblank": 1207,
+    "candidate_patient_counts": {
+      "sepsis": 221,
+      "dka": 57,
+      "ami": 57,
+      "gi_bleeding": 86,
+      "chf": 74
+    },
+    "min_patients_per_class": 50,
+    "min_classes": 4,
+    "retained_classes": [
+      "sepsis",
+      "dka",
+      "ami",
+      "gi_bleeding",
+      "chf"
+    ],
+    "cohort_gate_passed": true,
+    "split_seed": 261129,
+    "split_counts": {
+      "train": {
+        "gi_bleeding": 52,
+        "chf": 44,
+        "dka": 34,
+        "ami": 34,
+        "sepsis": 133
+      },
+      "dev": {
+        "gi_bleeding": 13,
+        "dka": 8,
+        "sepsis": 33,
+        "chf": 11,
+        "ami": 9
+      },
+      "holdout": {
+        "sepsis": 55,
+        "ami": 14,
+        "dka": 15,
+        "chf": 19,
+        "gi_bleeding": 21
+      }
+    }
+  },
+  "evidence_audit": {
+    "train_n": 297,
+    "dev_n": 74,
+    "removed_rows": {
+      "lab_conflicting_revision": 9,
+      "history_diagnosis_rows_removed": 177
+    },
+    "train_metric_patient_coverage": {
+      "Heart rate": 288,
+      "Respiratory rate": 265,
+      "SpO2": 288,
+      "Cuff systolic BP": 288,
+      "Cuff diastolic BP": 288,
+      "WBC": 278,
+      "Hemoglobin": 278,
+      "Hematocrit": 284,
+      "Platelets": 271,
+      "Sodium": 288,
+      "Potassium": 284,
+      "Chloride": 282,
+      "Bicarbonate": 265,
+      "BUN": 288,
+      "Creatinine": 288,
+      "Glucose": 285,
+      "AST": 214,
+      "ALT": 213,
+      "Total bilirubin": 215,
+      "Albumin": 230,
+      "Lipase": 50,
+      "Bedside glucose": 158,
+      "Troponin T": 14,
+      "CK-MB": 55,
+      "Anion gap": 221,
+      "pH": 105,
+      "PaCO2": 106,
+      "PaO2": 106,
+      "Blood gas HCO3": 103,
+      "Lactate": 137,
+      "Troponin I": 105,
+      "Arterial systolic BP": 27,
+      "Arterial diastolic BP": 26,
+      "BNP": 44,
+      "Temperature": 20
+    },
+    "training_fold_macro_f1": [
+      0.6664740380296703,
+      0.6607630008525149,
+      0.6480769230769231,
+      0.7339540089540091,
+      0.6855757135945815
+    ],
+    "cv_macro_f1": 0.6789687369015398,
+    "dev_table_macro_f1": 0.6005012531328321,
+    "gate0_passed": true
+  }
+}
