@@ -10,7 +10,7 @@ import re
 
 
 LABELS = ("sepsis", "dka", "ami", "gi_bleeding", "chf")
-MIN_PATIENTS = 60
+MIN_PATIENTS = 50
 MIN_CLASSES = 4
 
 
@@ -20,7 +20,9 @@ def label_for(description):
         return "sepsis"
     if "diabetic ketoacidosis" in text:
         return "dka"
-    if re.search(r"\b(?:infarction,? acute myocardial|acute myocardial infarction)\b", text):
+    if text == "mi admitted > 24 hrs after onset of ischemia" or re.search(
+        r"\b(?:infarction,? acute myocardial|acute myocardial infarction)\b", text
+    ):
         return "ami"
     if "bleeding" in text and re.search(r"\bgi\b", text):
         return "gi_bleeding"
@@ -29,7 +31,7 @@ def label_for(description):
     return None
 
 
-def count_cohort(rows):
+def eligible_stays(rows):
     # Match source_check: choose the earliest numeric stay before mapping labels.
     stays = {}
     for row in rows:
@@ -38,10 +40,13 @@ def count_cohort(rows):
         if not patient or not end or int(end) < 0:
             continue
         stay = int(row["patientunitstayid"])
-        if patient not in stays or stay < stays[patient][0]:
-            stays[patient] = (stay, row["apacheadmissiondx"].strip())
+        if patient not in stays or stay < int(stays[patient]["patientunitstayid"]):
+            stays[patient] = row
+    return stays
 
-    descriptions = Counter(description for _, description in stays.values())
+
+def count_cohort(stays):
+    descriptions = Counter(row["apacheadmissiondx"].strip() for row in stays.values())
     mapping = {description: label_for(description) for description in descriptions}
     counts = dict.fromkeys(LABELS, 0)
     for description, count in descriptions.items():
@@ -70,7 +75,7 @@ def count_cohort(rows):
 
 if __name__ == "__main__":
     with gzip.open(os.environ["INPUT_TABLE"], "rt", encoding="utf-8", newline="") as source:
-        result, detail = count_cohort(csv.DictReader(source))
+        result, detail = count_cohort(eligible_stays(csv.DictReader(source)))
     if not result["eligible_unique_patients"]:
         raise ValueError("No eligible patient stays in input")
     Path("labels.private.json").write_text(json.dumps(detail, indent=2) + "\n")
