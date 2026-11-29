@@ -217,7 +217,7 @@ def test_panel(policy, bank, locked):
     concordance = {
         "predictions_match": sum(a["prediction"] == b["prediction"]
                                  for a, b in zip(current_frozen, archived_frozen)),
-        "request_sequences_match": sum(a["requests"] == b["requests"]
+        "request_sequences_match": sum(list(map(tuple, a["requests"])) == list(map(tuple, b["requests"]))
                                        for a, b in zip(current_frozen, archived_frozen)),
     }
     save("result.json", {**locked, "holdout": summary, "paired": comparisons,
