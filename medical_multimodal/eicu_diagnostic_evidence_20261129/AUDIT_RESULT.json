@@ -1,0 +1,22 @@
+{
+  "source": "eICU Demo v2.0.1",
+  "eligible_unique_patients": 1841,
+  "unique_apache_descriptions_including_blank": 220,
+  "missing_apache_description": 139,
+  "unmapped_nonblank": 1213,
+  "candidate_patient_counts": {
+    "sepsis": 221,
+    "dka": 57,
+    "ami": 51,
+    "gi_bleeding": 86,
+    "chf": 74
+  },
+  "min_patients_per_class": 60,
+  "min_classes": 4,
+  "retained_classes": [
+    "sepsis",
+    "gi_bleeding",
+    "chf"
+  ],
+  "cohort_gate_passed": false
+}
