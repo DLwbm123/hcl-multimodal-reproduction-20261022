@@ -24,25 +24,29 @@ def image_parts(task, examples, predictions):
     answers=predictions_by_id(predictions)
     if task=="coco_detection":
         counts=[_detection_match_counts(answers[e["task_id"]], e["answer"], e) for e in examples]
-        return [(2*matched,predicted+gold) for matched,predicted,gold in counts]
+        parts=[(2*matched,predicted+gold) for matched,predicted,gold in counts]
+        return parts,[answer_score(answers[e["task_id"]],e) for e in examples]
     if task=="coco_caption":
         gold={e["task_id"]:[{"caption":str(s)} for s in e["metadata"]["answers"] if str(s).strip()]
               for e in examples}
         predicted={key:[{"caption":_strip_answer_wrapper(str(value or ""))}]
                    for key,value in answers.items()}
         scores,_=_compute_coco_caption_metrics(_ptb_tokenize(gold),_ptb_tokenize(predicted))
-        scorers=[scores[k] for k in ("Bleu_4","METEOR","ROUGE_L","CIDEr")]
-        return [(mean(min(max(s[e["task_id"]],0.),1.) for s in scorers),1) for e in examples]
-    return [(answer_score(answers[e["task_id"]],e),1) for e in examples]
+        scorers=[scores[k] for k in ("Bleu_4","METEOR","ROUGE_L","CIDEr","SPICE") if k in scores]
+        parts=[(mean(min(max(s[e["task_id"]],0.),1.) for s in scorers if e["task_id"] in s),1)
+               for e in examples]
+        anchor_scores=[min(max(float(scores["CIDEr"].get(e["task_id"],0.)),0.),1.) for e in examples]
+        return parts,anchor_scores
+    scores=[answer_score(answers[e["task_id"]],e) for e in examples]
+    return [(score,1) for score in scores],scores
 
 
-def rows_for(task, cases, predictions, parts):
+def rows_for(cases, predictions, parts, anchor_scores):
     answers=predictions_by_id(predictions)
     rows=[]
-    for case,pair in zip(cases,parts,strict=True):
+    for case,pair,score in zip(cases,parts,anchor_scores,strict=True):
         answer=answers[case["task_id"]]
         fmt=answer_format_compliant(answer,case["answer"],example=case)
-        score=(pair[0] if task=="coco_caption" else answer_score(answer,case))
         rows.append({"parts":list(pair),"output":answer,"format":bool(fmt),
                      "correct":bool(fmt and score>=_correct_threshold(case))})
     return rows
@@ -91,11 +95,11 @@ def main():
                 else:
                     predictions=pipeline._predict(items,progress_label=f"test:{task}")
                     save(path,predictions)
-                parts=image_parts(task,items,predictions)
+                parts,anchor_scores=image_parts(task,items,predictions)
                 stock=metric(items,predictions)
                 assert task!="coco_caption" or stock["caption_metric_source"]=="pycocoevalcap"
                 assert abs(sum(n for n,_ in parts)/max(1,sum(d for _,d in parts))-stock["primary_score"])<1e-7
-                completed[task]=rows_for(task,items,predictions,parts)
+                completed[task]=rows_for(items,predictions,parts,anchor_scores)
                 assert sum(r["correct"] for r in completed[task])==stock["correct"]
                 print(f"Vision {mode} {task} {stock['primary_score']:.4f}",flush=True)
         assert pipeline._component_version_snapshot()==version and pipeline.memory.snapshot()==checkpoint["memory_snapshot"]
