@@ -69,7 +69,7 @@ def evaluate(policy, cases, guarded=False, all_evidence=False):
 
 
 def macro(labels, predictions):
-    return f1_score(labels, predictions, labels=LABELS, average="macro", zero_division=0)
+    return float(f1_score(labels, predictions, labels=LABELS, average="macro", zero_division=0))
 
 
 def summarize(rows):
