@@ -250,7 +250,9 @@ def replay_check(predictions, historical):
         a,b=predictions[current],historical[archived]
         assert len(a)==len(b)==124 and [r["label"] for r in a]==[r["label"] for r in b]
         report[current] = {"predictions_match":sum(x["prediction"]==y["prediction"] for x,y in zip(a,b)),
-                           "request_sequences_match":sum(x["requests"]==y["requests"] for x,y in zip(a,b))}
+                           "request_sequences_match":sum(
+                               list(map(tuple,x["requests"]))==list(map(tuple,y["requests"]))
+                               for x,y in zip(a,b))}
     return report
 
 
