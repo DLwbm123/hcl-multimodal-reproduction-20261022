@@ -1,0 +1,158 @@
+{
+  "tasks": [
+    "coco_detection",
+    "coco_caption",
+    "refcoco_grounding",
+    "vqav2"
+  ],
+  "matrix": [
+    [
+      0.4566929133858268,
+      null,
+      null,
+      null
+    ],
+    [
+      0.4566929133858268,
+      0.3483926467614271,
+      null,
+      null
+    ],
+    [
+      0.4566929133858268,
+      0.3483926467614271,
+      0.92,
+      null
+    ],
+    [
+      0.4566929133858268,
+      0.3483926467614271,
+      0.92,
+      0.68
+    ]
+  ],
+  "average": 0.6012713900368135,
+  "average_forgetting": 0.0,
+  "validation_floors": {
+    "coco_detection": 0.6666666666666666,
+    "coco_caption": 0.40842188210222535,
+    "refcoco_grounding": 0.8,
+    "vqav2": 0.6
+  },
+  "gate_rounds": 32,
+  "accepted": [],
+  "rejected_reason_counts": {
+    "no_behavior_change": 82,
+    "primary_score_delta_below_minimum": 96,
+    "format_compliance_below_minimum": 35,
+    "invalid_artifact": 14,
+    "invalid_candidate_evaluation": 14,
+    "zero_shot_floor_not_met": 14,
+    "correct_gain_below_minimum": 14
+  },
+  "enabled_harness_tasks": [],
+  "routes": {
+    "raw_default": 3725,
+    "memory_rejected_below_floor": 0,
+    "raw_direct": 200
+  },
+  "model_calls": {
+    "train": 225,
+    "optimization": 49,
+    "candidate": 506,
+    "test": 600,
+    "memory_gate": 90
+  },
+  "peak_allocated_mib": 17818.77880859375,
+  "seconds": 3143.8259065300226,
+  "gate_by_task": {
+    "coco_detection": {
+      "counts": {
+        "rounds": 8,
+        "candidates": 24,
+        "valid": 21,
+        "invalid": 3,
+        "tied_current": 21,
+        "below_current": 0,
+        "above_current": 0,
+        "below_raw_floor": 0,
+        "accepted": 0,
+        "above_current_failed_format": 0,
+        "above_current_failed_anchor": 0
+      },
+      "best_valid_score": 0.6666666666666666
+    },
+    "coco_caption": {
+      "counts": {
+        "rounds": 8,
+        "candidates": 24,
+        "valid": 19,
+        "invalid": 5,
+        "tied_current": 19,
+        "below_current": 0,
+        "above_current": 0,
+        "below_raw_floor": 0,
+        "accepted": 0,
+        "above_current_failed_format": 0,
+        "above_current_failed_anchor": 0
+      },
+      "best_valid_score": 0.40842188210222535
+    },
+    "refcoco_grounding": {
+      "counts": {
+        "rounds": 8,
+        "candidates": 24,
+        "valid": 22,
+        "invalid": 2,
+        "tied_current": 22,
+        "below_current": 0,
+        "above_current": 0,
+        "below_raw_floor": 0,
+        "accepted": 0,
+        "above_current_failed_format": 0,
+        "above_current_failed_anchor": 0
+      },
+      "best_valid_score": 0.8
+    },
+    "vqav2": {
+      "counts": {
+        "rounds": 8,
+        "candidates": 24,
+        "valid": 20,
+        "invalid": 4,
+        "tied_current": 20,
+        "below_current": 0,
+        "above_current": 0,
+        "below_raw_floor": 0,
+        "accepted": 0,
+        "above_current_failed_format": 0,
+        "above_current_failed_anchor": 0
+      },
+      "best_valid_score": 0.6
+    }
+  },
+  "comparison": {
+    "coco_detection": {
+      "raw_test": 0.4566929133858268,
+      "full_test": 0.4566929133858268,
+      "enabled": false
+    },
+    "coco_caption": {
+      "raw_test": 0.3483926467614271,
+      "full_test": 0.3483926467614271,
+      "enabled": false
+    },
+    "refcoco_grounding": {
+      "raw_test": 0.92,
+      "full_test": 0.92,
+      "enabled": false
+    },
+    "vqav2": {
+      "raw_test": 0.68,
+      "full_test": 0.68,
+      "enabled": false
+    }
+  },
+  "raw_average": 0.6012713900368135,
+  "completed_exit_code": 0
+}
