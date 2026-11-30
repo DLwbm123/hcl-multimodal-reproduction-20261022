@@ -1,0 +1,4367 @@
+{
+  "diagnosis": {
+    "post_hoc": true,
+    "development": {
+      "frozen": {
+        "n": 74,
+        "macro_f1": 0.12190476190476192,
+        "accuracy": 0.43243243243243246,
+        "confusion_matrix_label_order": [
+          "sepsis",
+          "dka",
+          "ami",
+          "gi_bleeding",
+          "chf"
+        ],
+        "confusion_matrix": [
+          [
+            32,
+            0,
+            1,
+            0,
+            0
+          ],
+          [
+            8,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            9,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            13,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            10,
+            1,
+            0,
+            0,
+            0
+          ]
+        ],
+        "recall_by_label": {
+          "sepsis": 0.9696969696969697,
+          "dka": 0.0,
+          "ami": 0.0,
+          "gi_bleeding": 0.0,
+          "chf": 0.0
+        },
+        "prediction_counts": {
+          "sepsis": 72,
+          "dka": 1,
+          "ami": 1
+        },
+        "mean_requests": 4.95945945945946,
+        "no_request_rate": 0,
+        "guard_compliance": 1,
+        "guard_triggers": 16,
+        "requests_by_label": {
+          "sepsis": {
+            "history": 33,
+            "vitals": 32,
+            "cbc": 32,
+            "chemistry": 22,
+            "blood_gas": 32,
+            "cardiac_markers": 10,
+            "exam": 1
+          },
+          "dka": {
+            "history": 8,
+            "cbc": 8,
+            "chemistry": 6,
+            "blood_gas": 8,
+            "vitals": 8,
+            "cardiac_markers": 2
+          },
+          "ami": {
+            "history": 9,
+            "vitals": 9,
+            "cbc": 9,
+            "chemistry": 8,
+            "blood_gas": 9,
+            "cardiac_markers": 1
+          },
+          "gi_bleeding": {
+            "history": 13,
+            "cbc": 13,
+            "chemistry": 11,
+            "blood_gas": 13,
+            "vitals": 13,
+            "cardiac_markers": 2
+          },
+          "chf": {
+            "history": 11,
+            "vitals": 10,
+            "cbc": 11,
+            "chemistry": 10,
+            "blood_gas": 11,
+            "cardiac_markers": 2
+          }
+        },
+        "requests_by_position": {
+          "sepsis": {
+            "1": {
+              "history": 33
+            },
+            "2": {
+              "vitals": 30,
+              "cbc": 1,
+              "exam": 1,
+              "cardiac_markers": 1
+            },
+            "3": {
+              "cbc": 12,
+              "blood_gas": 19,
+              "vitals": 1
+            },
+            "4": {
+              "chemistry": 9,
+              "cardiac_markers": 7,
+              "cbc": 12,
+              "blood_gas": 4
+            },
+            "5": {
+              "blood_gas": 9,
+              "cbc": 7,
+              "chemistry": 13,
+              "vitals": 1,
+              "cardiac_markers": 2
+            }
+          },
+          "dka": {
+            "1": {
+              "history": 8
+            },
+            "2": {
+              "cbc": 2,
+              "cardiac_markers": 1,
+              "vitals": 5
+            },
+            "3": {
+              "chemistry": 2,
+              "blood_gas": 4,
+              "cbc": 2
+            },
+            "4": {
+              "blood_gas": 2,
+              "vitals": 1,
+              "cbc": 2,
+              "cardiac_markers": 1,
+              "chemistry": 2
+            },
+            "5": {
+              "vitals": 2,
+              "cbc": 2,
+              "chemistry": 2,
+              "blood_gas": 2
+            }
+          },
+          "ami": {
+            "1": {
+              "history": 9
+            },
+            "2": {
+              "vitals": 9
+            },
+            "3": {
+              "cbc": 8,
+              "blood_gas": 1
+            },
+            "4": {
+              "chemistry": 8,
+              "cardiac_markers": 1
+            },
+            "5": {
+              "blood_gas": 8,
+              "cbc": 1
+            }
+          },
+          "gi_bleeding": {
+            "1": {
+              "history": 13
+            },
+            "2": {
+              "cbc": 2,
+              "vitals": 11
+            },
+            "3": {
+              "chemistry": 2,
+              "blood_gas": 4,
+              "cbc": 7
+            },
+            "4": {
+              "blood_gas": 2,
+              "cbc": 2,
+              "cardiac_markers": 2,
+              "chemistry": 7
+            },
+            "5": {
+              "vitals": 2,
+              "chemistry": 2,
+              "cbc": 2,
+              "blood_gas": 7
+            }
+          },
+          "chf": {
+            "1": {
+              "history": 11
+            },
+            "2": {
+              "vitals": 10,
+              "cbc": 1
+            },
+            "3": {
+              "cbc": 10,
+              "chemistry": 1
+            },
+            "4": {
+              "chemistry": 9,
+              "blood_gas": 2
+            },
+            "5": {
+              "blood_gas": 9,
+              "cardiac_markers": 2
+            }
+          }
+        }
+      },
+      "H1_bias": [
+        0.0,
+        1.5,
+        2.5,
+        3.5,
+        0.0
+      ],
+      "Harness_bias": [
+        0.0,
+        1.5,
+        2.5,
+        3.5,
+        0.0
+      ],
+      "H1_history": [
+        {
+          "round": 1,
+          "coordinate": "dka",
+          "bias": [
+            0.0,
+            1.5,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "macro_f1": 0.1969991173874669
+        },
+        {
+          "round": 1,
+          "coordinate": "ami",
+          "bias": [
+            0.0,
+            1.5,
+            2.5,
+            0.0,
+            0.0
+          ],
+          "macro_f1": 0.21731490159325212
+        },
+        {
+          "round": 1,
+          "coordinate": "gi_bleeding",
+          "bias": [
+            0.0,
+            1.5,
+            2.5,
+            3.5,
+            0.0
+          ],
+          "macro_f1": 0.30606060606060603
+        },
+        {
+          "round": 1,
+          "coordinate": "chf",
+          "bias": [
+            0.0,
+            1.5,
+            2.5,
+            3.5,
+            0.0
+          ],
+          "macro_f1": 0.30606060606060603
+        },
+        {
+          "round": 2,
+          "coordinate": "dka",
+          "bias": [
+            0.0,
+            1.5,
+            2.5,
+            3.5,
+            0.0
+          ],
+          "macro_f1": 0.30606060606060603
+        },
+        {
+          "round": 2,
+          "coordinate": "ami",
+          "bias": [
+            0.0,
+            1.5,
+            2.5,
+            3.5,
+            0.0
+          ],
+          "macro_f1": 0.30606060606060603
+        },
+        {
+          "round": 2,
+          "coordinate": "gi_bleeding",
+          "bias": [
+            0.0,
+            1.5,
+            2.5,
+            3.5,
+            0.0
+          ],
+          "macro_f1": 0.30606060606060603
+        },
+        {
+          "round": 2,
+          "coordinate": "chf",
+          "bias": [
+            0.0,
+            1.5,
+            2.5,
+            3.5,
+            0.0
+          ],
+          "macro_f1": 0.30606060606060603
+        },
+        {
+          "round": 3,
+          "coordinate": "dka",
+          "bias": [
+            0.0,
+            1.5,
+            2.5,
+            3.5,
+            0.0
+          ],
+          "macro_f1": 0.30606060606060603
+        },
+        {
+          "round": 3,
+          "coordinate": "ami",
+          "bias": [
+            0.0,
+            1.5,
+            2.5,
+            3.5,
+            0.0
+          ],
+          "macro_f1": 0.30606060606060603
+        },
+        {
+          "round": 3,
+          "coordinate": "gi_bleeding",
+          "bias": [
+            0.0,
+            1.5,
+            2.5,
+            3.5,
+            0.0
+          ],
+          "macro_f1": 0.30606060606060603
+        },
+        {
+          "round": 3,
+          "coordinate": "chf",
+          "bias": [
+            0.0,
+            1.5,
+            2.5,
+            3.5,
+            0.0
+          ],
+          "macro_f1": 0.30606060606060603
+        }
+      ],
+      "gates": [
+        {
+          "component": "H1",
+          "metrics": {
+            "n": 74,
+            "macro_f1": 0.30606060606060603,
+            "accuracy": 0.4594594594594595,
+            "confusion_matrix_label_order": [
+              "sepsis",
+              "dka",
+              "ami",
+              "gi_bleeding",
+              "chf"
+            ],
+            "confusion_matrix": [
+              [
+                25,
+                0,
+                4,
+                4,
+                0
+              ],
+              [
+                6,
+                2,
+                0,
+                0,
+                0
+              ],
+              [
+                4,
+                0,
+                1,
+                4,
+                0
+              ],
+              [
+                7,
+                0,
+                0,
+                6,
+                0
+              ],
+              [
+                9,
+                1,
+                0,
+                1,
+                0
+              ]
+            ],
+            "recall_by_label": {
+              "sepsis": 0.7575757575757576,
+              "dka": 0.25,
+              "ami": 0.1111111111111111,
+              "gi_bleeding": 0.46153846153846156,
+              "chf": 0.0
+            },
+            "prediction_counts": {
+              "sepsis": 51,
+              "dka": 3,
+              "ami": 5,
+              "gi_bleeding": 15
+            },
+            "mean_requests": 4.918918918918919,
+            "no_request_rate": 0,
+            "guard_compliance": 1,
+            "guard_triggers": 13,
+            "requests_by_label": {
+              "sepsis": {
+                "history": 33,
+                "vitals": 32,
+                "cbc": 31,
+                "chemistry": 20,
+                "blood_gas": 32,
+                "cardiac_markers": 12,
+                "exam": 1
+              },
+              "dka": {
+                "history": 8,
+                "cbc": 8,
+                "chemistry": 6,
+                "blood_gas": 8,
+                "cardiac_markers": 2,
+                "vitals": 6
+              },
+              "ami": {
+                "history": 9,
+                "vitals": 9,
+                "cbc": 9,
+                "chemistry": 8,
+                "blood_gas": 9,
+                "cardiac_markers": 1
+              },
+              "gi_bleeding": {
+                "history": 13,
+                "cbc": 13,
+                "chemistry": 11,
+                "blood_gas": 13,
+                "vitals": 13,
+                "cardiac_markers": 2
+              },
+              "chf": {
+                "history": 11,
+                "vitals": 10,
+                "cbc": 11,
+                "chemistry": 10,
+                "blood_gas": 11,
+                "cardiac_markers": 2
+              }
+            },
+            "requests_by_position": {
+              "sepsis": {
+                "1": {
+                  "history": 33
+                },
+                "2": {
+                  "vitals": 29,
+                  "cardiac_markers": 2,
+                  "cbc": 1,
+                  "exam": 1
+                },
+                "3": {
+                  "cbc": 11,
+                  "blood_gas": 19,
+                  "vitals": 2
+                },
+                "4": {
+                  "chemistry": 8,
+                  "cardiac_markers": 8,
+                  "cbc": 11,
+                  "blood_gas": 5
+                },
+                "5": {
+                  "blood_gas": 8,
+                  "chemistry": 12,
+                  "cbc": 8,
+                  "vitals": 1,
+                  "cardiac_markers": 2
+                }
+              },
+              "dka": {
+                "1": {
+                  "history": 8
+                },
+                "2": {
+                  "cbc": 2,
+                  "cardiac_markers": 1,
+                  "vitals": 5
+                },
+                "3": {
+                  "chemistry": 2,
+                  "blood_gas": 4,
+                  "cbc": 2
+                },
+                "4": {
+                  "blood_gas": 2,
+                  "vitals": 1,
+                  "cbc": 2,
+                  "cardiac_markers": 1,
+                  "chemistry": 2
+                },
+                "5": {
+                  "cbc": 2,
+                  "chemistry": 2,
+                  "blood_gas": 2
+                }
+              },
+              "ami": {
+                "1": {
+                  "history": 9
+                },
+                "2": {
+                  "vitals": 9
+                },
+                "3": {
+                  "cbc": 8,
+                  "blood_gas": 1
+                },
+                "4": {
+                  "chemistry": 8,
+                  "cardiac_markers": 1
+                },
+                "5": {
+                  "blood_gas": 8,
+                  "cbc": 1
+                }
+              },
+              "gi_bleeding": {
+                "1": {
+                  "history": 13
+                },
+                "2": {
+                  "cbc": 2,
+                  "vitals": 11
+                },
+                "3": {
+                  "chemistry": 2,
+                  "blood_gas": 4,
+                  "cbc": 7
+                },
+                "4": {
+                  "blood_gas": 2,
+                  "cbc": 2,
+                  "cardiac_markers": 2,
+                  "chemistry": 7
+                },
+                "5": {
+                  "vitals": 2,
+                  "chemistry": 2,
+                  "cbc": 2,
+                  "blood_gas": 7
+                }
+              },
+              "chf": {
+                "1": {
+                  "history": 11
+                },
+                "2": {
+                  "vitals": 10,
+                  "cbc": 1
+                },
+                "3": {
+                  "cbc": 10,
+                  "chemistry": 1
+                },
+                "4": {
+                  "chemistry": 9,
+                  "blood_gas": 2
+                },
+                "5": {
+                  "blood_gas": 9,
+                  "cardiac_markers": 2
+                }
+              }
+            }
+          },
+          "accepted": true
+        },
+        {
+          "component": "H2",
+          "metrics": {
+            "n": 74,
+            "macro_f1": 0.11139971139971139,
+            "accuracy": 0.17567567567567569,
+            "confusion_matrix_label_order": [
+              "sepsis",
+              "dka",
+              "ami",
+              "gi_bleeding",
+              "chf"
+            ],
+            "confusion_matrix": [
+              [
+                0,
+                0,
+                28,
+                5,
+                0
+              ],
+              [
+                0,
+                0,
+                6,
+                2,
+                0
+              ],
+              [
+                0,
+                0,
+                8,
+                1,
+                0
+              ],
+              [
+                0,
+                0,
+                8,
+                5,
+                0
+              ],
+              [
+                0,
+                0,
+                4,
+                7,
+                0
+              ]
+            ],
+            "recall_by_label": {
+              "sepsis": 0.0,
+              "dka": 0.0,
+              "ami": 0.8888888888888888,
+              "gi_bleeding": 0.38461538461538464,
+              "chf": 0.0
+            },
+            "prediction_counts": {
+              "gi_bleeding": 20,
+              "ami": 54
+            },
+            "mean_requests": 1.1891891891891893,
+            "no_request_rate": 0,
+            "guard_compliance": 1,
+            "guard_triggers": 74,
+            "requests_by_label": {
+              "sepsis": {
+                "cardiac_markers": 28,
+                "cbc": 5,
+                "chemistry": 1,
+                "blood_gas": 1
+              },
+              "dka": {
+                "cardiac_markers": 6,
+                "cbc": 2
+              },
+              "ami": {
+                "cbc": 1,
+                "chemistry": 1,
+                "cardiac_markers": 8
+              },
+              "gi_bleeding": {
+                "cbc": 5,
+                "cardiac_markers": 8,
+                "chemistry": 2,
+                "blood_gas": 1
+              },
+              "chf": {
+                "cbc": 7,
+                "cardiac_markers": 6,
+                "chemistry": 3,
+                "blood_gas": 3
+              }
+            },
+            "requests_by_position": {
+              "sepsis": {
+                "1": {
+                  "cardiac_markers": 28,
+                  "cbc": 5
+                },
+                "2": {
+                  "chemistry": 1
+                },
+                "3": {
+                  "blood_gas": 1
+                },
+                "4": {}
+              },
+              "dka": {
+                "1": {
+                  "cardiac_markers": 6,
+                  "cbc": 2
+                },
+                "2": {},
+                "3": {},
+                "4": {}
+              },
+              "ami": {
+                "1": {
+                  "cbc": 1,
+                  "cardiac_markers": 8
+                },
+                "2": {
+                  "chemistry": 1
+                },
+                "3": {},
+                "4": {}
+              },
+              "gi_bleeding": {
+                "1": {
+                  "cbc": 5,
+                  "cardiac_markers": 8
+                },
+                "2": {
+                  "chemistry": 2
+                },
+                "3": {
+                  "blood_gas": 1
+                },
+                "4": {}
+              },
+              "chf": {
+                "1": {
+                  "cbc": 7,
+                  "cardiac_markers": 4
+                },
+                "2": {
+                  "chemistry": 3
+                },
+                "3": {
+                  "blood_gas": 3
+                },
+                "4": {
+                  "cardiac_markers": 2
+                }
+              }
+            }
+          },
+          "accepted": false,
+          "demonstration_tokens": 1299
+        },
+        {
+          "component": "H3",
+          "accepted": false,
+          "available_training_failures": {
+            "sepsis": 36,
+            "dka": 22,
+            "ami": 25,
+            "gi_bleeding": 35,
+            "chf": 44
+          },
+          "candidates": [
+            {
+              "id": 1,
+              "words": 196,
+              "valid": false
+            },
+            {
+              "id": 2,
+              "words": 223,
+              "valid": false
+            },
+            {
+              "id": 3,
+              "words": 203,
+              "valid": false
+            }
+          ],
+          "selected": null
+        }
+      ],
+      "selected_harness_dev": {
+        "n": 74,
+        "macro_f1": 0.30606060606060603,
+        "accuracy": 0.4594594594594595,
+        "confusion_matrix_label_order": [
+          "sepsis",
+          "dka",
+          "ami",
+          "gi_bleeding",
+          "chf"
+        ],
+        "confusion_matrix": [
+          [
+            25,
+            0,
+            4,
+            4,
+            0
+          ],
+          [
+            6,
+            2,
+            0,
+            0,
+            0
+          ],
+          [
+            4,
+            0,
+            1,
+            4,
+            0
+          ],
+          [
+            7,
+            0,
+            0,
+            6,
+            0
+          ],
+          [
+            9,
+            1,
+            0,
+            1,
+            0
+          ]
+        ],
+        "recall_by_label": {
+          "sepsis": 0.7575757575757576,
+          "dka": 0.25,
+          "ami": 0.1111111111111111,
+          "gi_bleeding": 0.46153846153846156,
+          "chf": 0.0
+        },
+        "prediction_counts": {
+          "sepsis": 51,
+          "dka": 3,
+          "ami": 5,
+          "gi_bleeding": 15
+        },
+        "mean_requests": 4.918918918918919,
+        "no_request_rate": 0,
+        "guard_compliance": 1,
+        "guard_triggers": 13,
+        "requests_by_label": {
+          "sepsis": {
+            "history": 33,
+            "vitals": 32,
+            "cbc": 31,
+            "chemistry": 20,
+            "blood_gas": 32,
+            "cardiac_markers": 12,
+            "exam": 1
+          },
+          "dka": {
+            "history": 8,
+            "cbc": 8,
+            "chemistry": 6,
+            "blood_gas": 8,
+            "cardiac_markers": 2,
+            "vitals": 6
+          },
+          "ami": {
+            "history": 9,
+            "vitals": 9,
+            "cbc": 9,
+            "chemistry": 8,
+            "blood_gas": 9,
+            "cardiac_markers": 1
+          },
+          "gi_bleeding": {
+            "history": 13,
+            "cbc": 13,
+            "chemistry": 11,
+            "blood_gas": 13,
+            "vitals": 13,
+            "cardiac_markers": 2
+          },
+          "chf": {
+            "history": 11,
+            "vitals": 10,
+            "cbc": 11,
+            "chemistry": 10,
+            "blood_gas": 11,
+            "cardiac_markers": 2
+          }
+        },
+        "requests_by_position": {
+          "sepsis": {
+            "1": {
+              "history": 33
+            },
+            "2": {
+              "vitals": 29,
+              "cardiac_markers": 2,
+              "cbc": 1,
+              "exam": 1
+            },
+            "3": {
+              "cbc": 11,
+              "blood_gas": 19,
+              "vitals": 2
+            },
+            "4": {
+              "chemistry": 8,
+              "cardiac_markers": 8,
+              "cbc": 11,
+              "blood_gas": 5
+            },
+            "5": {
+              "blood_gas": 8,
+              "chemistry": 12,
+              "cbc": 8,
+              "vitals": 1,
+              "cardiac_markers": 2
+            }
+          },
+          "dka": {
+            "1": {
+              "history": 8
+            },
+            "2": {
+              "cbc": 2,
+              "cardiac_markers": 1,
+              "vitals": 5
+            },
+            "3": {
+              "chemistry": 2,
+              "blood_gas": 4,
+              "cbc": 2
+            },
+            "4": {
+              "blood_gas": 2,
+              "vitals": 1,
+              "cbc": 2,
+              "cardiac_markers": 1,
+              "chemistry": 2
+            },
+            "5": {
+              "cbc": 2,
+              "chemistry": 2,
+              "blood_gas": 2
+            }
+          },
+          "ami": {
+            "1": {
+              "history": 9
+            },
+            "2": {
+              "vitals": 9
+            },
+            "3": {
+              "cbc": 8,
+              "blood_gas": 1
+            },
+            "4": {
+              "chemistry": 8,
+              "cardiac_markers": 1
+            },
+            "5": {
+              "blood_gas": 8,
+              "cbc": 1
+            }
+          },
+          "gi_bleeding": {
+            "1": {
+              "history": 13
+            },
+            "2": {
+              "cbc": 2,
+              "vitals": 11
+            },
+            "3": {
+              "chemistry": 2,
+              "blood_gas": 4,
+              "cbc": 7
+            },
+            "4": {
+              "blood_gas": 2,
+              "cbc": 2,
+              "cardiac_markers": 2,
+              "chemistry": 7
+            },
+            "5": {
+              "vitals": 2,
+              "chemistry": 2,
+              "cbc": 2,
+              "blood_gas": 7
+            }
+          },
+          "chf": {
+            "1": {
+              "history": 11
+            },
+            "2": {
+              "vitals": 10,
+              "cbc": 1
+            },
+            "3": {
+              "cbc": 10,
+              "chemistry": 1
+            },
+            "4": {
+              "chemistry": 9,
+              "blood_gas": 2
+            },
+            "5": {
+              "blood_gas": 9,
+              "cardiac_markers": 2
+            }
+          }
+        }
+      }
+    },
+    "R1": {
+      "bias": [
+        0.0,
+        -0.5,
+        -2.0,
+        0.0,
+        0.5
+      ],
+      "dev": {
+        "n": 74,
+        "macro_f1": 0.43893432418974215,
+        "accuracy": 0.40540540540540543,
+        "confusion_matrix_label_order": [
+          "sepsis",
+          "dka",
+          "ami",
+          "gi_bleeding",
+          "chf"
+        ],
+        "confusion_matrix": [
+          [
+            6,
+            4,
+            0,
+            8,
+            15
+          ],
+          [
+            0,
+            6,
+            0,
+            1,
+            1
+          ],
+          [
+            0,
+            0,
+            5,
+            2,
+            2
+          ],
+          [
+            0,
+            3,
+            0,
+            7,
+            3
+          ],
+          [
+            0,
+            1,
+            3,
+            1,
+            6
+          ]
+        ],
+        "recall_by_label": {
+          "sepsis": 0.18181818181818182,
+          "dka": 0.75,
+          "ami": 0.5555555555555556,
+          "gi_bleeding": 0.5384615384615384,
+          "chf": 0.5454545454545454
+        },
+        "prediction_counts": {
+          "dka": 14,
+          "gi_bleeding": 19,
+          "chf": 27,
+          "ami": 8,
+          "sepsis": 6
+        },
+        "mean_requests": 3.7432432432432434,
+        "no_request_rate": 0,
+        "guard_compliance": 1,
+        "guard_triggers": 25,
+        "requests_by_label": {
+          "sepsis": {
+            "history": 33,
+            "cardiac_markers": 33,
+            "vitals": 17,
+            "blood_gas": 19,
+            "cbc": 17,
+            "chemistry": 5
+          },
+          "dka": {
+            "history": 8,
+            "chemistry": 6,
+            "blood_gas": 7,
+            "cardiac_markers": 8,
+            "vitals": 5,
+            "cbc": 2
+          },
+          "ami": {
+            "history": 9,
+            "cardiac_markers": 9,
+            "vitals": 4,
+            "cbc": 2,
+            "blood_gas": 1
+          },
+          "gi_bleeding": {
+            "history": 13,
+            "cbc": 10,
+            "chemistry": 6,
+            "blood_gas": 10,
+            "cardiac_markers": 12,
+            "vitals": 7
+          },
+          "chf": {
+            "history": 11,
+            "cardiac_markers": 10,
+            "cbc": 4,
+            "chemistry": 2,
+            "blood_gas": 4,
+            "vitals": 3
+          }
+        },
+        "requests_by_position": {
+          "sepsis": {
+            "1": {
+              "history": 33
+            },
+            "2": {
+              "cardiac_markers": 29,
+              "vitals": 2,
+              "cbc": 2
+            },
+            "3": {
+              "vitals": 8,
+              "chemistry": 3,
+              "cardiac_markers": 4,
+              "cbc": 3,
+              "blood_gas": 3
+            },
+            "4": {
+              "blood_gas": 10,
+              "cbc": 5,
+              "vitals": 3,
+              "chemistry": 1
+            },
+            "5": {
+              "cbc": 7,
+              "blood_gas": 6,
+              "vitals": 4,
+              "chemistry": 1
+            }
+          },
+          "dka": {
+            "1": {
+              "history": 8
+            },
+            "2": {
+              "chemistry": 1,
+              "cardiac_markers": 6,
+              "cbc": 1
+            },
+            "3": {
+              "blood_gas": 1,
+              "chemistry": 5,
+              "cbc": 1
+            },
+            "4": {
+              "cardiac_markers": 1,
+              "blood_gas": 5,
+              "vitals": 1
+            },
+            "5": {
+              "vitals": 4,
+              "cardiac_markers": 1,
+              "blood_gas": 1
+            }
+          },
+          "ami": {
+            "1": {
+              "history": 9
+            },
+            "2": {
+              "cardiac_markers": 5,
+              "vitals": 4
+            },
+            "3": {
+              "cardiac_markers": 4
+            },
+            "4": {
+              "cbc": 2
+            },
+            "5": {
+              "blood_gas": 1
+            }
+          },
+          "gi_bleeding": {
+            "1": {
+              "history": 11,
+              "cardiac_markers": 2
+            },
+            "2": {
+              "cbc": 2,
+              "cardiac_markers": 8,
+              "history": 2,
+              "vitals": 1
+            },
+            "3": {
+              "chemistry": 2,
+              "cbc": 2,
+              "blood_gas": 2,
+              "vitals": 5,
+              "cardiac_markers": 1
+            },
+            "4": {
+              "blood_gas": 6,
+              "chemistry": 1,
+              "cbc": 4
+            },
+            "5": {
+              "chemistry": 3,
+              "cbc": 2,
+              "cardiac_markers": 1,
+              "blood_gas": 2,
+              "vitals": 1
+            }
+          },
+          "chf": {
+            "1": {
+              "history": 11
+            },
+            "2": {
+              "cardiac_markers": 10,
+              "cbc": 1
+            },
+            "3": {
+              "chemistry": 1,
+              "vitals": 2,
+              "cbc": 1,
+              "blood_gas": 1
+            },
+            "4": {
+              "blood_gas": 2,
+              "cbc": 2
+            },
+            "5": {
+              "blood_gas": 1,
+              "chemistry": 1,
+              "vitals": 1
+            }
+          }
+        }
+      },
+      "history": [
+        {
+          "round": 1,
+          "coordinate": "dka",
+          "bias": [
+            0.0,
+            -1.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "macro_f1": 0.411252527890898
+        },
+        {
+          "round": 1,
+          "coordinate": "ami",
+          "bias": [
+            0.0,
+            -1.0,
+            -3.0,
+            0.0,
+            0.0
+          ],
+          "macro_f1": 0.42297538179891114
+        },
+        {
+          "round": 1,
+          "coordinate": "gi_bleeding",
+          "bias": [
+            0.0,
+            -1.0,
+            -3.0,
+            0.0,
+            0.0
+          ],
+          "macro_f1": 0.42297538179891114
+        },
+        {
+          "round": 1,
+          "coordinate": "chf",
+          "bias": [
+            0.0,
+            -1.0,
+            -3.0,
+            0.0,
+            0.5
+          ],
+          "macro_f1": 0.42368298368298374
+        },
+        {
+          "round": 2,
+          "coordinate": "dka",
+          "bias": [
+            0.0,
+            -0.5,
+            -3.0,
+            0.0,
+            0.5
+          ],
+          "macro_f1": 0.42368298368298374
+        },
+        {
+          "round": 2,
+          "coordinate": "ami",
+          "bias": [
+            0.0,
+            -0.5,
+            -2.0,
+            0.0,
+            0.5
+          ],
+          "macro_f1": 0.43893432418974215
+        },
+        {
+          "round": 2,
+          "coordinate": "gi_bleeding",
+          "bias": [
+            0.0,
+            -0.5,
+            -2.0,
+            0.0,
+            0.5
+          ],
+          "macro_f1": 0.43893432418974215
+        },
+        {
+          "round": 2,
+          "coordinate": "chf",
+          "bias": [
+            0.0,
+            -0.5,
+            -2.0,
+            0.0,
+            0.5
+          ],
+          "macro_f1": 0.43893432418974215
+        },
+        {
+          "round": 3,
+          "coordinate": "dka",
+          "bias": [
+            0.0,
+            -0.5,
+            -2.0,
+            0.0,
+            0.5
+          ],
+          "macro_f1": 0.43893432418974215
+        },
+        {
+          "round": 3,
+          "coordinate": "ami",
+          "bias": [
+            0.0,
+            -0.5,
+            -2.0,
+            0.0,
+            0.5
+          ],
+          "macro_f1": 0.43893432418974215
+        },
+        {
+          "round": 3,
+          "coordinate": "gi_bleeding",
+          "bias": [
+            0.0,
+            -0.5,
+            -2.0,
+            0.0,
+            0.5
+          ],
+          "macro_f1": 0.43893432418974215
+        },
+        {
+          "round": 3,
+          "coordinate": "chf",
+          "bias": [
+            0.0,
+            -0.5,
+            -2.0,
+            0.0,
+            0.5
+          ],
+          "macro_f1": 0.43893432418974215
+        }
+      ]
+    },
+    "holdout": {
+      "frozen_plain": {
+        "n": 124,
+        "macro_f1": 0.19081944916695,
+        "accuracy": 0.4435483870967742,
+        "confusion_matrix_label_order": [
+          "sepsis",
+          "dka",
+          "ami",
+          "gi_bleeding",
+          "chf"
+        ],
+        "confusion_matrix": [
+          [
+            52,
+            1,
+            1,
+            1,
+            0
+          ],
+          [
+            14,
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            12,
+            0,
+            2,
+            0,
+            0
+          ],
+          [
+            21,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            19,
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        "recall_by_label": {
+          "sepsis": 0.9454545454545454,
+          "dka": 0.06666666666666667,
+          "ami": 0.14285714285714285,
+          "gi_bleeding": 0.0,
+          "chf": 0.0
+        },
+        "prediction_counts": {
+          "sepsis": 118,
+          "dka": 2,
+          "ami": 3,
+          "gi_bleeding": 1
+        },
+        "mean_requests": 4.451612903225806,
+        "no_request_rate": 0,
+        "guard_compliance": 0.7258064516129032,
+        "guard_triggers": 0,
+        "requests_by_label": {
+          "sepsis": {
+            "history": 55,
+            "vitals": 46,
+            "blood_gas": 50,
+            "cbc": 43,
+            "chemistry": 36,
+            "cardiac_markers": 9
+          },
+          "dka": {
+            "history": 15,
+            "cbc": 15,
+            "chemistry": 13,
+            "blood_gas": 15,
+            "cardiac_markers": 6,
+            "vitals": 4
+          },
+          "ami": {
+            "history": 14,
+            "cbc": 11,
+            "chemistry": 10,
+            "blood_gas": 11,
+            "cardiac_markers": 4,
+            "vitals": 9
+          },
+          "gi_bleeding": {
+            "history": 21,
+            "vitals": 18,
+            "blood_gas": 19,
+            "cbc": 19,
+            "chemistry": 16,
+            "cardiac_markers": 3,
+            "exam": 1
+          },
+          "chf": {
+            "history": 19,
+            "vitals": 18,
+            "cbc": 17,
+            "blood_gas": 17,
+            "cardiac_markers": 6,
+            "chemistry": 11,
+            "exam": 1
+          }
+        },
+        "requests_by_position": {
+          "sepsis": {
+            "1": {
+              "history": 55
+            },
+            "2": {
+              "vitals": 46,
+              "cbc": 4,
+              "cardiac_markers": 1
+            },
+            "3": {
+              "blood_gas": 22,
+              "cbc": 26,
+              "chemistry": 2
+            },
+            "4": {
+              "cbc": 8,
+              "blood_gas": 8,
+              "chemistry": 21,
+              "cardiac_markers": 5
+            },
+            "5": {
+              "chemistry": 13,
+              "blood_gas": 20,
+              "cbc": 5,
+              "cardiac_markers": 3
+            }
+          },
+          "dka": {
+            "1": {
+              "history": 15
+            },
+            "2": {
+              "cbc": 11,
+              "vitals": 4
+            },
+            "3": {
+              "chemistry": 10,
+              "cbc": 2,
+              "blood_gas": 3
+            },
+            "4": {
+              "blood_gas": 12,
+              "cardiac_markers": 2,
+              "chemistry": 1
+            },
+            "5": {
+              "cardiac_markers": 4,
+              "chemistry": 2,
+              "cbc": 2
+            }
+          },
+          "ami": {
+            "1": {
+              "history": 14
+            },
+            "2": {
+              "cbc": 2,
+              "vitals": 9,
+              "cardiac_markers": 1
+            },
+            "3": {
+              "chemistry": 2,
+              "cbc": 9
+            },
+            "4": {
+              "blood_gas": 3,
+              "chemistry": 8
+            },
+            "5": {
+              "cardiac_markers": 3,
+              "blood_gas": 8
+            }
+          },
+          "gi_bleeding": {
+            "1": {
+              "history": 21
+            },
+            "2": {
+              "vitals": 17,
+              "cardiac_markers": 1,
+              "cbc": 1
+            },
+            "3": {
+              "blood_gas": 7,
+              "cbc": 10,
+              "vitals": 1,
+              "chemistry": 1
+            },
+            "4": {
+              "cbc": 6,
+              "cardiac_markers": 1,
+              "chemistry": 7,
+              "blood_gas": 5
+            },
+            "5": {
+              "chemistry": 8,
+              "cbc": 2,
+              "blood_gas": 7,
+              "exam": 1,
+              "cardiac_markers": 1
+            }
+          },
+          "chf": {
+            "1": {
+              "history": 19
+            },
+            "2": {
+              "vitals": 18
+            },
+            "3": {
+              "cbc": 11,
+              "blood_gas": 6,
+              "exam": 1
+            },
+            "4": {
+              "blood_gas": 3,
+              "cbc": 3,
+              "cardiac_markers": 3,
+              "chemistry": 8
+            },
+            "5": {
+              "cardiac_markers": 3,
+              "chemistry": 3,
+              "cbc": 3,
+              "blood_gas": 8
+            }
+          }
+        },
+        "macro_f1_ci95": [
+          0.11973420647149462,
+          0.2603094498225611
+        ]
+      },
+      "frozen_guarded": {
+        "n": 124,
+        "macro_f1": 0.24593311996468384,
+        "accuracy": 0.4596774193548387,
+        "confusion_matrix_label_order": [
+          "sepsis",
+          "dka",
+          "ami",
+          "gi_bleeding",
+          "chf"
+        ],
+        "confusion_matrix": [
+          [
+            50,
+            3,
+            1,
+            1,
+            0
+          ],
+          [
+            10,
+            5,
+            0,
+            0,
+            0
+          ],
+          [
+            10,
+            2,
+            2,
+            0,
+            0
+          ],
+          [
+            20,
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            19,
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        "recall_by_label": {
+          "sepsis": 0.9090909090909091,
+          "dka": 0.3333333333333333,
+          "ami": 0.14285714285714285,
+          "gi_bleeding": 0.0,
+          "chf": 0.0
+        },
+        "prediction_counts": {
+          "sepsis": 109,
+          "dka": 11,
+          "ami": 3,
+          "gi_bleeding": 1
+        },
+        "mean_requests": 4.943548387096774,
+        "no_request_rate": 0,
+        "guard_compliance": 1,
+        "guard_triggers": 25,
+        "requests_by_label": {
+          "sepsis": {
+            "history": 55,
+            "vitals": 52,
+            "blood_gas": 54,
+            "cbc": 54,
+            "chemistry": 44,
+            "cardiac_markers": 13
+          },
+          "dka": {
+            "history": 15,
+            "cbc": 15,
+            "chemistry": 13,
+            "blood_gas": 15,
+            "vitals": 10,
+            "cardiac_markers": 6
+          },
+          "ami": {
+            "history": 14,
+            "cbc": 13,
+            "chemistry": 11,
+            "blood_gas": 13,
+            "cardiac_markers": 5,
+            "vitals": 11
+          },
+          "gi_bleeding": {
+            "history": 21,
+            "vitals": 20,
+            "blood_gas": 21,
+            "cbc": 21,
+            "chemistry": 16,
+            "cardiac_markers": 5,
+            "exam": 1
+          },
+          "chf": {
+            "history": 19,
+            "vitals": 19,
+            "cbc": 19,
+            "chemistry": 14,
+            "blood_gas": 18,
+            "cardiac_markers": 5,
+            "exam": 1
+          }
+        },
+        "requests_by_position": {
+          "sepsis": {
+            "1": {
+              "history": 55
+            },
+            "2": {
+              "vitals": 49,
+              "chemistry": 1,
+              "cbc": 4,
+              "cardiac_markers": 1
+            },
+            "3": {
+              "blood_gas": 23,
+              "cbc": 29,
+              "chemistry": 2
+            },
+            "4": {
+              "cbc": 15,
+              "blood_gas": 8,
+              "chemistry": 24,
+              "vitals": 2,
+              "cardiac_markers": 5
+            },
+            "5": {
+              "chemistry": 17,
+              "blood_gas": 23,
+              "cbc": 6,
+              "vitals": 1,
+              "cardiac_markers": 7
+            }
+          },
+          "dka": {
+            "1": {
+              "history": 15
+            },
+            "2": {
+              "cbc": 11,
+              "vitals": 4
+            },
+            "3": {
+              "chemistry": 10,
+              "cbc": 2,
+              "blood_gas": 3
+            },
+            "4": {
+              "blood_gas": 12,
+              "cardiac_markers": 2,
+              "chemistry": 1
+            },
+            "5": {
+              "vitals": 6,
+              "cardiac_markers": 4,
+              "chemistry": 2,
+              "cbc": 2
+            }
+          },
+          "ami": {
+            "1": {
+              "history": 14
+            },
+            "2": {
+              "cbc": 2,
+              "vitals": 10,
+              "cardiac_markers": 2
+            },
+            "3": {
+              "chemistry": 2,
+              "cbc": 10,
+              "vitals": 1
+            },
+            "4": {
+              "blood_gas": 4,
+              "chemistry": 9
+            },
+            "5": {
+              "cardiac_markers": 3,
+              "blood_gas": 9,
+              "cbc": 1
+            }
+          },
+          "gi_bleeding": {
+            "1": {
+              "history": 21
+            },
+            "2": {
+              "vitals": 19,
+              "cardiac_markers": 1,
+              "cbc": 1
+            },
+            "3": {
+              "blood_gas": 7,
+              "cbc": 12,
+              "vitals": 1,
+              "chemistry": 1
+            },
+            "4": {
+              "cbc": 4,
+              "cardiac_markers": 3,
+              "chemistry": 9,
+              "blood_gas": 5
+            },
+            "5": {
+              "chemistry": 6,
+              "cbc": 4,
+              "blood_gas": 9,
+              "exam": 1,
+              "cardiac_markers": 1
+            }
+          },
+          "chf": {
+            "1": {
+              "history": 19
+            },
+            "2": {
+              "vitals": 19
+            },
+            "3": {
+              "cbc": 12,
+              "blood_gas": 6,
+              "exam": 1
+            },
+            "4": {
+              "chemistry": 10,
+              "cbc": 4,
+              "cardiac_markers": 3,
+              "blood_gas": 2
+            },
+            "5": {
+              "blood_gas": 10,
+              "chemistry": 4,
+              "cbc": 3,
+              "cardiac_markers": 2
+            }
+          }
+        },
+        "macro_f1_ci95": [
+          0.17086362404991706,
+          0.3180283861282993
+        ]
+      },
+      "H1_plain": {
+        "n": 124,
+        "macro_f1": 0.3428094693254876,
+        "accuracy": 0.49193548387096775,
+        "confusion_matrix_label_order": [
+          "sepsis",
+          "dka",
+          "ami",
+          "gi_bleeding",
+          "chf"
+        ],
+        "confusion_matrix": [
+          [
+            45,
+            1,
+            5,
+            4,
+            0
+          ],
+          [
+            10,
+            4,
+            1,
+            0,
+            0
+          ],
+          [
+            6,
+            1,
+            5,
+            2,
+            0
+          ],
+          [
+            10,
+            0,
+            4,
+            7,
+            0
+          ],
+          [
+            12,
+            0,
+            3,
+            4,
+            0
+          ]
+        ],
+        "recall_by_label": {
+          "sepsis": 0.8181818181818182,
+          "dka": 0.26666666666666666,
+          "ami": 0.35714285714285715,
+          "gi_bleeding": 0.3333333333333333,
+          "chf": 0.0
+        },
+        "prediction_counts": {
+          "sepsis": 83,
+          "dka": 6,
+          "gi_bleeding": 17,
+          "ami": 18
+        },
+        "mean_requests": 4.451612903225806,
+        "no_request_rate": 0,
+        "guard_compliance": 0.7096774193548387,
+        "guard_triggers": 0,
+        "requests_by_label": {
+          "sepsis": {
+            "history": 55,
+            "vitals": 46,
+            "blood_gas": 50,
+            "cbc": 43,
+            "chemistry": 36,
+            "cardiac_markers": 9
+          },
+          "dka": {
+            "history": 15,
+            "cbc": 15,
+            "chemistry": 13,
+            "blood_gas": 15,
+            "cardiac_markers": 6,
+            "vitals": 4
+          },
+          "ami": {
+            "history": 14,
+            "cbc": 11,
+            "chemistry": 10,
+            "blood_gas": 11,
+            "cardiac_markers": 4,
+            "vitals": 9
+          },
+          "gi_bleeding": {
+            "history": 21,
+            "vitals": 18,
+            "blood_gas": 19,
+            "cbc": 19,
+            "chemistry": 16,
+            "cardiac_markers": 3,
+            "exam": 1
+          },
+          "chf": {
+            "history": 19,
+            "vitals": 18,
+            "cbc": 17,
+            "blood_gas": 17,
+            "cardiac_markers": 6,
+            "chemistry": 11,
+            "exam": 1
+          }
+        },
+        "requests_by_position": {
+          "sepsis": {
+            "1": {
+              "history": 55
+            },
+            "2": {
+              "vitals": 46,
+              "cbc": 4,
+              "cardiac_markers": 1
+            },
+            "3": {
+              "blood_gas": 22,
+              "cbc": 26,
+              "chemistry": 2
+            },
+            "4": {
+              "cbc": 8,
+              "blood_gas": 8,
+              "chemistry": 21,
+              "cardiac_markers": 5
+            },
+            "5": {
+              "chemistry": 13,
+              "blood_gas": 20,
+              "cbc": 5,
+              "cardiac_markers": 3
+            }
+          },
+          "dka": {
+            "1": {
+              "history": 15
+            },
+            "2": {
+              "cbc": 11,
+              "vitals": 4
+            },
+            "3": {
+              "chemistry": 10,
+              "cbc": 2,
+              "blood_gas": 3
+            },
+            "4": {
+              "blood_gas": 12,
+              "cardiac_markers": 2,
+              "chemistry": 1
+            },
+            "5": {
+              "cardiac_markers": 4,
+              "chemistry": 2,
+              "cbc": 2
+            }
+          },
+          "ami": {
+            "1": {
+              "history": 14
+            },
+            "2": {
+              "cbc": 2,
+              "vitals": 9,
+              "cardiac_markers": 1
+            },
+            "3": {
+              "chemistry": 2,
+              "cbc": 9
+            },
+            "4": {
+              "blood_gas": 3,
+              "chemistry": 8
+            },
+            "5": {
+              "cardiac_markers": 3,
+              "blood_gas": 8
+            }
+          },
+          "gi_bleeding": {
+            "1": {
+              "history": 21
+            },
+            "2": {
+              "vitals": 17,
+              "cardiac_markers": 1,
+              "cbc": 1
+            },
+            "3": {
+              "blood_gas": 7,
+              "cbc": 10,
+              "vitals": 1,
+              "chemistry": 1
+            },
+            "4": {
+              "cbc": 6,
+              "cardiac_markers": 1,
+              "chemistry": 7,
+              "blood_gas": 5
+            },
+            "5": {
+              "chemistry": 8,
+              "cbc": 2,
+              "blood_gas": 7,
+              "exam": 1,
+              "cardiac_markers": 1
+            }
+          },
+          "chf": {
+            "1": {
+              "history": 19
+            },
+            "2": {
+              "vitals": 18
+            },
+            "3": {
+              "cbc": 11,
+              "blood_gas": 6,
+              "exam": 1
+            },
+            "4": {
+              "blood_gas": 3,
+              "cbc": 3,
+              "cardiac_markers": 3,
+              "chemistry": 8
+            },
+            "5": {
+              "cardiac_markers": 3,
+              "chemistry": 3,
+              "cbc": 3,
+              "blood_gas": 8
+            }
+          }
+        },
+        "macro_f1_ci95": [
+          0.2512277478520985,
+          0.4247108676695007
+        ]
+      },
+      "H1_guarded": {
+        "n": 124,
+        "macro_f1": 0.3758477222867467,
+        "accuracy": 0.5080645161290323,
+        "confusion_matrix_label_order": [
+          "sepsis",
+          "dka",
+          "ami",
+          "gi_bleeding",
+          "chf"
+        ],
+        "confusion_matrix": [
+          [
+            44,
+            2,
+            4,
+            5,
+            0
+          ],
+          [
+            7,
+            6,
+            2,
+            0,
+            0
+          ],
+          [
+            5,
+            1,
+            5,
+            3,
+            0
+          ],
+          [
+            11,
+            1,
+            1,
+            8,
+            0
+          ],
+          [
+            13,
+            0,
+            2,
+            4,
+            0
+          ]
+        ],
+        "recall_by_label": {
+          "sepsis": 0.8,
+          "dka": 0.4,
+          "ami": 0.35714285714285715,
+          "gi_bleeding": 0.38095238095238093,
+          "chf": 0.0
+        },
+        "prediction_counts": {
+          "sepsis": 80,
+          "dka": 10,
+          "gi_bleeding": 20,
+          "ami": 14
+        },
+        "mean_requests": 4.92741935483871,
+        "no_request_rate": 0,
+        "guard_compliance": 1,
+        "guard_triggers": 23,
+        "requests_by_label": {
+          "sepsis": {
+            "history": 55,
+            "vitals": 52,
+            "blood_gas": 54,
+            "cbc": 54,
+            "chemistry": 42,
+            "cardiac_markers": 15
+          },
+          "dka": {
+            "history": 15,
+            "cbc": 15,
+            "chemistry": 13,
+            "blood_gas": 15,
+            "vitals": 8,
+            "cardiac_markers": 6
+          },
+          "ami": {
+            "history": 14,
+            "cbc": 13,
+            "chemistry": 10,
+            "blood_gas": 13,
+            "cardiac_markers": 6,
+            "vitals": 11
+          },
+          "gi_bleeding": {
+            "history": 21,
+            "vitals": 20,
+            "blood_gas": 21,
+            "cbc": 21,
+            "chemistry": 17,
+            "cardiac_markers": 4,
+            "exam": 1
+          },
+          "chf": {
+            "history": 19,
+            "vitals": 19,
+            "cbc": 19,
+            "blood_gas": 18,
+            "cardiac_markers": 6,
+            "chemistry": 13,
+            "exam": 1
+          }
+        },
+        "requests_by_position": {
+          "sepsis": {
+            "1": {
+              "history": 55
+            },
+            "2": {
+              "vitals": 47,
+              "chemistry": 1,
+              "cbc": 4,
+              "cardiac_markers": 3
+            },
+            "3": {
+              "blood_gas": 23,
+              "cbc": 27,
+              "chemistry": 2,
+              "vitals": 2
+            },
+            "4": {
+              "cbc": 14,
+              "blood_gas": 10,
+              "chemistry": 22,
+              "vitals": 2,
+              "cardiac_markers": 6
+            },
+            "5": {
+              "chemistry": 17,
+              "blood_gas": 21,
+              "cbc": 9,
+              "vitals": 1,
+              "cardiac_markers": 6
+            }
+          },
+          "dka": {
+            "1": {
+              "history": 15
+            },
+            "2": {
+              "cbc": 11,
+              "vitals": 4
+            },
+            "3": {
+              "chemistry": 10,
+              "cbc": 2,
+              "blood_gas": 3
+            },
+            "4": {
+              "blood_gas": 12,
+              "cardiac_markers": 2,
+              "chemistry": 1
+            },
+            "5": {
+              "vitals": 4,
+              "cardiac_markers": 4,
+              "chemistry": 2,
+              "cbc": 2
+            }
+          },
+          "ami": {
+            "1": {
+              "history": 14
+            },
+            "2": {
+              "cbc": 2,
+              "vitals": 9,
+              "cardiac_markers": 3
+            },
+            "3": {
+              "chemistry": 2,
+              "cbc": 9,
+              "vitals": 2
+            },
+            "4": {
+              "blood_gas": 5,
+              "chemistry": 8
+            },
+            "5": {
+              "cardiac_markers": 3,
+              "blood_gas": 8,
+              "cbc": 2
+            }
+          },
+          "gi_bleeding": {
+            "1": {
+              "history": 21
+            },
+            "2": {
+              "vitals": 18,
+              "cardiac_markers": 2,
+              "cbc": 1
+            },
+            "3": {
+              "blood_gas": 7,
+              "cbc": 11,
+              "vitals": 2,
+              "chemistry": 1
+            },
+            "4": {
+              "cbc": 6,
+              "cardiac_markers": 1,
+              "chemistry": 8,
+              "blood_gas": 6
+            },
+            "5": {
+              "chemistry": 8,
+              "cbc": 3,
+              "blood_gas": 8,
+              "exam": 1,
+              "cardiac_markers": 1
+            }
+          },
+          "chf": {
+            "1": {
+              "history": 19
+            },
+            "2": {
+              "vitals": 19
+            },
+            "3": {
+              "cbc": 12,
+              "blood_gas": 6,
+              "exam": 1
+            },
+            "4": {
+              "blood_gas": 3,
+              "chemistry": 9,
+              "cbc": 4,
+              "cardiac_markers": 3
+            },
+            "5": {
+              "cardiac_markers": 3,
+              "blood_gas": 9,
+              "chemistry": 4,
+              "cbc": 3
+            }
+          }
+        },
+        "macro_f1_ci95": [
+          0.28255473916496654,
+          0.4596883252818036
+        ]
+      },
+      "Harness_plain": {
+        "n": 124,
+        "macro_f1": 0.3428094693254876,
+        "accuracy": 0.49193548387096775,
+        "confusion_matrix_label_order": [
+          "sepsis",
+          "dka",
+          "ami",
+          "gi_bleeding",
+          "chf"
+        ],
+        "confusion_matrix": [
+          [
+            45,
+            1,
+            5,
+            4,
+            0
+          ],
+          [
+            10,
+            4,
+            1,
+            0,
+            0
+          ],
+          [
+            6,
+            1,
+            5,
+            2,
+            0
+          ],
+          [
+            10,
+            0,
+            4,
+            7,
+            0
+          ],
+          [
+            12,
+            0,
+            3,
+            4,
+            0
+          ]
+        ],
+        "recall_by_label": {
+          "sepsis": 0.8181818181818182,
+          "dka": 0.26666666666666666,
+          "ami": 0.35714285714285715,
+          "gi_bleeding": 0.3333333333333333,
+          "chf": 0.0
+        },
+        "prediction_counts": {
+          "sepsis": 83,
+          "dka": 6,
+          "gi_bleeding": 17,
+          "ami": 18
+        },
+        "mean_requests": 4.451612903225806,
+        "no_request_rate": 0,
+        "guard_compliance": 0.7096774193548387,
+        "guard_triggers": 0,
+        "requests_by_label": {
+          "sepsis": {
+            "history": 55,
+            "vitals": 46,
+            "blood_gas": 50,
+            "cbc": 43,
+            "chemistry": 36,
+            "cardiac_markers": 9
+          },
+          "dka": {
+            "history": 15,
+            "cbc": 15,
+            "chemistry": 13,
+            "blood_gas": 15,
+            "cardiac_markers": 6,
+            "vitals": 4
+          },
+          "ami": {
+            "history": 14,
+            "cbc": 11,
+            "chemistry": 10,
+            "blood_gas": 11,
+            "cardiac_markers": 4,
+            "vitals": 9
+          },
+          "gi_bleeding": {
+            "history": 21,
+            "vitals": 18,
+            "blood_gas": 19,
+            "cbc": 19,
+            "chemistry": 16,
+            "cardiac_markers": 3,
+            "exam": 1
+          },
+          "chf": {
+            "history": 19,
+            "vitals": 18,
+            "cbc": 17,
+            "blood_gas": 17,
+            "cardiac_markers": 6,
+            "chemistry": 11,
+            "exam": 1
+          }
+        },
+        "requests_by_position": {
+          "sepsis": {
+            "1": {
+              "history": 55
+            },
+            "2": {
+              "vitals": 46,
+              "cbc": 4,
+              "cardiac_markers": 1
+            },
+            "3": {
+              "blood_gas": 22,
+              "cbc": 26,
+              "chemistry": 2
+            },
+            "4": {
+              "cbc": 8,
+              "blood_gas": 8,
+              "chemistry": 21,
+              "cardiac_markers": 5
+            },
+            "5": {
+              "chemistry": 13,
+              "blood_gas": 20,
+              "cbc": 5,
+              "cardiac_markers": 3
+            }
+          },
+          "dka": {
+            "1": {
+              "history": 15
+            },
+            "2": {
+              "cbc": 11,
+              "vitals": 4
+            },
+            "3": {
+              "chemistry": 10,
+              "cbc": 2,
+              "blood_gas": 3
+            },
+            "4": {
+              "blood_gas": 12,
+              "cardiac_markers": 2,
+              "chemistry": 1
+            },
+            "5": {
+              "cardiac_markers": 4,
+              "chemistry": 2,
+              "cbc": 2
+            }
+          },
+          "ami": {
+            "1": {
+              "history": 14
+            },
+            "2": {
+              "cbc": 2,
+              "vitals": 9,
+              "cardiac_markers": 1
+            },
+            "3": {
+              "chemistry": 2,
+              "cbc": 9
+            },
+            "4": {
+              "blood_gas": 3,
+              "chemistry": 8
+            },
+            "5": {
+              "cardiac_markers": 3,
+              "blood_gas": 8
+            }
+          },
+          "gi_bleeding": {
+            "1": {
+              "history": 21
+            },
+            "2": {
+              "vitals": 17,
+              "cardiac_markers": 1,
+              "cbc": 1
+            },
+            "3": {
+              "blood_gas": 7,
+              "cbc": 10,
+              "vitals": 1,
+              "chemistry": 1
+            },
+            "4": {
+              "cbc": 6,
+              "cardiac_markers": 1,
+              "chemistry": 7,
+              "blood_gas": 5
+            },
+            "5": {
+              "chemistry": 8,
+              "cbc": 2,
+              "blood_gas": 7,
+              "exam": 1,
+              "cardiac_markers": 1
+            }
+          },
+          "chf": {
+            "1": {
+              "history": 19
+            },
+            "2": {
+              "vitals": 18
+            },
+            "3": {
+              "cbc": 11,
+              "blood_gas": 6,
+              "exam": 1
+            },
+            "4": {
+              "blood_gas": 3,
+              "cbc": 3,
+              "cardiac_markers": 3,
+              "chemistry": 8
+            },
+            "5": {
+              "cardiac_markers": 3,
+              "chemistry": 3,
+              "cbc": 3,
+              "blood_gas": 8
+            }
+          }
+        },
+        "macro_f1_ci95": [
+          0.2512277478520985,
+          0.4247108676695007
+        ]
+      },
+      "Harness_guarded": {
+        "n": 124,
+        "macro_f1": 0.3758477222867467,
+        "accuracy": 0.5080645161290323,
+        "confusion_matrix_label_order": [
+          "sepsis",
+          "dka",
+          "ami",
+          "gi_bleeding",
+          "chf"
+        ],
+        "confusion_matrix": [
+          [
+            44,
+            2,
+            4,
+            5,
+            0
+          ],
+          [
+            7,
+            6,
+            2,
+            0,
+            0
+          ],
+          [
+            5,
+            1,
+            5,
+            3,
+            0
+          ],
+          [
+            11,
+            1,
+            1,
+            8,
+            0
+          ],
+          [
+            13,
+            0,
+            2,
+            4,
+            0
+          ]
+        ],
+        "recall_by_label": {
+          "sepsis": 0.8,
+          "dka": 0.4,
+          "ami": 0.35714285714285715,
+          "gi_bleeding": 0.38095238095238093,
+          "chf": 0.0
+        },
+        "prediction_counts": {
+          "sepsis": 80,
+          "dka": 10,
+          "gi_bleeding": 20,
+          "ami": 14
+        },
+        "mean_requests": 4.92741935483871,
+        "no_request_rate": 0,
+        "guard_compliance": 1,
+        "guard_triggers": 23,
+        "requests_by_label": {
+          "sepsis": {
+            "history": 55,
+            "vitals": 52,
+            "blood_gas": 54,
+            "cbc": 54,
+            "chemistry": 42,
+            "cardiac_markers": 15
+          },
+          "dka": {
+            "history": 15,
+            "cbc": 15,
+            "chemistry": 13,
+            "blood_gas": 15,
+            "vitals": 8,
+            "cardiac_markers": 6
+          },
+          "ami": {
+            "history": 14,
+            "cbc": 13,
+            "chemistry": 10,
+            "blood_gas": 13,
+            "cardiac_markers": 6,
+            "vitals": 11
+          },
+          "gi_bleeding": {
+            "history": 21,
+            "vitals": 20,
+            "blood_gas": 21,
+            "cbc": 21,
+            "chemistry": 17,
+            "cardiac_markers": 4,
+            "exam": 1
+          },
+          "chf": {
+            "history": 19,
+            "vitals": 19,
+            "cbc": 19,
+            "blood_gas": 18,
+            "cardiac_markers": 6,
+            "chemistry": 13,
+            "exam": 1
+          }
+        },
+        "requests_by_position": {
+          "sepsis": {
+            "1": {
+              "history": 55
+            },
+            "2": {
+              "vitals": 47,
+              "chemistry": 1,
+              "cbc": 4,
+              "cardiac_markers": 3
+            },
+            "3": {
+              "blood_gas": 23,
+              "cbc": 27,
+              "chemistry": 2,
+              "vitals": 2
+            },
+            "4": {
+              "cbc": 14,
+              "blood_gas": 10,
+              "chemistry": 22,
+              "vitals": 2,
+              "cardiac_markers": 6
+            },
+            "5": {
+              "chemistry": 17,
+              "blood_gas": 21,
+              "cbc": 9,
+              "vitals": 1,
+              "cardiac_markers": 6
+            }
+          },
+          "dka": {
+            "1": {
+              "history": 15
+            },
+            "2": {
+              "cbc": 11,
+              "vitals": 4
+            },
+            "3": {
+              "chemistry": 10,
+              "cbc": 2,
+              "blood_gas": 3
+            },
+            "4": {
+              "blood_gas": 12,
+              "cardiac_markers": 2,
+              "chemistry": 1
+            },
+            "5": {
+              "vitals": 4,
+              "cardiac_markers": 4,
+              "chemistry": 2,
+              "cbc": 2
+            }
+          },
+          "ami": {
+            "1": {
+              "history": 14
+            },
+            "2": {
+              "cbc": 2,
+              "vitals": 9,
+              "cardiac_markers": 3
+            },
+            "3": {
+              "chemistry": 2,
+              "cbc": 9,
+              "vitals": 2
+            },
+            "4": {
+              "blood_gas": 5,
+              "chemistry": 8
+            },
+            "5": {
+              "cardiac_markers": 3,
+              "blood_gas": 8,
+              "cbc": 2
+            }
+          },
+          "gi_bleeding": {
+            "1": {
+              "history": 21
+            },
+            "2": {
+              "vitals": 18,
+              "cardiac_markers": 2,
+              "cbc": 1
+            },
+            "3": {
+              "blood_gas": 7,
+              "cbc": 11,
+              "vitals": 2,
+              "chemistry": 1
+            },
+            "4": {
+              "cbc": 6,
+              "cardiac_markers": 1,
+              "chemistry": 8,
+              "blood_gas": 6
+            },
+            "5": {
+              "chemistry": 8,
+              "cbc": 3,
+              "blood_gas": 8,
+              "exam": 1,
+              "cardiac_markers": 1
+            }
+          },
+          "chf": {
+            "1": {
+              "history": 19
+            },
+            "2": {
+              "vitals": 19
+            },
+            "3": {
+              "cbc": 12,
+              "blood_gas": 6,
+              "exam": 1
+            },
+            "4": {
+              "blood_gas": 3,
+              "chemistry": 9,
+              "cbc": 4,
+              "cardiac_markers": 3
+            },
+            "5": {
+              "cardiac_markers": 3,
+              "blood_gas": 9,
+              "chemistry": 4,
+              "cbc": 3
+            }
+          }
+        },
+        "macro_f1_ci95": [
+          0.28255473916496654,
+          0.4596883252818036
+        ]
+      },
+      "grpo_plain": {
+        "n": 124,
+        "macro_f1": 0.45992734085504117,
+        "accuracy": 0.4435483870967742,
+        "confusion_matrix_label_order": [
+          "sepsis",
+          "dka",
+          "ami",
+          "gi_bleeding",
+          "chf"
+        ],
+        "confusion_matrix": [
+          [
+            9,
+            10,
+            12,
+            11,
+            13
+          ],
+          [
+            0,
+            13,
+            1,
+            1,
+            0
+          ],
+          [
+            0,
+            1,
+            9,
+            0,
+            4
+          ],
+          [
+            0,
+            2,
+            1,
+            12,
+            6
+          ],
+          [
+            0,
+            0,
+            3,
+            4,
+            12
+          ]
+        ],
+        "recall_by_label": {
+          "sepsis": 0.16363636363636364,
+          "dka": 0.8666666666666667,
+          "ami": 0.6428571428571429,
+          "gi_bleeding": 0.5714285714285714,
+          "chf": 0.631578947368421
+        },
+        "prediction_counts": {
+          "sepsis": 9,
+          "ami": 26,
+          "dka": 26,
+          "chf": 35,
+          "gi_bleeding": 28
+        },
+        "mean_requests": 2.7016129032258065,
+        "no_request_rate": 0,
+        "guard_compliance": 0.6935483870967742,
+        "guard_triggers": 0,
+        "requests_by_label": {
+          "sepsis": {
+            "history": 55,
+            "cardiac_markers": 53,
+            "cbc": 13,
+            "chemistry": 3,
+            "blood_gas": 14,
+            "vitals": 11
+          },
+          "dka": {
+            "history": 15,
+            "cbc": 4,
+            "cardiac_markers": 4,
+            "vitals": 1,
+            "blood_gas": 2,
+            "chemistry": 2
+          },
+          "ami": {
+            "history": 14,
+            "cbc": 3,
+            "chemistry": 1,
+            "blood_gas": 3,
+            "vitals": 3,
+            "cardiac_markers": 13
+          },
+          "gi_bleeding": {
+            "history": 21,
+            "cardiac_markers": 20,
+            "vitals": 8,
+            "blood_gas": 9,
+            "cbc": 9,
+            "chemistry": 2
+          },
+          "chf": {
+            "history": 19,
+            "cardiac_markers": 19,
+            "vitals": 5,
+            "cbc": 4,
+            "blood_gas": 4,
+            "chemistry": 1
+          }
+        },
+        "requests_by_position": {
+          "sepsis": {
+            "1": {
+              "history": 55
+            },
+            "2": {
+              "cardiac_markers": 48,
+              "cbc": 3,
+              "vitals": 3
+            },
+            "3": {
+              "chemistry": 3,
+              "vitals": 5,
+              "cbc": 2,
+              "cardiac_markers": 4,
+              "blood_gas": 2
+            },
+            "4": {
+              "blood_gas": 11,
+              "cbc": 1,
+              "vitals": 1
+            },
+            "5": {
+              "blood_gas": 1,
+              "cbc": 7,
+              "vitals": 2,
+              "cardiac_markers": 1
+            }
+          },
+          "dka": {
+            "1": {
+              "history": 15
+            },
+            "2": {
+              "cbc": 3,
+              "cardiac_markers": 4
+            },
+            "3": {
+              "vitals": 1,
+              "chemistry": 2
+            },
+            "4": {
+              "cbc": 1,
+              "blood_gas": 1
+            },
+            "5": {
+              "blood_gas": 1
+            }
+          },
+          "ami": {
+            "1": {
+              "history": 14
+            },
+            "2": {
+              "cbc": 1,
+              "vitals": 1,
+              "cardiac_markers": 12
+            },
+            "3": {
+              "chemistry": 1,
+              "cardiac_markers": 1,
+              "vitals": 2
+            },
+            "4": {
+              "blood_gas": 1,
+              "cbc": 2
+            },
+            "5": {
+              "blood_gas": 2
+            }
+          },
+          "gi_bleeding": {
+            "1": {
+              "history": 21
+            },
+            "2": {
+              "cardiac_markers": 18,
+              "vitals": 1,
+              "cbc": 1
+            },
+            "3": {
+              "vitals": 7,
+              "cardiac_markers": 1,
+              "chemistry": 1,
+              "cbc": 1
+            },
+            "4": {
+              "blood_gas": 5,
+              "cbc": 3,
+              "chemistry": 1
+            },
+            "5": {
+              "cbc": 4,
+              "blood_gas": 4,
+              "cardiac_markers": 1
+            }
+          },
+          "chf": {
+            "1": {
+              "history": 19
+            },
+            "2": {
+              "cardiac_markers": 19
+            },
+            "3": {
+              "vitals": 4,
+              "chemistry": 1
+            },
+            "4": {
+              "cbc": 4,
+              "vitals": 1
+            },
+            "5": {
+              "blood_gas": 4
+            }
+          }
+        },
+        "macro_f1_ci95": [
+          0.37931501042664106,
+          0.5386763334998272
+        ]
+      },
+      "grpo_guarded": {
+        "n": 124,
+        "macro_f1": 0.4518759018759019,
+        "accuracy": 0.43548387096774194,
+        "confusion_matrix_label_order": [
+          "sepsis",
+          "dka",
+          "ami",
+          "gi_bleeding",
+          "chf"
+        ],
+        "confusion_matrix": [
+          [
+            8,
+            11,
+            12,
+            10,
+            14
+          ],
+          [
+            0,
+            13,
+            1,
+            1,
+            0
+          ],
+          [
+            0,
+            1,
+            9,
+            0,
+            4
+          ],
+          [
+            0,
+            2,
+            1,
+            12,
+            6
+          ],
+          [
+            0,
+            0,
+            3,
+            4,
+            12
+          ]
+        ],
+        "recall_by_label": {
+          "sepsis": 0.14545454545454545,
+          "dka": 0.8666666666666667,
+          "ami": 0.6428571428571429,
+          "gi_bleeding": 0.5714285714285714,
+          "chf": 0.631578947368421
+        },
+        "prediction_counts": {
+          "sepsis": 8,
+          "ami": 26,
+          "dka": 27,
+          "chf": 36,
+          "gi_bleeding": 27
+        },
+        "mean_requests": 3.620967741935484,
+        "no_request_rate": 0,
+        "guard_compliance": 1,
+        "guard_triggers": 38,
+        "requests_by_label": {
+          "sepsis": {
+            "history": 55,
+            "cardiac_markers": 54,
+            "vitals": 25,
+            "cbc": 25,
+            "chemistry": 16,
+            "blood_gas": 28
+          },
+          "dka": {
+            "history": 15,
+            "chemistry": 13,
+            "blood_gas": 14,
+            "cardiac_markers": 14,
+            "vitals": 10,
+            "cbc": 4
+          },
+          "ami": {
+            "history": 14,
+            "cbc": 3,
+            "chemistry": 1,
+            "blood_gas": 3,
+            "vitals": 3,
+            "cardiac_markers": 13
+          },
+          "gi_bleeding": {
+            "history": 21,
+            "cardiac_markers": 21,
+            "chemistry": 6,
+            "blood_gas": 13,
+            "vitals": 11,
+            "cbc": 12
+          },
+          "chf": {
+            "history": 19,
+            "cardiac_markers": 19,
+            "vitals": 5,
+            "cbc": 5,
+            "blood_gas": 5,
+            "chemistry": 2
+          }
+        },
+        "requests_by_position": {
+          "sepsis": {
+            "1": {
+              "history": 55
+            },
+            "2": {
+              "cardiac_markers": 48,
+              "chemistry": 1,
+              "cbc": 3,
+              "vitals": 3
+            },
+            "3": {
+              "vitals": 10,
+              "blood_gas": 3,
+              "chemistry": 8,
+              "cbc": 7,
+              "cardiac_markers": 4
+            },
+            "4": {
+              "cbc": 7,
+              "cardiac_markers": 1,
+              "blood_gas": 20,
+              "chemistry": 3,
+              "vitals": 1
+            },
+            "5": {
+              "chemistry": 4,
+              "vitals": 11,
+              "blood_gas": 5,
+              "cbc": 8,
+              "cardiac_markers": 1
+            }
+          },
+          "dka": {
+            "1": {
+              "history": 15
+            },
+            "2": {
+              "chemistry": 8,
+              "cbc": 3,
+              "cardiac_markers": 4
+            },
+            "3": {
+              "blood_gas": 8,
+              "chemistry": 5,
+              "vitals": 1
+            },
+            "4": {
+              "cardiac_markers": 8,
+              "blood_gas": 5,
+              "cbc": 1
+            },
+            "5": {
+              "vitals": 9,
+              "cardiac_markers": 2,
+              "blood_gas": 1
+            }
+          },
+          "ami": {
+            "1": {
+              "history": 14
+            },
+            "2": {
+              "cbc": 1,
+              "vitals": 1,
+              "cardiac_markers": 12
+            },
+            "3": {
+              "chemistry": 1,
+              "cardiac_markers": 1,
+              "vitals": 2
+            },
+            "4": {
+              "blood_gas": 1,
+              "cbc": 2
+            },
+            "5": {
+              "blood_gas": 2
+            }
+          },
+          "gi_bleeding": {
+            "1": {
+              "history": 21
+            },
+            "2": {
+              "cardiac_markers": 18,
+              "vitals": 1,
+              "chemistry": 1,
+              "cbc": 1
+            },
+            "3": {
+              "chemistry": 2,
+              "vitals": 7,
+              "cardiac_markers": 1,
+              "cbc": 3,
+              "blood_gas": 1
+            },
+            "4": {
+              "blood_gas": 8,
+              "cbc": 4,
+              "cardiac_markers": 1,
+              "chemistry": 1
+            },
+            "5": {
+              "vitals": 3,
+              "cbc": 4,
+              "blood_gas": 4,
+              "chemistry": 2,
+              "cardiac_markers": 1
+            }
+          },
+          "chf": {
+            "1": {
+              "history": 19
+            },
+            "2": {
+              "cardiac_markers": 19
+            },
+            "3": {
+              "vitals": 4,
+              "chemistry": 1,
+              "cbc": 1
+            },
+            "4": {
+              "cbc": 4,
+              "vitals": 1,
+              "blood_gas": 1
+            },
+            "5": {
+              "blood_gas": 4,
+              "chemistry": 1
+            }
+          }
+        },
+        "macro_f1_ci95": [
+          0.3663940702925871,
+          0.5314890883440813
+        ]
+      },
+      "R1_plain": {
+        "n": 124,
+        "macro_f1": 0.47006648451730426,
+        "accuracy": 0.4435483870967742,
+        "confusion_matrix_label_order": [
+          "sepsis",
+          "dka",
+          "ami",
+          "gi_bleeding",
+          "chf"
+        ],
+        "confusion_matrix": [
+          [
+            6,
+            10,
+            6,
+            13,
+            20
+          ],
+          [
+            0,
+            14,
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            1,
+            9,
+            0,
+            4
+          ],
+          [
+            0,
+            2,
+            1,
+            12,
+            6
+          ],
+          [
+            0,
+            0,
+            2,
+            3,
+            14
+          ]
+        ],
+        "recall_by_label": {
+          "sepsis": 0.10909090909090909,
+          "dka": 0.9333333333333333,
+          "ami": 0.6428571428571429,
+          "gi_bleeding": 0.5714285714285714,
+          "chf": 0.7368421052631579
+        },
+        "prediction_counts": {
+          "chf": 44,
+          "dka": 27,
+          "gi_bleeding": 29,
+          "ami": 18,
+          "sepsis": 6
+        },
+        "mean_requests": 2.7016129032258065,
+        "no_request_rate": 0,
+        "guard_compliance": 0.6854838709677419,
+        "guard_triggers": 0,
+        "requests_by_label": {
+          "sepsis": {
+            "history": 55,
+            "cardiac_markers": 53,
+            "cbc": 13,
+            "chemistry": 3,
+            "blood_gas": 14,
+            "vitals": 11
+          },
+          "dka": {
+            "history": 15,
+            "cbc": 4,
+            "cardiac_markers": 4,
+            "vitals": 1,
+            "blood_gas": 2,
+            "chemistry": 2
+          },
+          "ami": {
+            "history": 14,
+            "cbc": 3,
+            "chemistry": 1,
+            "blood_gas": 3,
+            "vitals": 3,
+            "cardiac_markers": 13
+          },
+          "gi_bleeding": {
+            "history": 21,
+            "cardiac_markers": 20,
+            "vitals": 8,
+            "blood_gas": 9,
+            "cbc": 9,
+            "chemistry": 2
+          },
+          "chf": {
+            "history": 19,
+            "cardiac_markers": 19,
+            "vitals": 5,
+            "cbc": 4,
+            "blood_gas": 4,
+            "chemistry": 1
+          }
+        },
+        "requests_by_position": {
+          "sepsis": {
+            "1": {
+              "history": 55
+            },
+            "2": {
+              "cardiac_markers": 48,
+              "cbc": 3,
+              "vitals": 3
+            },
+            "3": {
+              "chemistry": 3,
+              "vitals": 5,
+              "cbc": 2,
+              "cardiac_markers": 4,
+              "blood_gas": 2
+            },
+            "4": {
+              "blood_gas": 11,
+              "cbc": 1,
+              "vitals": 1
+            },
+            "5": {
+              "blood_gas": 1,
+              "cbc": 7,
+              "vitals": 2,
+              "cardiac_markers": 1
+            }
+          },
+          "dka": {
+            "1": {
+              "history": 15
+            },
+            "2": {
+              "cbc": 3,
+              "cardiac_markers": 4
+            },
+            "3": {
+              "vitals": 1,
+              "chemistry": 2
+            },
+            "4": {
+              "cbc": 1,
+              "blood_gas": 1
+            },
+            "5": {
+              "blood_gas": 1
+            }
+          },
+          "ami": {
+            "1": {
+              "history": 14
+            },
+            "2": {
+              "cbc": 1,
+              "vitals": 1,
+              "cardiac_markers": 12
+            },
+            "3": {
+              "chemistry": 1,
+              "cardiac_markers": 1,
+              "vitals": 2
+            },
+            "4": {
+              "blood_gas": 1,
+              "cbc": 2
+            },
+            "5": {
+              "blood_gas": 2
+            }
+          },
+          "gi_bleeding": {
+            "1": {
+              "history": 21
+            },
+            "2": {
+              "cardiac_markers": 18,
+              "vitals": 1,
+              "cbc": 1
+            },
+            "3": {
+              "vitals": 7,
+              "cardiac_markers": 1,
+              "chemistry": 1,
+              "cbc": 1
+            },
+            "4": {
+              "blood_gas": 5,
+              "cbc": 3,
+              "chemistry": 1
+            },
+            "5": {
+              "cbc": 4,
+              "blood_gas": 4,
+              "cardiac_markers": 1
+            }
+          },
+          "chf": {
+            "1": {
+              "history": 19
+            },
+            "2": {
+              "cardiac_markers": 19
+            },
+            "3": {
+              "vitals": 4,
+              "chemistry": 1
+            },
+            "4": {
+              "cbc": 4,
+              "vitals": 1
+            },
+            "5": {
+              "blood_gas": 4
+            }
+          }
+        },
+        "macro_f1_ci95": [
+          0.3977800430714249,
+          0.5463070435050262
+        ]
+      },
+      "R1_guarded": {
+        "n": 124,
+        "macro_f1": 0.48625464370145216,
+        "accuracy": 0.4596774193548387,
+        "confusion_matrix_label_order": [
+          "sepsis",
+          "dka",
+          "ami",
+          "gi_bleeding",
+          "chf"
+        ],
+        "confusion_matrix": [
+          [
+            8,
+            10,
+            6,
+            10,
+            21
+          ],
+          [
+            0,
+            14,
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            1,
+            9,
+            0,
+            4
+          ],
+          [
+            0,
+            2,
+            1,
+            12,
+            6
+          ],
+          [
+            0,
+            0,
+            2,
+            3,
+            14
+          ]
+        ],
+        "recall_by_label": {
+          "sepsis": 0.14545454545454545,
+          "dka": 0.9333333333333333,
+          "ami": 0.6428571428571429,
+          "gi_bleeding": 0.5714285714285714,
+          "chf": 0.7368421052631579
+        },
+        "prediction_counts": {
+          "chf": 45,
+          "dka": 27,
+          "gi_bleeding": 26,
+          "ami": 18,
+          "sepsis": 8
+        },
+        "mean_requests": 3.653225806451613,
+        "no_request_rate": 0,
+        "guard_compliance": 1,
+        "guard_triggers": 38,
+        "requests_by_label": {
+          "sepsis": {
+            "history": 55,
+            "cardiac_markers": 54,
+            "chemistry": 12,
+            "blood_gas": 31,
+            "vitals": 27,
+            "cbc": 25
+          },
+          "dka": {
+            "history": 15,
+            "chemistry": 14,
+            "blood_gas": 15,
+            "cardiac_markers": 14,
+            "vitals": 11,
+            "cbc": 4
+          },
+          "ami": {
+            "history": 14,
+            "cbc": 3,
+            "chemistry": 1,
+            "blood_gas": 3,
+            "vitals": 3,
+            "cardiac_markers": 13
+          },
+          "gi_bleeding": {
+            "history": 21,
+            "cardiac_markers": 21,
+            "chemistry": 5,
+            "blood_gas": 13,
+            "vitals": 12,
+            "cbc": 12
+          },
+          "chf": {
+            "history": 19,
+            "cardiac_markers": 19,
+            "vitals": 5,
+            "cbc": 5,
+            "blood_gas": 5,
+            "chemistry": 2
+          }
+        },
+        "requests_by_position": {
+          "sepsis": {
+            "1": {
+              "history": 55
+            },
+            "2": {
+              "cardiac_markers": 48,
+              "chemistry": 1,
+              "cbc": 3,
+              "vitals": 3
+            },
+            "3": {
+              "blood_gas": 3,
+              "chemistry": 8,
+              "cbc": 10,
+              "vitals": 7,
+              "cardiac_markers": 4
+            },
+            "4": {
+              "cardiac_markers": 1,
+              "blood_gas": 21,
+              "vitals": 4,
+              "cbc": 4,
+              "chemistry": 2
+            },
+            "5": {
+              "vitals": 13,
+              "blood_gas": 7,
+              "cbc": 8,
+              "cardiac_markers": 1,
+              "chemistry": 1
+            }
+          },
+          "dka": {
+            "1": {
+              "history": 15
+            },
+            "2": {
+              "chemistry": 8,
+              "cbc": 3,
+              "cardiac_markers": 4
+            },
+            "3": {
+              "blood_gas": 8,
+              "chemistry": 6,
+              "vitals": 1
+            },
+            "4": {
+              "cardiac_markers": 8,
+              "blood_gas": 6,
+              "cbc": 1
+            },
+            "5": {
+              "vitals": 10,
+              "cardiac_markers": 2,
+              "blood_gas": 1
+            }
+          },
+          "ami": {
+            "1": {
+              "history": 14
+            },
+            "2": {
+              "cbc": 1,
+              "vitals": 1,
+              "cardiac_markers": 12
+            },
+            "3": {
+              "chemistry": 1,
+              "cardiac_markers": 1,
+              "vitals": 2
+            },
+            "4": {
+              "blood_gas": 1,
+              "cbc": 2
+            },
+            "5": {
+              "blood_gas": 2
+            }
+          },
+          "gi_bleeding": {
+            "1": {
+              "history": 21
+            },
+            "2": {
+              "cardiac_markers": 18,
+              "vitals": 1,
+              "chemistry": 1,
+              "cbc": 1
+            },
+            "3": {
+              "chemistry": 2,
+              "vitals": 7,
+              "cardiac_markers": 1,
+              "cbc": 3,
+              "blood_gas": 1
+            },
+            "4": {
+              "blood_gas": 8,
+              "cbc": 4,
+              "cardiac_markers": 1,
+              "chemistry": 1
+            },
+            "5": {
+              "vitals": 4,
+              "cbc": 4,
+              "blood_gas": 4,
+              "chemistry": 1,
+              "cardiac_markers": 1
+            }
+          },
+          "chf": {
+            "1": {
+              "history": 19
+            },
+            "2": {
+              "cardiac_markers": 19
+            },
+            "3": {
+              "vitals": 4,
+              "chemistry": 1,
+              "cbc": 1
+            },
+            "4": {
+              "cbc": 4,
+              "vitals": 1,
+              "blood_gas": 1
+            },
+            "5": {
+              "blood_gas": 4,
+              "chemistry": 1
+            }
+          }
+        },
+        "macro_f1_ci95": [
+          0.41228370514727564,
+          0.561736552782727
+        ]
+      }
+    },
+    "paired": {
+      "grpo_plain_minus_H1_plain": {
+        "delta": 0.11711787152955355,
+        "ci95": [
+          0.021866108886390352,
+          0.22766468866640258
+        ]
+      },
+      "grpo_plain_minus_Harness_plain": {
+        "delta": 0.11711787152955355,
+        "ci95": [
+          0.021866108886390352,
+          0.22766468866640258
+        ]
+      },
+      "R1_plain_minus_grpo_plain": {
+        "delta": 0.010139143662263095,
+        "ci95": [
+          -0.024603445102192537,
+          0.048155363280842876
+        ]
+      },
+      "grpo_guarded_minus_H1_guarded": {
+        "delta": 0.0760281795891552,
+        "ci95": [
+          -0.02230796450882265,
+          0.18189476735682356
+        ]
+      },
+      "grpo_guarded_minus_Harness_guarded": {
+        "delta": 0.0760281795891552,
+        "ci95": [
+          -0.02230796450882265,
+          0.18189476735682356
+        ]
+      },
+      "R1_guarded_minus_grpo_guarded": {
+        "delta": 0.034378741825550285,
+        "ci95": [
+          -0.009782348814272687,
+          0.07973738089996857
+        ]
+      }
+    },
+    "archive_reproduction": {
+      "frozen_plain": {
+        "predictions_match": 124,
+        "request_sequences_match": 124
+      },
+      "frozen_guarded": {
+        "predictions_match": 124,
+        "request_sequences_match": 124
+      },
+      "grpo_plain": {
+        "predictions_match": 124,
+        "request_sequences_match": 124
+      },
+      "grpo_guarded": {
+        "predictions_match": 124,
+        "request_sequences_match": 124
+      }
+    }
+  },
+  "ehr": {
+    "eicu_potassium": {
+      "samples": 72,
+      "clusters": 72,
+      "arms": {
+        "A": {
+          "score": 1.0,
+          "score_ci95": [
+            1.0,
+            1.0
+          ],
+          "format_rate": 1,
+          "correct_count": 72
+        },
+        "B": {
+          "score": 1.0,
+          "score_ci95": [
+            1.0,
+            1.0
+          ],
+          "format_rate": 1,
+          "correct_count": 72
+        },
+        "C": {
+          "score": 1.0,
+          "score_ci95": [
+            1.0,
+            1.0
+          ],
+          "format_rate": 1,
+          "correct_count": 72
+        }
+      },
+      "B_minus_A": 0.0,
+      "B_minus_A_ci95": [
+        0.0,
+        0.0
+      ],
+      "B_lost": 0,
+      "B_gained": 0,
+      "C_output_match": 72,
+      "C_row_match": 72,
+      "C_exact": true,
+      "model_decision": "none; supplied-receipt replay"
+    },
+    "eicu_magnesium": {
+      "samples": 144,
+      "clusters": 144,
+      "arms": {
+        "A": {
+          "score": 0.9722222222222222,
+          "score_ci95": [
+            0.9444444444444444,
+            0.9930555555555556
+          ],
+          "format_rate": 1,
+          "correct_count": 140
+        },
+        "B": {
+          "score": 0.9722222222222222,
+          "score_ci95": [
+            0.9444444444444444,
+            0.9930555555555556
+          ],
+          "format_rate": 1,
+          "correct_count": 140
+        },
+        "C": {
+          "score": 0.9722222222222222,
+          "score_ci95": [
+            0.9444444444444444,
+            0.9930555555555556
+          ],
+          "format_rate": 1,
+          "correct_count": 140
+        }
+      },
+      "B_minus_A": 0.0,
+      "B_minus_A_ci95": [
+        0.0,
+        0.0
+      ],
+      "B_lost": 0,
+      "B_gained": 0,
+      "C_output_match": 144,
+      "C_row_match": 144,
+      "C_exact": true,
+      "model_decision": "none; supplied-receipt replay"
+    },
+    "vitaldb": {
+      "samples": 240,
+      "clusters": 120,
+      "arms": {
+        "A": {
+          "score": 1.0,
+          "score_ci95": [
+            1.0,
+            1.0
+          ],
+          "format_rate": 1,
+          "correct_count": 240
+        },
+        "B": {
+          "score": 1.0,
+          "score_ci95": [
+            1.0,
+            1.0
+          ],
+          "format_rate": 1,
+          "correct_count": 240
+        },
+        "C": {
+          "score": 1.0,
+          "score_ci95": [
+            1.0,
+            1.0
+          ],
+          "format_rate": 1,
+          "correct_count": 240
+        }
+      },
+      "B_minus_A": 0.0,
+      "B_minus_A_ci95": [
+        0.0,
+        0.0
+      ],
+      "B_lost": 0,
+      "B_gained": 0,
+      "C_output_match": 240,
+      "C_row_match": 240,
+      "C_exact": true
+    },
+    "vitaldb_potassium": {
+      "samples": 120,
+      "clusters": 120,
+      "arms": {
+        "A": {
+          "score": 1.0,
+          "score_ci95": [
+            1.0,
+            1.0
+          ],
+          "format_rate": 1,
+          "correct_count": 120
+        },
+        "B": {
+          "score": 1.0,
+          "score_ci95": [
+            1.0,
+            1.0
+          ],
+          "format_rate": 1,
+          "correct_count": 120
+        },
+        "C": {
+          "score": 1.0,
+          "score_ci95": [
+            1.0,
+            1.0
+          ],
+          "format_rate": 1,
+          "correct_count": 120
+        }
+      },
+      "B_minus_A": 0.0,
+      "B_minus_A_ci95": [
+        0.0,
+        0.0
+      ],
+      "B_lost": 0,
+      "B_gained": 0,
+      "C_output_match": 120,
+      "C_row_match": 120,
+      "C_exact": true
+    },
+    "vitaldb_glucose_mean": {
+      "samples": 120,
+      "clusters": 120,
+      "arms": {
+        "A": {
+          "score": 1.0,
+          "score_ci95": [
+            1.0,
+            1.0
+          ],
+          "format_rate": 1,
+          "correct_count": 120
+        },
+        "B": {
+          "score": 1.0,
+          "score_ci95": [
+            1.0,
+            1.0
+          ],
+          "format_rate": 1,
+          "correct_count": 120
+        },
+        "C": {
+          "score": 1.0,
+          "score_ci95": [
+            1.0,
+            1.0
+          ],
+          "format_rate": 1,
+          "correct_count": 120
+        }
+      },
+      "B_minus_A": 0.0,
+      "B_minus_A_ci95": [
+        0.0,
+        0.0
+      ],
+      "B_lost": 0,
+      "B_gained": 0,
+      "C_output_match": 120,
+      "C_row_match": 120,
+      "C_exact": true
+    }
+  },
+  "vision": {
+    "coco_detection": {
+      "samples": 100,
+      "clusters": 100,
+      "arms": {
+        "A": {
+          "score": 0.6016260162601627,
+          "score_ci95": [
+            0.5053003533568905,
+            0.690978886756238
+          ],
+          "format_rate": 0.96,
+          "correct_count": 75
+        },
+        "B": {
+          "score": 0.5909849749582637,
+          "score_ci95": [
+            0.49081803005008345,
+            0.6805555555555556
+          ],
+          "format_rate": 0.95,
+          "correct_count": 72
+        },
+        "C": {
+          "score": 0.6016260162601627,
+          "score_ci95": [
+            0.5053003533568905,
+            0.690978886756238
+          ],
+          "format_rate": 0.96,
+          "correct_count": 75
+        }
+      },
+      "B_minus_A": -0.010641041301898913,
+      "B_minus_A_ci95": [
+        -0.04319950059705002,
+        0.016620068344206262
+      ],
+      "B_lost": 4,
+      "B_gained": 1,
+      "C_output_match": 100,
+      "C_row_match": 100,
+      "C_exact": true,
+      "archived_A_score": 0.6016260162601625
+    },
+    "coco_caption": {
+      "samples": 100,
+      "clusters": 100,
+      "arms": {
+        "A": {
+          "score": 0.38006826159923157,
+          "score_ci95": [
+            0.352790167948253,
+            0.40620312055761437
+          ],
+          "format_rate": 0.99,
+          "correct_count": 69
+        },
+        "B": {
+          "score": 0.38316949519420773,
+          "score_ci95": [
+            0.35719713392609465,
+            0.41085656937365256
+          ],
+          "format_rate": 1,
+          "correct_count": 67
+        },
+        "C": {
+          "score": 0.38006826159923157,
+          "score_ci95": [
+            0.352790167948253,
+            0.40620312055761437
+          ],
+          "format_rate": 0.99,
+          "correct_count": 69
+        }
+      },
+      "B_minus_A": 0.0031012335949761605,
+      "B_minus_A_ci95": [
+        -0.00911263598855333,
+        0.01767129823589131
+      ],
+      "B_lost": 3,
+      "B_gained": 1,
+      "C_output_match": 100,
+      "C_row_match": 100,
+      "C_exact": true,
+      "archived_A_score": 0.38006826159923157
+    },
+    "refcoco_grounding": {
+      "samples": 100,
+      "clusters": 100,
+      "arms": {
+        "A": {
+          "score": 0.84,
+          "score_ci95": [
+            0.77,
+            0.91
+          ],
+          "format_rate": 0.99,
+          "correct_count": 84
+        },
+        "B": {
+          "score": 0.84,
+          "score_ci95": [
+            0.76,
+            0.91
+          ],
+          "format_rate": 0.99,
+          "correct_count": 84
+        },
+        "C": {
+          "score": 0.84,
+          "score_ci95": [
+            0.77,
+            0.91
+          ],
+          "format_rate": 0.99,
+          "correct_count": 84
+        }
+      },
+      "B_minus_A": 0.0,
+      "B_minus_A_ci95": [
+        -0.040000000000000036,
+        0.040000000000000036
+      ],
+      "B_lost": 2,
+      "B_gained": 2,
+      "C_output_match": 100,
+      "C_row_match": 100,
+      "C_exact": true,
+      "archived_A_score": 0.84
+    },
+    "vqav2": {
+      "samples": 100,
+      "clusters": 100,
+      "arms": {
+        "A": {
+          "score": 0.35666666666666663,
+          "score_ci95": [
+            0.2633333333333333,
+            0.45333333333333337
+          ],
+          "format_rate": 0.58,
+          "correct_count": 34
+        },
+        "B": {
+          "score": 0.44333333333333336,
+          "score_ci95": [
+            0.35,
+            0.54
+          ],
+          "format_rate": 0.66,
+          "correct_count": 43
+        },
+        "C": {
+          "score": 0.35666666666666663,
+          "score_ci95": [
+            0.2633333333333333,
+            0.45333333333333337
+          ],
+          "format_rate": 0.58,
+          "correct_count": 34
+        }
+      },
+      "B_minus_A": 0.08666666666666673,
+      "B_minus_A_ci95": [
+        0.03666666666666668,
+        0.14333333333333337
+      ],
+      "B_lost": 0,
+      "B_gained": 9,
+      "C_output_match": 100,
+      "C_row_match": 100,
+      "C_exact": true,
+      "archived_A_score": 0.35666666666666663
+    }
+  },
+  "receipts": {
+    "pipeline_exit_code": 0,
+    "stages": {
+      "diagnosis": {
+        "exit_code": 0,
+        "finished_utc": "2026-11-29T14:02:03+00:00"
+      },
+      "ehr": {
+        "exit_code": 0,
+        "finished_utc": "2026-11-29T14:08:48+00:00"
+      },
+      "vision": {
+        "exit_code": 0,
+        "finished_utc": "2026-11-29T17:01:25+00:00"
+      }
+    }
+  }
+}
