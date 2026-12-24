@@ -1,0 +1,66 @@
+{
+  "static": {
+    "n": 128,
+    "counts": {
+      "invoked": 42,
+      "first": 42,
+      "prefix_mismatch": 0,
+      "surface_logged": 109,
+      "interface_edited": 13,
+      "repeats": 69,
+      "post_repair": 109,
+      "paired_receipt": 41,
+      "same_final": 29,
+      "gain": 9,
+      "loss": 0,
+      "first_paired": 41,
+      "tool_or_stop_changed": 6,
+      "arguments_only": 10,
+      "same_execution": 25,
+      "full_placeholder": 2,
+      "masked_placeholder": 7,
+      "same_gain": 7,
+      "arguments_gain": 2
+    },
+    "transitions": {
+      "answer_visual_question->answer_visual_question": 30,
+      "inspect_region->inspect_with_feedback": 1,
+      "classify_image->answer_visual_question": 3,
+      "inspect_region->finish": 1,
+      "inspect_region->inspect_region": 5,
+      "answer_visual_question->finish": 1
+    }
+  },
+  "advised_only": {
+    "n": 107,
+    "counts": {
+      "invoked": 42,
+      "first": 42,
+      "prefix_mismatch": 0,
+      "surface_logged": 91,
+      "interface_edited": 12,
+      "repeats": 48,
+      "post_repair": 91,
+      "paired_receipt": 41,
+      "same_final": 29,
+      "gain": 9,
+      "loss": 0,
+      "first_paired": 41,
+      "tool_or_stop_changed": 6,
+      "arguments_only": 10,
+      "same_execution": 25,
+      "full_placeholder": 2,
+      "masked_placeholder": 7,
+      "same_gain": 7,
+      "arguments_gain": 2
+    },
+    "transitions": {
+      "answer_visual_question->answer_visual_question": 30,
+      "inspect_region->inspect_with_feedback": 1,
+      "classify_image->answer_visual_question": 3,
+      "inspect_region->finish": 1,
+      "inspect_region->inspect_region": 5,
+      "answer_visual_question->finish": 1
+    }
+  }
+}

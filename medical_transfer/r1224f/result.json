@@ -1,0 +1,1066 @@
+{
+  "total": {
+    "n": 128,
+    "correct": {
+      "local": 68,
+      "registered": 58,
+      "static": 68,
+      "question": 68,
+      "small": 64,
+      "masked": 59,
+      "gn": 57,
+      "memory": 114,
+      "prior": 79,
+      "outer": 104
+    },
+    "paired": {
+      "registered": {
+        "gain": 14,
+        "loss": 4,
+        "ci": [
+          0.015625,
+          0.140625
+        ]
+      },
+      "static": {
+        "gain": 0,
+        "loss": 0,
+        "ci": [
+          0,
+          0
+        ]
+      },
+      "question": {
+        "gain": 0,
+        "loss": 0,
+        "ci": [
+          0,
+          0
+        ]
+      },
+      "small": {
+        "gain": 4,
+        "loss": 0,
+        "ci": [
+          0.0078125,
+          0.0625
+        ]
+      },
+      "masked": {
+        "gain": 9,
+        "loss": 0,
+        "ci": [
+          0.03125,
+          0.109375
+        ]
+      },
+      "gn": {
+        "gain": 15,
+        "loss": 4,
+        "ci": [
+          0.03125,
+          0.1484375
+        ]
+      },
+      "memory": {
+        "gain": 6,
+        "loss": 52,
+        "ci": [
+          -0.4453125,
+          -0.265625
+        ]
+      },
+      "prior": {
+        "gain": 19,
+        "loss": 30,
+        "ci": [
+          -0.1796875,
+          0.015625
+        ]
+      },
+      "outer": {
+        "gain": 2,
+        "loss": 38,
+        "ci": [
+          -0.3515625,
+          -0.2109375
+        ]
+      }
+    },
+    "counts": {
+      "advised": 107,
+      "global_advised": 109,
+      "advice_diff": 2,
+      "requested": 42,
+      "static_requests": 42,
+      "plain_requests": 0,
+      "advised_and_called": 42,
+      "prefix_issue": 0,
+      "generations": 979,
+      "registered_generations": 1006,
+      "static_generations": 979,
+      "actual_guided_generations": 1146,
+      "failures": 0,
+      "nonempty": 41,
+      "adopted": 21,
+      "ignored_correct": 17,
+      "contradicted_bad": 1,
+      "small_diff": 7,
+      "small_switch": 3,
+      "small_new_stop": 0,
+      "small_gain_switch": 0,
+      "small_loss_switch": 0,
+      "masked_diff": 41,
+      "masked_switch": 6,
+      "masked_new_stop": 2,
+      "masked_gain_switch": 0,
+      "masked_loss_switch": 0
+    }
+  },
+  "tasks": {
+    "0": {
+      "n": 12,
+      "correct": {
+        "local": 1,
+        "registered": 0,
+        "static": 1,
+        "question": 1,
+        "small": 0,
+        "masked": 0,
+        "gn": 0,
+        "memory": 12,
+        "prior": 3,
+        "outer": 12
+      },
+      "paired": {
+        "registered": {
+          "gain": 1,
+          "loss": 0,
+          "ci": [
+            0,
+            0.25
+          ]
+        },
+        "static": {
+          "gain": 0,
+          "loss": 0,
+          "ci": [
+            0,
+            0
+          ]
+        },
+        "question": {
+          "gain": 0,
+          "loss": 0,
+          "ci": [
+            0,
+            0
+          ]
+        },
+        "small": {
+          "gain": 1,
+          "loss": 0,
+          "ci": [
+            0,
+            0.25
+          ]
+        },
+        "masked": {
+          "gain": 1,
+          "loss": 0,
+          "ci": [
+            0,
+            0.25
+          ]
+        },
+        "gn": {
+          "gain": 1,
+          "loss": 0,
+          "ci": [
+            0,
+            0.25
+          ]
+        },
+        "memory": {
+          "gain": 0,
+          "loss": 11,
+          "ci": [
+            -1,
+            -0.75
+          ]
+        },
+        "prior": {
+          "gain": 0,
+          "loss": 2,
+          "ci": [
+            -0.4166666666666667,
+            0
+          ]
+        },
+        "outer": {
+          "gain": 0,
+          "loss": 11,
+          "ci": [
+            -1,
+            -0.75
+          ]
+        }
+      },
+      "counts": {
+        "advised": 12,
+        "global_advised": 12,
+        "advice_diff": 0,
+        "requested": 10,
+        "static_requests": 10,
+        "plain_requests": 0,
+        "advised_and_called": 10,
+        "prefix_issue": 0,
+        "generations": 86,
+        "registered_generations": 96,
+        "static_generations": 86,
+        "actual_guided_generations": 126,
+        "failures": 0,
+        "nonempty": 10,
+        "adopted": 1,
+        "ignored_correct": 9,
+        "contradicted_bad": 0,
+        "small_diff": 1,
+        "small_switch": 0,
+        "small_new_stop": 0,
+        "small_gain_switch": 0,
+        "small_loss_switch": 0,
+        "masked_diff": 10,
+        "masked_switch": 0,
+        "masked_new_stop": 0,
+        "masked_gain_switch": 0,
+        "masked_loss_switch": 0
+      }
+    },
+    "1": {
+      "n": 14,
+      "correct": {
+        "local": 8,
+        "registered": 8,
+        "static": 8,
+        "question": 8,
+        "small": 8,
+        "masked": 8,
+        "gn": 9,
+        "memory": 13,
+        "prior": 8,
+        "outer": 13
+      },
+      "paired": {
+        "registered": {
+          "gain": 0,
+          "loss": 0,
+          "ci": [
+            0,
+            0
+          ]
+        },
+        "static": {
+          "gain": 0,
+          "loss": 0,
+          "ci": [
+            0,
+            0
+          ]
+        },
+        "question": {
+          "gain": 0,
+          "loss": 0,
+          "ci": [
+            0,
+            0
+          ]
+        },
+        "small": {
+          "gain": 0,
+          "loss": 0,
+          "ci": [
+            0,
+            0
+          ]
+        },
+        "masked": {
+          "gain": 0,
+          "loss": 0,
+          "ci": [
+            0,
+            0
+          ]
+        },
+        "gn": {
+          "gain": 0,
+          "loss": 1,
+          "ci": [
+            -0.21428571428571427,
+            0
+          ]
+        },
+        "memory": {
+          "gain": 0,
+          "loss": 5,
+          "ci": [
+            -0.6428571428571429,
+            -0.14285714285714285
+          ]
+        },
+        "prior": {
+          "gain": 0,
+          "loss": 0,
+          "ci": [
+            0,
+            0
+          ]
+        },
+        "outer": {
+          "gain": 0,
+          "loss": 5,
+          "ci": [
+            -0.6428571428571429,
+            -0.14285714285714285
+          ]
+        }
+      },
+      "counts": {
+        "advised": 14,
+        "global_advised": 14,
+        "advice_diff": 0,
+        "requested": 7,
+        "static_requests": 7,
+        "plain_requests": 0,
+        "advised_and_called": 7,
+        "prefix_issue": 0,
+        "generations": 103,
+        "registered_generations": 105,
+        "static_generations": 103,
+        "actual_guided_generations": 130,
+        "failures": 0,
+        "nonempty": 7,
+        "adopted": 6,
+        "ignored_correct": 1,
+        "contradicted_bad": 0,
+        "small_diff": 0,
+        "small_switch": 0,
+        "small_new_stop": 0,
+        "small_gain_switch": 0,
+        "small_loss_switch": 0,
+        "masked_diff": 7,
+        "masked_switch": 2,
+        "masked_new_stop": 2,
+        "masked_gain_switch": 0,
+        "masked_loss_switch": 0
+      }
+    },
+    "2": {
+      "n": 16,
+      "correct": {
+        "local": 11,
+        "registered": 13,
+        "static": 11,
+        "question": 11,
+        "small": 11,
+        "masked": 11,
+        "gn": 13,
+        "memory": 15,
+        "prior": 10,
+        "outer": 15
+      },
+      "paired": {
+        "registered": {
+          "gain": 0,
+          "loss": 2,
+          "ci": [
+            -0.3125,
+            0
+          ]
+        },
+        "static": {
+          "gain": 0,
+          "loss": 0,
+          "ci": [
+            0,
+            0
+          ]
+        },
+        "question": {
+          "gain": 0,
+          "loss": 0,
+          "ci": [
+            0,
+            0
+          ]
+        },
+        "small": {
+          "gain": 0,
+          "loss": 0,
+          "ci": [
+            0,
+            0
+          ]
+        },
+        "masked": {
+          "gain": 0,
+          "loss": 0,
+          "ci": [
+            0,
+            0
+          ]
+        },
+        "gn": {
+          "gain": 0,
+          "loss": 2,
+          "ci": [
+            -0.3125,
+            0
+          ]
+        },
+        "memory": {
+          "gain": 1,
+          "loss": 5,
+          "ci": [
+            -0.5,
+            0
+          ]
+        },
+        "prior": {
+          "gain": 3,
+          "loss": 2,
+          "ci": [
+            -0.1875,
+            0.3125
+          ]
+        },
+        "outer": {
+          "gain": 1,
+          "loss": 5,
+          "ci": [
+            -0.5,
+            0
+          ]
+        }
+      },
+      "counts": {
+        "advised": 14,
+        "global_advised": 16,
+        "advice_diff": 2,
+        "requested": 1,
+        "static_requests": 1,
+        "plain_requests": 0,
+        "advised_and_called": 1,
+        "prefix_issue": 0,
+        "generations": 126,
+        "registered_generations": 127,
+        "static_generations": 126,
+        "actual_guided_generations": 130,
+        "failures": 0,
+        "nonempty": 1,
+        "adopted": 1,
+        "ignored_correct": 0,
+        "contradicted_bad": 0,
+        "small_diff": 1,
+        "small_switch": 1,
+        "small_new_stop": 0,
+        "small_gain_switch": 0,
+        "small_loss_switch": 0,
+        "masked_diff": 1,
+        "masked_switch": 1,
+        "masked_new_stop": 0,
+        "masked_gain_switch": 0,
+        "masked_loss_switch": 0
+      }
+    },
+    "3": {
+      "n": 16,
+      "correct": {
+        "local": 12,
+        "registered": 9,
+        "static": 12,
+        "question": 12,
+        "small": 11,
+        "masked": 11,
+        "gn": 8,
+        "memory": 16,
+        "prior": 9,
+        "outer": 16
+      },
+      "paired": {
+        "registered": {
+          "gain": 5,
+          "loss": 2,
+          "ci": [
+            -0.125,
+            0.5
+          ]
+        },
+        "static": {
+          "gain": 0,
+          "loss": 0,
+          "ci": [
+            0,
+            0
+          ]
+        },
+        "question": {
+          "gain": 0,
+          "loss": 0,
+          "ci": [
+            0,
+            0
+          ]
+        },
+        "small": {
+          "gain": 1,
+          "loss": 0,
+          "ci": [
+            0,
+            0.1875
+          ]
+        },
+        "masked": {
+          "gain": 1,
+          "loss": 0,
+          "ci": [
+            0,
+            0.1875
+          ]
+        },
+        "gn": {
+          "gain": 5,
+          "loss": 1,
+          "ci": [
+            0,
+            0.5
+          ]
+        },
+        "memory": {
+          "gain": 0,
+          "loss": 4,
+          "ci": [
+            -0.5,
+            -0.0625
+          ]
+        },
+        "prior": {
+          "gain": 6,
+          "loss": 3,
+          "ci": [
+            -0.1875,
+            0.5
+          ]
+        },
+        "outer": {
+          "gain": 0,
+          "loss": 4,
+          "ci": [
+            -0.5,
+            -0.0625
+          ]
+        }
+      },
+      "counts": {
+        "advised": 16,
+        "global_advised": 16,
+        "advice_diff": 0,
+        "requested": 5,
+        "static_requests": 5,
+        "plain_requests": 0,
+        "advised_and_called": 5,
+        "prefix_issue": 0,
+        "generations": 123,
+        "registered_generations": 124,
+        "static_generations": 123,
+        "actual_guided_generations": 147,
+        "failures": 0,
+        "nonempty": 5,
+        "adopted": 4,
+        "ignored_correct": 1,
+        "contradicted_bad": 0,
+        "small_diff": 1,
+        "small_switch": 0,
+        "small_new_stop": 0,
+        "small_gain_switch": 0,
+        "small_loss_switch": 0,
+        "masked_diff": 5,
+        "masked_switch": 0,
+        "masked_new_stop": 0,
+        "masked_gain_switch": 0,
+        "masked_loss_switch": 0
+      }
+    },
+    "4": {
+      "n": 20,
+      "correct": {
+        "local": 19,
+        "registered": 14,
+        "static": 19,
+        "question": 19,
+        "small": 19,
+        "masked": 14,
+        "gn": 14,
+        "memory": 20,
+        "prior": 14,
+        "outer": 20
+      },
+      "paired": {
+        "registered": {
+          "gain": 5,
+          "loss": 0,
+          "ci": [
+            0.1,
+            0.45
+          ]
+        },
+        "static": {
+          "gain": 0,
+          "loss": 0,
+          "ci": [
+            0,
+            0
+          ]
+        },
+        "question": {
+          "gain": 0,
+          "loss": 0,
+          "ci": [
+            0,
+            0
+          ]
+        },
+        "small": {
+          "gain": 0,
+          "loss": 0,
+          "ci": [
+            0,
+            0
+          ]
+        },
+        "masked": {
+          "gain": 5,
+          "loss": 0,
+          "ci": [
+            0.1,
+            0.45
+          ]
+        },
+        "gn": {
+          "gain": 5,
+          "loss": 0,
+          "ci": [
+            0.1,
+            0.45
+          ]
+        },
+        "memory": {
+          "gain": 0,
+          "loss": 1,
+          "ci": [
+            -0.15,
+            0
+          ]
+        },
+        "prior": {
+          "gain": 5,
+          "loss": 0,
+          "ci": [
+            0.1,
+            0.45
+          ]
+        },
+        "outer": {
+          "gain": 0,
+          "loss": 1,
+          "ci": [
+            -0.15,
+            0
+          ]
+        }
+      },
+      "counts": {
+        "advised": 20,
+        "global_advised": 20,
+        "advice_diff": 0,
+        "requested": 6,
+        "static_requests": 6,
+        "plain_requests": 0,
+        "advised_and_called": 6,
+        "prefix_issue": 0,
+        "generations": 154,
+        "registered_generations": 160,
+        "static_generations": 154,
+        "actual_guided_generations": 178,
+        "failures": 0,
+        "nonempty": 6,
+        "adopted": 6,
+        "ignored_correct": 0,
+        "contradicted_bad": 0,
+        "small_diff": 0,
+        "small_switch": 0,
+        "small_new_stop": 0,
+        "small_gain_switch": 0,
+        "small_loss_switch": 0,
+        "masked_diff": 6,
+        "masked_switch": 0,
+        "masked_new_stop": 0,
+        "masked_gain_switch": 0,
+        "masked_loss_switch": 0
+      }
+    },
+    "5": {
+      "n": 11,
+      "correct": {
+        "local": 1,
+        "registered": 1,
+        "static": 1,
+        "question": 1,
+        "small": 1,
+        "masked": 1,
+        "gn": 1,
+        "memory": 8,
+        "prior": 8,
+        "outer": 8
+      },
+      "paired": {
+        "registered": {
+          "gain": 0,
+          "loss": 0,
+          "ci": [
+            0,
+            0
+          ]
+        },
+        "static": {
+          "gain": 0,
+          "loss": 0,
+          "ci": [
+            0,
+            0
+          ]
+        },
+        "question": {
+          "gain": 0,
+          "loss": 0,
+          "ci": [
+            0,
+            0
+          ]
+        },
+        "small": {
+          "gain": 0,
+          "loss": 0,
+          "ci": [
+            0,
+            0
+          ]
+        },
+        "masked": {
+          "gain": 0,
+          "loss": 0,
+          "ci": [
+            0,
+            0
+          ]
+        },
+        "gn": {
+          "gain": 0,
+          "loss": 0,
+          "ci": [
+            0,
+            0
+          ]
+        },
+        "memory": {
+          "gain": 0,
+          "loss": 7,
+          "ci": [
+            -0.9090909090909091,
+            -0.36363636363636365
+          ]
+        },
+        "prior": {
+          "gain": 0,
+          "loss": 7,
+          "ci": [
+            -0.9090909090909091,
+            -0.36363636363636365
+          ]
+        },
+        "outer": {
+          "gain": 0,
+          "loss": 7,
+          "ci": [
+            -0.9090909090909091,
+            -0.36363636363636365
+          ]
+        }
+      },
+      "counts": {
+        "advised": 11,
+        "global_advised": 11,
+        "advice_diff": 0,
+        "requested": 10,
+        "static_requests": 10,
+        "plain_requests": 0,
+        "advised_and_called": 10,
+        "prefix_issue": 0,
+        "generations": 78,
+        "registered_generations": 85,
+        "static_generations": 78,
+        "actual_guided_generations": 114,
+        "failures": 0,
+        "nonempty": 9,
+        "adopted": 1,
+        "ignored_correct": 6,
+        "contradicted_bad": 0,
+        "small_diff": 1,
+        "small_switch": 1,
+        "small_new_stop": 0,
+        "small_gain_switch": 0,
+        "small_loss_switch": 0,
+        "masked_diff": 9,
+        "masked_switch": 2,
+        "masked_new_stop": 0,
+        "masked_gain_switch": 0,
+        "masked_loss_switch": 0
+      }
+    },
+    "6": {
+      "n": 20,
+      "correct": {
+        "local": 12,
+        "registered": 9,
+        "static": 12,
+        "question": 12,
+        "small": 10,
+        "masked": 10,
+        "gn": 8,
+        "memory": 16,
+        "prior": 15,
+        "outer": 16
+      },
+      "paired": {
+        "registered": {
+          "gain": 3,
+          "loss": 0,
+          "ci": [
+            0,
+            0.3
+          ]
+        },
+        "static": {
+          "gain": 0,
+          "loss": 0,
+          "ci": [
+            0,
+            0
+          ]
+        },
+        "question": {
+          "gain": 0,
+          "loss": 0,
+          "ci": [
+            0,
+            0
+          ]
+        },
+        "small": {
+          "gain": 2,
+          "loss": 0,
+          "ci": [
+            0,
+            0.25
+          ]
+        },
+        "masked": {
+          "gain": 2,
+          "loss": 0,
+          "ci": [
+            0,
+            0.25
+          ]
+        },
+        "gn": {
+          "gain": 4,
+          "loss": 0,
+          "ci": [
+            0.05,
+            0.4
+          ]
+        },
+        "memory": {
+          "gain": 1,
+          "loss": 5,
+          "ci": [
+            -0.4,
+            0
+          ]
+        },
+        "prior": {
+          "gain": 1,
+          "loss": 4,
+          "ci": [
+            -0.35,
+            0.05
+          ]
+        },
+        "outer": {
+          "gain": 1,
+          "loss": 5,
+          "ci": [
+            -0.4,
+            0
+          ]
+        }
+      },
+      "counts": {
+        "advised": 20,
+        "global_advised": 20,
+        "advice_diff": 0,
+        "requested": 3,
+        "static_requests": 3,
+        "plain_requests": 0,
+        "advised_and_called": 3,
+        "prefix_issue": 0,
+        "generations": 157,
+        "registered_generations": 157,
+        "static_generations": 157,
+        "actual_guided_generations": 169,
+        "failures": 0,
+        "nonempty": 3,
+        "adopted": 2,
+        "ignored_correct": 0,
+        "contradicted_bad": 1,
+        "small_diff": 3,
+        "small_switch": 1,
+        "small_new_stop": 0,
+        "small_gain_switch": 0,
+        "small_loss_switch": 0,
+        "masked_diff": 3,
+        "masked_switch": 1,
+        "masked_new_stop": 0,
+        "masked_gain_switch": 0,
+        "masked_loss_switch": 0
+      }
+    },
+    "7": {
+      "n": 19,
+      "correct": {
+        "local": 4,
+        "registered": 4,
+        "static": 4,
+        "question": 4,
+        "small": 4,
+        "masked": 4,
+        "gn": 4,
+        "memory": 14,
+        "prior": 12,
+        "outer": 4
+      },
+      "paired": {
+        "registered": {
+          "gain": 0,
+          "loss": 0,
+          "ci": [
+            0,
+            0
+          ]
+        },
+        "static": {
+          "gain": 0,
+          "loss": 0,
+          "ci": [
+            0,
+            0
+          ]
+        },
+        "question": {
+          "gain": 0,
+          "loss": 0,
+          "ci": [
+            0,
+            0
+          ]
+        },
+        "small": {
+          "gain": 0,
+          "loss": 0,
+          "ci": [
+            0,
+            0
+          ]
+        },
+        "masked": {
+          "gain": 0,
+          "loss": 0,
+          "ci": [
+            0,
+            0
+          ]
+        },
+        "gn": {
+          "gain": 0,
+          "loss": 0,
+          "ci": [
+            0,
+            0
+          ]
+        },
+        "memory": {
+          "gain": 4,
+          "loss": 14,
+          "ci": [
+            -0.8421052631578947,
+            -0.15789473684210525
+          ]
+        },
+        "prior": {
+          "gain": 4,
+          "loss": 12,
+          "ci": [
+            -0.7368421052631579,
+            -0.05263157894736842
+          ]
+        },
+        "outer": {
+          "gain": 0,
+          "loss": 0,
+          "ci": [
+            0,
+            0
+          ]
+        }
+      },
+      "counts": {
+        "advised": 0,
+        "global_advised": 0,
+        "advice_diff": 0,
+        "requested": 0,
+        "static_requests": 0,
+        "plain_requests": 0,
+        "advised_and_called": 0,
+        "prefix_issue": 0,
+        "generations": 152,
+        "registered_generations": 152,
+        "static_generations": 152,
+        "actual_guided_generations": 152,
+        "failures": 0,
+        "nonempty": 0,
+        "adopted": 0,
+        "ignored_correct": 0,
+        "contradicted_bad": 0,
+        "small_diff": 0,
+        "small_switch": 0,
+        "small_new_stop": 0,
+        "small_gain_switch": 0,
+        "small_loss_switch": 0,
+        "masked_diff": 0,
+        "masked_switch": 0,
+        "masked_new_stop": 0,
+        "masked_gain_switch": 0,
+        "masked_loss_switch": 0
+      }
+    }
+  }
+}

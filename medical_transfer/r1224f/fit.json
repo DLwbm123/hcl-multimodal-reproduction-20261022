@@ -1,0 +1,66 @@
+[
+  {
+    "n": 96,
+    "direct_correct": 0,
+    "accepted": 96,
+    "gains": 92,
+    "harms": 0,
+    "mean": 0.9583333333333334
+  },
+  {
+    "n": 96,
+    "direct_correct": 40,
+    "accepted": 96,
+    "gains": 53,
+    "harms": 2,
+    "mean": 0.53125
+  },
+  {
+    "n": 96,
+    "direct_correct": 73,
+    "accepted": 96,
+    "gains": 23,
+    "harms": 6,
+    "mean": 0.17708333333333334
+  },
+  {
+    "n": 96,
+    "direct_correct": 0,
+    "accepted": 96,
+    "gains": 87,
+    "harms": 0,
+    "mean": 0.90625
+  },
+  {
+    "n": 96,
+    "direct_correct": 21,
+    "accepted": 96,
+    "gains": 74,
+    "harms": 0,
+    "mean": 0.7708333333333334
+  },
+  {
+    "n": 96,
+    "direct_correct": 1,
+    "accepted": 88,
+    "gains": 72,
+    "harms": 0,
+    "mean": 0.75
+  },
+  {
+    "n": 96,
+    "direct_correct": 38,
+    "accepted": 96,
+    "gains": 53,
+    "harms": 3,
+    "mean": 0.5208333333333334
+  },
+  {
+    "n": 96,
+    "direct_correct": 51,
+    "accepted": 0,
+    "gains": 0,
+    "harms": 0,
+    "mean": 0
+  }
+]
