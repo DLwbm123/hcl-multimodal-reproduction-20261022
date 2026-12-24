@@ -1,0 +1,319 @@
+{
+  "visual": {
+    "feedback": 768,
+    "removed_groups": 0,
+    "rules": [
+      {
+        "task": 0,
+        "n": 96,
+        "queries": 1,
+        "threshold": 0.013798484812032663,
+        "covered": 96,
+        "hits": 92,
+        "lower": 0.9103819406983751
+      },
+      {
+        "task": 1,
+        "n": 96,
+        "queries": 4,
+        "threshold": 0.03802060089064224,
+        "covered": 96,
+        "hits": 91,
+        "lower": 0.896857730805463
+      },
+      {
+        "task": 2,
+        "n": 96,
+        "queries": 5,
+        "threshold": 0.04091139899330298,
+        "covered": 96,
+        "hits": 90,
+        "lower": 0.8836764863091491
+      },
+      {
+        "task": 3,
+        "n": 96,
+        "queries": 14,
+        "threshold": 0.004787678904296211,
+        "covered": 96,
+        "hits": 87,
+        "lower": 0.8455888577303119
+      },
+      {
+        "task": 4,
+        "n": 96,
+        "queries": 7,
+        "threshold": 0.127913528676612,
+        "covered": 96,
+        "hits": 95,
+        "lower": 0.954654783279594
+      },
+      {
+        "task": 5,
+        "n": 96,
+        "queries": 2,
+        "threshold": 0.09105441239876749,
+        "covered": 88,
+        "hits": 73,
+        "lower": 0.7540328192529905
+      },
+      {
+        "task": 6,
+        "n": 96,
+        "queries": 5,
+        "threshold": 0.0044571126013714935,
+        "covered": 96,
+        "hits": 88,
+        "lower": 0.8580834970156601
+      },
+      {
+        "task": 7,
+        "n": 96,
+        "queries": 1,
+        "threshold": null,
+        "covered": 0,
+        "hits": 0,
+        "lower": null
+      }
+    ],
+    "GN": {
+      "n": 100,
+      "correct": {
+        "before": 57,
+        "after": 67,
+        "always": 68,
+        "majority": 52,
+        "knn": 65
+      },
+      "gain": 11,
+      "loss": 1,
+      "kept": 56,
+      "ci": [
+        0.04,
+        0.17
+      ],
+      "eligible": 39,
+      "early": 38,
+      "without_constant": {
+        "n": 81,
+        "correct": {
+          "before": 38,
+          "after": 48,
+          "always": 49,
+          "majority": 33,
+          "knn": 46
+        },
+        "gain": 11,
+        "loss": 1,
+        "kept": 37
+      }
+    }
+  },
+  "history": {
+    "feedback": 768,
+    "removed_groups": 0,
+    "rules": [
+      {
+        "task": 0,
+        "n": 96,
+        "queries": 6,
+        "threshold": 0.013798484812032663,
+        "covered": 96,
+        "hits": 92,
+        "lower": 0.9103819406983751
+      },
+      {
+        "task": 3,
+        "n": 96,
+        "queries": 2,
+        "threshold": 0.004787678904296211,
+        "covered": 96,
+        "hits": 87,
+        "lower": 0.8455888577303119
+      },
+      {
+        "task": 6,
+        "n": 96,
+        "queries": 1,
+        "threshold": 0.0044571126013714935,
+        "covered": 96,
+        "hits": 88,
+        "lower": 0.8580834970156601
+      }
+    ],
+    "GN": {
+      "n": 72,
+      "correct": {
+        "before": 36,
+        "after": 43,
+        "always": 43,
+        "majority": 37,
+        "knn": 41
+      },
+      "gain": 7,
+      "loss": 0,
+      "kept": 36,
+      "ci": [
+        0.029850746268656716,
+        0.16901408450704225
+      ],
+      "eligible": 9,
+      "early": 9,
+      "without_constant": {
+        "n": 61,
+        "correct": {
+          "before": 25,
+          "after": 32,
+          "always": 32,
+          "majority": 26,
+          "knn": 30
+        },
+        "gain": 7,
+        "loss": 0,
+        "kept": 25
+      }
+    }
+  },
+  "stable": {
+    "feedback": 674,
+    "removed_groups": 74,
+    "rules": [
+      {
+        "task": 0,
+        "n": 83,
+        "queries": 3,
+        "threshold": 0.025265113986798537,
+        "covered": 83,
+        "hits": 79,
+        "lower": 0.8969066111842857
+      },
+      {
+        "task": 1,
+        "n": 87,
+        "queries": 6,
+        "threshold": 0.028534302486815655,
+        "covered": 87,
+        "hits": 82,
+        "lower": 0.8866159084316128
+      },
+      {
+        "task": 2,
+        "n": 84,
+        "queries": 11,
+        "threshold": 0.048746098664394555,
+        "covered": 84,
+        "hits": 77,
+        "lower": 0.8531411652589287
+      },
+      {
+        "task": 3,
+        "n": 80,
+        "queries": 28,
+        "threshold": 0.05683774786403506,
+        "covered": 80,
+        "hits": 71,
+        "lower": 0.8162842279136446
+      },
+      {
+        "task": 4,
+        "n": 82,
+        "queries": 18,
+        "threshold": 0.03967046554215692,
+        "covered": 82,
+        "hits": 81,
+        "lower": 0.9471735783285087
+      },
+      {
+        "task": 5,
+        "n": 86,
+        "queries": 5,
+        "threshold": 0.1581538376321147,
+        "covered": 75,
+        "hits": 63,
+        "lower": 0.7587381061618181
+      },
+      {
+        "task": 6,
+        "n": 88,
+        "queries": 11,
+        "threshold": 0.039983043909127325,
+        "covered": 88,
+        "hits": 77,
+        "lower": 0.8056121404538467
+      },
+      {
+        "task": 7,
+        "n": 84,
+        "queries": 3,
+        "threshold": null,
+        "covered": 0,
+        "hits": 0,
+        "lower": null
+      }
+    ],
+    "GR": {
+      "n": 200,
+      "correct": {
+        "before": 73,
+        "after": 117,
+        "always": 121,
+        "majority": 97,
+        "knn": 114
+      },
+      "gain": 45,
+      "loss": 1,
+      "kept": 72,
+      "ci": [
+        0.16,
+        0.28
+      ],
+      "eligible": 85,
+      "early": 81,
+      "without_constant": {
+        "n": 173,
+        "correct": {
+          "before": 50,
+          "after": 94,
+          "always": 98,
+          "majority": 74,
+          "knn": 91
+        },
+        "gain": 45,
+        "loss": 1,
+        "kept": 49
+      }
+    },
+    "GN": {
+      "n": 200,
+      "correct": {
+        "before": 36,
+        "after": 93,
+        "always": 97,
+        "majority": 73,
+        "knn": 90
+      },
+      "gain": 58,
+      "loss": 1,
+      "kept": 35,
+      "ci": [
+        0.22,
+        0.35
+      ],
+      "eligible": 85,
+      "early": 81,
+      "without_constant": {
+        "n": 173,
+        "correct": {
+          "before": 35,
+          "after": 92,
+          "always": 96,
+          "majority": 72,
+          "knn": 89
+        },
+        "gain": 58,
+        "loss": 1,
+        "kept": 34
+      }
+    }
+  }
+}
