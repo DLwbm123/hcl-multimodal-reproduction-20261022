@@ -1,0 +1,42 @@
+[
+  {
+    "n": 96,
+    "direct": 0,
+    "specialist_then_direct": 92
+  },
+  {
+    "n": 96,
+    "direct": 40,
+    "specialist_then_direct": 91
+  },
+  {
+    "n": 96,
+    "direct": 73,
+    "specialist_then_direct": 90
+  },
+  {
+    "n": 96,
+    "direct": 0,
+    "specialist_then_direct": 87
+  },
+  {
+    "n": 96,
+    "direct": 21,
+    "specialist_then_direct": 95
+  },
+  {
+    "n": 96,
+    "direct": 1,
+    "specialist_then_direct": 73
+  },
+  {
+    "n": 96,
+    "direct": 38,
+    "specialist_then_direct": 88
+  },
+  {
+    "n": 96,
+    "direct": 51,
+    "specialist_then_direct": 51
+  }
+]
