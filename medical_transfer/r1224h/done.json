@@ -1,0 +1,7 @@
+{
+  "episodes": 240,
+  "unchanged": true,
+  "peak_bytes": 18186148352,
+  "gpu": "NVIDIA RTX PRO 5000 72GB Blackwell",
+  "torch": "2.7.1+cu128"
+}

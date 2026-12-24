@@ -1,0 +1,77 @@
+{
+  "stats": [
+    {
+      "features_bytes": 1376256,
+      "parameters_bytes": 100376,
+      "classes": 3,
+      "dimension": 3584,
+      "rows": 96,
+      "max_error": 8.608878832028211e-07,
+      "discrepancies": 0
+    },
+    {
+      "features_bytes": 1376256,
+      "parameters_bytes": 100376,
+      "classes": 3,
+      "dimension": 3584,
+      "rows": 96,
+      "max_error": 5.325009299061989e-07,
+      "discrepancies": 0
+    },
+    {
+      "features_bytes": 1376256,
+      "parameters_bytes": 100376,
+      "classes": 3,
+      "dimension": 3584,
+      "rows": 96,
+      "max_error": 5.14264954509791e-07,
+      "discrepancies": 0
+    },
+    {
+      "features_bytes": 1376256,
+      "parameters_bytes": 129056,
+      "classes": 4,
+      "dimension": 3584,
+      "rows": 96,
+      "max_error": 5.800657188193004e-07,
+      "discrepancies": 0
+    },
+    {
+      "features_bytes": 1376256,
+      "parameters_bytes": 71696,
+      "classes": 2,
+      "dimension": 3584,
+      "rows": 96,
+      "max_error": 4.498437932154431e-07,
+      "discrepancies": 0
+    },
+    {
+      "features_bytes": 1376256,
+      "parameters_bytes": 186416,
+      "classes": 6,
+      "dimension": 3584,
+      "rows": 96,
+      "max_error": 7.81359070167742e-07,
+      "discrepancies": 0
+    },
+    {
+      "features_bytes": 1376256,
+      "parameters_bytes": 129056,
+      "classes": 4,
+      "dimension": 3584,
+      "rows": 96,
+      "max_error": 9.860924838900331e-07,
+      "discrepancies": 0
+    },
+    {
+      "features_bytes": 1376256,
+      "parameters_bytes": 100376,
+      "classes": 3,
+      "dimension": 3584,
+      "rows": 96,
+      "max_error": 1.2586023092620024e-06,
+      "discrepancies": 0
+    }
+  ],
+  "seconds": 0.20751878712326288
+}
