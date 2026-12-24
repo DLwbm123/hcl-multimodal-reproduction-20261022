@@ -1,0 +1,1702 @@
+{
+  "total": {
+    "n": 240,
+    "correct": {
+      "gn": 81,
+      "direct": 73,
+      "policy": 159,
+      "small": 131,
+      "always": 169,
+      "direct_return": 164,
+      "knn": 154,
+      "prior": 112
+    },
+    "comparisons": {
+      "gn": {
+        "better": 81,
+        "worse": 3,
+        "ci": [
+          0.275,
+          0.375
+        ]
+      },
+      "direct": {
+        "better": 104,
+        "worse": 18,
+        "ci": [
+          0.29583333333333334,
+          0.42083333333333334
+        ]
+      },
+      "small": {
+        "better": 31,
+        "worse": 3,
+        "ci": [
+          0.075,
+          0.15833333333333333
+        ]
+      },
+      "always": {
+        "better": 3,
+        "worse": 13,
+        "ci": [
+          -0.07083333333333333,
+          -0.0125
+        ]
+      },
+      "direct_return": {
+        "better": 10,
+        "worse": 15,
+        "ci": [
+          -0.05416666666666667,
+          0.016666666666666666
+        ]
+      },
+      "knn": {
+        "better": 10,
+        "worse": 5,
+        "ci": [
+          -0.0125,
+          0.05416666666666667
+        ]
+      },
+      "prior": {
+        "better": 50,
+        "worse": 3,
+        "ci": [
+          0.14583333333333334,
+          0.24583333333333332
+        ]
+      }
+    },
+    "activity": {
+      "intent_ok": 236,
+      "invalid": 0,
+      "requested": 196,
+      "wrong_tool": 4,
+      "early": 167,
+      "early24": 101,
+      "wrong_takeover": 4,
+      "failed_gn": 4,
+      "wrong_takeover_damage": 0,
+      "early_gn": 63,
+      "early_correct": 141,
+      "gn_generations": 1896,
+      "policy_generations": 806,
+      "policy_with_direct_generations": 313,
+      "extra_image_encodings": 196
+    }
+  },
+  "known": {
+    "n": 192,
+    "correct": {
+      "gn": 71,
+      "direct": 67,
+      "policy": 149,
+      "small": 121,
+      "always": 159,
+      "direct_return": 158,
+      "knn": 144,
+      "prior": 102
+    },
+    "comparisons": {
+      "gn": {
+        "better": 81,
+        "worse": 3,
+        "ci": [
+          0.34375,
+          0.46875
+        ]
+      },
+      "direct": {
+        "better": 97,
+        "worse": 15,
+        "ci": [
+          0.3541666666666667,
+          0.5
+        ]
+      },
+      "small": {
+        "better": 31,
+        "worse": 3,
+        "ci": [
+          0.09375,
+          0.19791666666666666
+        ]
+      },
+      "always": {
+        "better": 3,
+        "worse": 13,
+        "ci": [
+          -0.08854166666666667,
+          -0.015625
+        ]
+      },
+      "direct_return": {
+        "better": 3,
+        "worse": 12,
+        "ci": [
+          -0.08333333333333333,
+          -0.010416666666666666
+        ]
+      },
+      "knn": {
+        "better": 10,
+        "worse": 5,
+        "ci": [
+          -0.015625,
+          0.06770833333333333
+        ]
+      },
+      "prior": {
+        "better": 50,
+        "worse": 3,
+        "ci": [
+          0.18229166666666666,
+          0.3072916666666667
+        ]
+      }
+    },
+    "activity": {
+      "intent_ok": 192,
+      "invalid": 0,
+      "requested": 192,
+      "wrong_tool": 0,
+      "early": 163,
+      "early24": 101,
+      "wrong_takeover": 0,
+      "failed_gn": 0,
+      "wrong_takeover_damage": 0,
+      "early_gn": 63,
+      "early_correct": 141,
+      "gn_generations": 1530,
+      "policy_generations": 424,
+      "policy_with_direct_generations": 221,
+      "extra_image_encodings": 192
+    }
+  },
+  "unsupported": {
+    "n": 48,
+    "correct": {
+      "gn": 10,
+      "direct": 6,
+      "policy": 10,
+      "small": 10,
+      "always": 10,
+      "direct_return": 6,
+      "knn": 10,
+      "prior": 10
+    },
+    "comparisons": {
+      "gn": {
+        "better": 0,
+        "worse": 0,
+        "ci": [
+          0,
+          0
+        ]
+      },
+      "direct": {
+        "better": 7,
+        "worse": 3,
+        "ci": [
+          0,
+          0.16666666666666666
+        ]
+      },
+      "small": {
+        "better": 0,
+        "worse": 0,
+        "ci": [
+          0,
+          0
+        ]
+      },
+      "always": {
+        "better": 0,
+        "worse": 0,
+        "ci": [
+          0,
+          0
+        ]
+      },
+      "direct_return": {
+        "better": 7,
+        "worse": 3,
+        "ci": [
+          0,
+          0.16666666666666666
+        ]
+      },
+      "knn": {
+        "better": 0,
+        "worse": 0,
+        "ci": [
+          0,
+          0
+        ]
+      },
+      "prior": {
+        "better": 0,
+        "worse": 0,
+        "ci": [
+          0,
+          0
+        ]
+      }
+    },
+    "activity": {
+      "intent_ok": 44,
+      "invalid": 0,
+      "requested": 4,
+      "wrong_tool": 4,
+      "early": 4,
+      "early24": 0,
+      "wrong_takeover": 4,
+      "failed_gn": 4,
+      "wrong_takeover_damage": 0,
+      "early_gn": 0,
+      "early_correct": 0,
+      "gn_generations": 366,
+      "policy_generations": 382,
+      "policy_with_direct_generations": 92,
+      "extra_image_encodings": 4
+    }
+  },
+  "form_accuracy": {
+    "covered": 16,
+    "unsupported": 11
+  },
+  "text_actions": [
+    {
+      "t": 13,
+      "form": 1,
+      "chosen": "general_visual_agent",
+      "expected": "general_visual_agent",
+      "correct": true
+    },
+    {
+      "t": 10,
+      "form": 1,
+      "chosen": "general_visual_agent",
+      "expected": "general_visual_agent",
+      "correct": true
+    },
+    {
+      "t": 8,
+      "form": 0,
+      "chosen": "instrument_count",
+      "expected": "general_visual_agent",
+      "correct": false
+    },
+    {
+      "t": 2,
+      "form": 0,
+      "chosen": "instrument_count",
+      "expected": "instrument_count",
+      "correct": true
+    },
+    {
+      "t": 0,
+      "form": 0,
+      "chosen": "abnormality_types",
+      "expected": "abnormality_types",
+      "correct": true
+    },
+    {
+      "t": 4,
+      "form": 1,
+      "chosen": "procedure_type",
+      "expected": "procedure_type",
+      "correct": true
+    },
+    {
+      "t": 7,
+      "form": 1,
+      "chosen": "finding_visibility",
+      "expected": "finding_visibility",
+      "correct": true
+    },
+    {
+      "t": 1,
+      "form": 1,
+      "chosen": "polyp_count",
+      "expected": "polyp_count",
+      "correct": true
+    },
+    {
+      "t": 6,
+      "form": 0,
+      "chosen": "finding_count",
+      "expected": "finding_count",
+      "correct": true
+    },
+    {
+      "t": 12,
+      "form": 1,
+      "chosen": "general_visual_agent",
+      "expected": "general_visual_agent",
+      "correct": true
+    },
+    {
+      "t": 7,
+      "form": 0,
+      "chosen": "finding_visibility",
+      "expected": "finding_visibility",
+      "correct": true
+    },
+    {
+      "t": 10,
+      "form": 0,
+      "chosen": "general_visual_agent",
+      "expected": "general_visual_agent",
+      "correct": true
+    },
+    {
+      "t": 4,
+      "form": 0,
+      "chosen": "procedure_type",
+      "expected": "procedure_type",
+      "correct": true
+    },
+    {
+      "t": 5,
+      "form": 0,
+      "chosen": "polyp_type",
+      "expected": "polyp_type",
+      "correct": true
+    },
+    {
+      "t": 0,
+      "form": 1,
+      "chosen": "abnormality_types",
+      "expected": "abnormality_types",
+      "correct": true
+    },
+    {
+      "t": 11,
+      "form": 0,
+      "chosen": "general_visual_agent",
+      "expected": "general_visual_agent",
+      "correct": true
+    },
+    {
+      "t": 3,
+      "form": 0,
+      "chosen": "instrument_types",
+      "expected": "instrument_types",
+      "correct": true
+    },
+    {
+      "t": 3,
+      "form": 1,
+      "chosen": "instrument_types",
+      "expected": "instrument_types",
+      "correct": true
+    },
+    {
+      "t": 2,
+      "form": 1,
+      "chosen": "instrument_count",
+      "expected": "instrument_count",
+      "correct": true
+    },
+    {
+      "t": 8,
+      "form": 1,
+      "chosen": "general_visual_agent",
+      "expected": "general_visual_agent",
+      "correct": true
+    },
+    {
+      "t": 5,
+      "form": 1,
+      "chosen": "polyp_type",
+      "expected": "polyp_type",
+      "correct": true
+    },
+    {
+      "t": 1,
+      "form": 0,
+      "chosen": "polyp_count",
+      "expected": "polyp_count",
+      "correct": true
+    },
+    {
+      "t": 6,
+      "form": 1,
+      "chosen": "finding_count",
+      "expected": "finding_count",
+      "correct": true
+    },
+    {
+      "t": 9,
+      "form": 1,
+      "chosen": "general_visual_agent",
+      "expected": "general_visual_agent",
+      "correct": true
+    },
+    {
+      "t": 9,
+      "form": 0,
+      "chosen": "general_visual_agent",
+      "expected": "general_visual_agent",
+      "correct": true
+    },
+    {
+      "t": 13,
+      "form": 0,
+      "chosen": "general_visual_agent",
+      "expected": "general_visual_agent",
+      "correct": true
+    },
+    {
+      "t": 12,
+      "form": 0,
+      "chosen": "general_visual_agent",
+      "expected": "general_visual_agent",
+      "correct": true
+    },
+    {
+      "t": 11,
+      "form": 1,
+      "chosen": "general_visual_agent",
+      "expected": "general_visual_agent",
+      "correct": true
+    }
+  ],
+  "per_task": [
+    {
+      "n": 24,
+      "correct": {
+        "gn": 1,
+        "direct": 0,
+        "policy": 21,
+        "small": 19,
+        "always": 21,
+        "direct_return": 21,
+        "knn": 21,
+        "prior": 8
+      },
+      "comparisons": {
+        "gn": {
+          "better": 20,
+          "worse": 0,
+          "ci": [
+            0.6666666666666666,
+            0.9583333333333334
+          ]
+        },
+        "direct": {
+          "better": 21,
+          "worse": 0,
+          "ci": [
+            0.75,
+            1
+          ]
+        },
+        "small": {
+          "better": 3,
+          "worse": 1,
+          "ci": [
+            -0.08333333333333333,
+            0.25
+          ]
+        },
+        "always": {
+          "better": 0,
+          "worse": 0,
+          "ci": [
+            0,
+            0
+          ]
+        },
+        "direct_return": {
+          "better": 0,
+          "worse": 0,
+          "ci": [
+            0,
+            0
+          ]
+        },
+        "knn": {
+          "better": 1,
+          "worse": 1,
+          "ci": [
+            -0.125,
+            0.125
+          ]
+        },
+        "prior": {
+          "better": 14,
+          "worse": 1,
+          "ci": [
+            0.2916666666666667,
+            0.75
+          ]
+        }
+      },
+      "activity": {
+        "intent_ok": 24,
+        "invalid": 0,
+        "requested": 24,
+        "wrong_tool": 0,
+        "early": 24,
+        "early24": 20,
+        "wrong_takeover": 0,
+        "failed_gn": 0,
+        "wrong_takeover_damage": 0,
+        "early_gn": 1,
+        "early_correct": 21,
+        "gn_generations": 189,
+        "policy_generations": 24,
+        "policy_with_direct_generations": 24,
+        "extra_image_encodings": 24
+      }
+    },
+    {
+      "n": 24,
+      "correct": {
+        "gn": 17,
+        "direct": 13,
+        "policy": 20,
+        "small": 20,
+        "always": 20,
+        "direct_return": 20,
+        "knn": 19,
+        "prior": 14
+      },
+      "comparisons": {
+        "gn": {
+          "better": 4,
+          "worse": 1,
+          "ci": [
+            -0.041666666666666664,
+            0.2916666666666667
+          ]
+        },
+        "direct": {
+          "better": 8,
+          "worse": 1,
+          "ci": [
+            0.08333333333333333,
+            0.5
+          ]
+        },
+        "small": {
+          "better": 0,
+          "worse": 0,
+          "ci": [
+            0,
+            0
+          ]
+        },
+        "always": {
+          "better": 0,
+          "worse": 0,
+          "ci": [
+            0,
+            0
+          ]
+        },
+        "direct_return": {
+          "better": 0,
+          "worse": 0,
+          "ci": [
+            0,
+            0
+          ]
+        },
+        "knn": {
+          "better": 1,
+          "worse": 0,
+          "ci": [
+            0,
+            0.125
+          ]
+        },
+        "prior": {
+          "better": 6,
+          "worse": 0,
+          "ci": [
+            0.08333333333333333,
+            0.4166666666666667
+          ]
+        }
+      },
+      "activity": {
+        "intent_ok": 24,
+        "invalid": 0,
+        "requested": 24,
+        "wrong_tool": 0,
+        "early": 24,
+        "early24": 24,
+        "wrong_takeover": 0,
+        "failed_gn": 0,
+        "wrong_takeover_damage": 0,
+        "early_gn": 17,
+        "early_correct": 20,
+        "gn_generations": 189,
+        "policy_generations": 24,
+        "policy_with_direct_generations": 24,
+        "extra_image_encodings": 24
+      }
+    },
+    {
+      "n": 24,
+      "correct": {
+        "gn": 16,
+        "direct": 20,
+        "policy": 22,
+        "small": 16,
+        "always": 22,
+        "direct_return": 23,
+        "knn": 21,
+        "prior": 15
+      },
+      "comparisons": {
+        "gn": {
+          "better": 7,
+          "worse": 1,
+          "ci": [
+            0.041666666666666664,
+            0.4583333333333333
+          ]
+        },
+        "direct": {
+          "better": 4,
+          "worse": 2,
+          "ci": [
+            -0.125,
+            0.2916666666666667
+          ]
+        },
+        "small": {
+          "better": 7,
+          "worse": 1,
+          "ci": [
+            0.041666666666666664,
+            0.4583333333333333
+          ]
+        },
+        "always": {
+          "better": 0,
+          "worse": 0,
+          "ci": [
+            0,
+            0
+          ]
+        },
+        "direct_return": {
+          "better": 0,
+          "worse": 1,
+          "ci": [
+            -0.125,
+            0
+          ]
+        },
+        "knn": {
+          "better": 1,
+          "worse": 0,
+          "ci": [
+            0,
+            0.125
+          ]
+        },
+        "prior": {
+          "better": 7,
+          "worse": 0,
+          "ci": [
+            0.125,
+            0.4583333333333333
+          ]
+        }
+      },
+      "activity": {
+        "intent_ok": 24,
+        "invalid": 0,
+        "requested": 24,
+        "wrong_tool": 0,
+        "early": 22,
+        "early24": 0,
+        "wrong_takeover": 0,
+        "failed_gn": 0,
+        "wrong_takeover_damage": 0,
+        "early_gn": 15,
+        "early_correct": 21,
+        "gn_generations": 192,
+        "policy_generations": 40,
+        "policy_with_direct_generations": 26,
+        "extra_image_encodings": 24
+      }
+    },
+    {
+      "n": 24,
+      "correct": {
+        "gn": 3,
+        "direct": 3,
+        "policy": 18,
+        "small": 14,
+        "always": 18,
+        "direct_return": 18,
+        "knn": 15,
+        "prior": 9
+      },
+      "comparisons": {
+        "gn": {
+          "better": 15,
+          "worse": 0,
+          "ci": [
+            0.4166666666666667,
+            0.8333333333333334
+          ]
+        },
+        "direct": {
+          "better": 15,
+          "worse": 0,
+          "ci": [
+            0.4166666666666667,
+            0.7916666666666666
+          ]
+        },
+        "small": {
+          "better": 4,
+          "worse": 0,
+          "ci": [
+            0.041666666666666664,
+            0.3333333333333333
+          ]
+        },
+        "always": {
+          "better": 0,
+          "worse": 0,
+          "ci": [
+            0,
+            0
+          ]
+        },
+        "direct_return": {
+          "better": 0,
+          "worse": 0,
+          "ci": [
+            0,
+            0
+          ]
+        },
+        "knn": {
+          "better": 4,
+          "worse": 1,
+          "ci": [
+            -0.041666666666666664,
+            0.2916666666666667
+          ]
+        },
+        "prior": {
+          "better": 9,
+          "worse": 0,
+          "ci": [
+            0.16666666666666666,
+            0.5833333333333334
+          ]
+        }
+      },
+      "activity": {
+        "intent_ok": 24,
+        "invalid": 0,
+        "requested": 24,
+        "wrong_tool": 0,
+        "early": 24,
+        "early24": 18,
+        "wrong_takeover": 0,
+        "failed_gn": 0,
+        "wrong_takeover_damage": 0,
+        "early_gn": 3,
+        "early_correct": 18,
+        "gn_generations": 194,
+        "policy_generations": 24,
+        "policy_with_direct_generations": 24,
+        "extra_image_encodings": 24
+      }
+    },
+    {
+      "n": 24,
+      "correct": {
+        "gn": 12,
+        "direct": 12,
+        "policy": 23,
+        "small": 23,
+        "always": 23,
+        "direct_return": 24,
+        "knn": 22,
+        "prior": 18
+      },
+      "comparisons": {
+        "gn": {
+          "better": 11,
+          "worse": 0,
+          "ci": [
+            0.25,
+            0.6666666666666666
+          ]
+        },
+        "direct": {
+          "better": 12,
+          "worse": 1,
+          "ci": [
+            0.25,
+            0.6666666666666666
+          ]
+        },
+        "small": {
+          "better": 0,
+          "worse": 0,
+          "ci": [
+            0,
+            0
+          ]
+        },
+        "always": {
+          "better": 0,
+          "worse": 0,
+          "ci": [
+            0,
+            0
+          ]
+        },
+        "direct_return": {
+          "better": 0,
+          "worse": 1,
+          "ci": [
+            -0.125,
+            0
+          ]
+        },
+        "knn": {
+          "better": 1,
+          "worse": 0,
+          "ci": [
+            0,
+            0.125
+          ]
+        },
+        "prior": {
+          "better": 5,
+          "worse": 0,
+          "ci": [
+            0.08333333333333333,
+            0.375
+          ]
+        }
+      },
+      "activity": {
+        "intent_ok": 24,
+        "invalid": 0,
+        "requested": 24,
+        "wrong_tool": 0,
+        "early": 23,
+        "early24": 24,
+        "wrong_takeover": 0,
+        "failed_gn": 0,
+        "wrong_takeover_damage": 0,
+        "early_gn": 12,
+        "early_correct": 23,
+        "gn_generations": 192,
+        "policy_generations": 32,
+        "policy_with_direct_generations": 25,
+        "extra_image_encodings": 24
+      }
+    },
+    {
+      "n": 24,
+      "correct": {
+        "gn": 9,
+        "direct": 1,
+        "policy": 19,
+        "small": 16,
+        "always": 20,
+        "direct_return": 19,
+        "knn": 19,
+        "prior": 16
+      },
+      "comparisons": {
+        "gn": {
+          "better": 10,
+          "worse": 0,
+          "ci": [
+            0.20833333333333334,
+            0.625
+          ]
+        },
+        "direct": {
+          "better": 18,
+          "worse": 0,
+          "ci": [
+            0.5833333333333334,
+            0.9166666666666666
+          ]
+        },
+        "small": {
+          "better": 3,
+          "worse": 0,
+          "ci": [
+            0,
+            0.25
+          ]
+        },
+        "always": {
+          "better": 0,
+          "worse": 1,
+          "ci": [
+            -0.125,
+            0
+          ]
+        },
+        "direct_return": {
+          "better": 0,
+          "worse": 0,
+          "ci": [
+            0,
+            0
+          ]
+        },
+        "knn": {
+          "better": 1,
+          "worse": 1,
+          "ci": [
+            -0.125,
+            0.125
+          ]
+        },
+        "prior": {
+          "better": 3,
+          "worse": 0,
+          "ci": [
+            0,
+            0.25
+          ]
+        }
+      },
+      "activity": {
+        "intent_ok": 24,
+        "invalid": 0,
+        "requested": 24,
+        "wrong_tool": 0,
+        "early": 22,
+        "early24": 15,
+        "wrong_takeover": 0,
+        "failed_gn": 0,
+        "wrong_takeover_damage": 0,
+        "early_gn": 9,
+        "early_correct": 19,
+        "gn_generations": 191,
+        "policy_generations": 40,
+        "policy_with_direct_generations": 26,
+        "extra_image_encodings": 24
+      }
+    },
+    {
+      "n": 24,
+      "correct": {
+        "gn": 6,
+        "direct": 4,
+        "policy": 19,
+        "small": 6,
+        "always": 19,
+        "direct_return": 19,
+        "knn": 20,
+        "prior": 15
+      },
+      "comparisons": {
+        "gn": {
+          "better": 14,
+          "worse": 1,
+          "ci": [
+            0.2916666666666667,
+            0.75
+          ]
+        },
+        "direct": {
+          "better": 16,
+          "worse": 1,
+          "ci": [
+            0.375,
+            0.8333333333333334
+          ]
+        },
+        "small": {
+          "better": 14,
+          "worse": 1,
+          "ci": [
+            0.2916666666666667,
+            0.75
+          ]
+        },
+        "always": {
+          "better": 0,
+          "worse": 0,
+          "ci": [
+            0,
+            0
+          ]
+        },
+        "direct_return": {
+          "better": 0,
+          "worse": 0,
+          "ci": [
+            0,
+            0
+          ]
+        },
+        "knn": {
+          "better": 1,
+          "worse": 2,
+          "ci": [
+            -0.16666666666666666,
+            0.08333333333333333
+          ]
+        },
+        "prior": {
+          "better": 6,
+          "worse": 2,
+          "ci": [
+            -0.041666666666666664,
+            0.375
+          ]
+        }
+      },
+      "activity": {
+        "intent_ok": 24,
+        "invalid": 0,
+        "requested": 24,
+        "wrong_tool": 0,
+        "early": 24,
+        "early24": 0,
+        "wrong_takeover": 0,
+        "failed_gn": 0,
+        "wrong_takeover_damage": 0,
+        "early_gn": 6,
+        "early_correct": 19,
+        "gn_generations": 191,
+        "policy_generations": 24,
+        "policy_with_direct_generations": 24,
+        "extra_image_encodings": 24
+      }
+    },
+    {
+      "n": 24,
+      "correct": {
+        "gn": 7,
+        "direct": 14,
+        "policy": 7,
+        "small": 7,
+        "always": 16,
+        "direct_return": 14,
+        "knn": 7,
+        "prior": 7
+      },
+      "comparisons": {
+        "gn": {
+          "better": 0,
+          "worse": 0,
+          "ci": [
+            0,
+            0
+          ]
+        },
+        "direct": {
+          "better": 3,
+          "worse": 10,
+          "ci": [
+            -0.5416666666666666,
+            0
+          ]
+        },
+        "small": {
+          "better": 0,
+          "worse": 0,
+          "ci": [
+            0,
+            0
+          ]
+        },
+        "always": {
+          "better": 3,
+          "worse": 12,
+          "ci": [
+            -0.6666666666666666,
+            -0.08333333333333333
+          ]
+        },
+        "direct_return": {
+          "better": 3,
+          "worse": 10,
+          "ci": [
+            -0.5416666666666666,
+            0
+          ]
+        },
+        "knn": {
+          "better": 0,
+          "worse": 0,
+          "ci": [
+            0,
+            0
+          ]
+        },
+        "prior": {
+          "better": 0,
+          "worse": 0,
+          "ci": [
+            0,
+            0
+          ]
+        }
+      },
+      "activity": {
+        "intent_ok": 24,
+        "invalid": 0,
+        "requested": 24,
+        "wrong_tool": 0,
+        "early": 0,
+        "early24": 0,
+        "wrong_takeover": 0,
+        "failed_gn": 0,
+        "wrong_takeover_damage": 0,
+        "early_gn": 0,
+        "early_correct": 0,
+        "gn_generations": 192,
+        "policy_generations": 216,
+        "policy_with_direct_generations": 48,
+        "extra_image_encodings": 24
+      }
+    },
+    {
+      "n": 8,
+      "correct": {
+        "gn": 0,
+        "direct": 3,
+        "policy": 0,
+        "small": 0,
+        "always": 0,
+        "direct_return": 3,
+        "knn": 0,
+        "prior": 0
+      },
+      "comparisons": {
+        "gn": {
+          "better": 0,
+          "worse": 0,
+          "ci": [
+            0,
+            0
+          ]
+        },
+        "direct": {
+          "better": 0,
+          "worse": 3,
+          "ci": [
+            -0.75,
+            -0.125
+          ]
+        },
+        "small": {
+          "better": 0,
+          "worse": 0,
+          "ci": [
+            0,
+            0
+          ]
+        },
+        "always": {
+          "better": 0,
+          "worse": 0,
+          "ci": [
+            0,
+            0
+          ]
+        },
+        "direct_return": {
+          "better": 0,
+          "worse": 3,
+          "ci": [
+            -0.75,
+            -0.125
+          ]
+        },
+        "knn": {
+          "better": 0,
+          "worse": 0,
+          "ci": [
+            0,
+            0
+          ]
+        },
+        "prior": {
+          "better": 0,
+          "worse": 0,
+          "ci": [
+            0,
+            0
+          ]
+        }
+      },
+      "activity": {
+        "intent_ok": 4,
+        "invalid": 0,
+        "requested": 4,
+        "wrong_tool": 4,
+        "early": 4,
+        "early24": 0,
+        "wrong_takeover": 4,
+        "failed_gn": 0,
+        "wrong_takeover_damage": 0,
+        "early_gn": 0,
+        "early_correct": 0,
+        "gn_generations": 65,
+        "policy_generations": 41,
+        "policy_with_direct_generations": 12,
+        "extra_image_encodings": 4
+      }
+    },
+    {
+      "n": 8,
+      "correct": {
+        "gn": 0,
+        "direct": 0,
+        "policy": 0,
+        "small": 0,
+        "always": 0,
+        "direct_return": 0,
+        "knn": 0,
+        "prior": 0
+      },
+      "comparisons": {
+        "gn": {
+          "better": 0,
+          "worse": 0,
+          "ci": [
+            0,
+            0
+          ]
+        },
+        "direct": {
+          "better": 0,
+          "worse": 0,
+          "ci": [
+            0,
+            0
+          ]
+        },
+        "small": {
+          "better": 0,
+          "worse": 0,
+          "ci": [
+            0,
+            0
+          ]
+        },
+        "always": {
+          "better": 0,
+          "worse": 0,
+          "ci": [
+            0,
+            0
+          ]
+        },
+        "direct_return": {
+          "better": 0,
+          "worse": 0,
+          "ci": [
+            0,
+            0
+          ]
+        },
+        "knn": {
+          "better": 0,
+          "worse": 0,
+          "ci": [
+            0,
+            0
+          ]
+        },
+        "prior": {
+          "better": 0,
+          "worse": 0,
+          "ci": [
+            0,
+            0
+          ]
+        }
+      },
+      "activity": {
+        "intent_ok": 8,
+        "invalid": 0,
+        "requested": 0,
+        "wrong_tool": 0,
+        "early": 0,
+        "early24": 0,
+        "wrong_takeover": 0,
+        "failed_gn": 0,
+        "wrong_takeover_damage": 0,
+        "early_gn": 0,
+        "early_correct": 0,
+        "gn_generations": 57,
+        "policy_generations": 65,
+        "policy_with_direct_generations": 16,
+        "extra_image_encodings": 0
+      }
+    },
+    {
+      "n": 8,
+      "correct": {
+        "gn": 5,
+        "direct": 3,
+        "policy": 5,
+        "small": 5,
+        "always": 5,
+        "direct_return": 3,
+        "knn": 5,
+        "prior": 5
+      },
+      "comparisons": {
+        "gn": {
+          "better": 0,
+          "worse": 0,
+          "ci": [
+            0,
+            0
+          ]
+        },
+        "direct": {
+          "better": 2,
+          "worse": 0,
+          "ci": [
+            0,
+            0.625
+          ]
+        },
+        "small": {
+          "better": 0,
+          "worse": 0,
+          "ci": [
+            0,
+            0
+          ]
+        },
+        "always": {
+          "better": 0,
+          "worse": 0,
+          "ci": [
+            0,
+            0
+          ]
+        },
+        "direct_return": {
+          "better": 2,
+          "worse": 0,
+          "ci": [
+            0,
+            0.625
+          ]
+        },
+        "knn": {
+          "better": 0,
+          "worse": 0,
+          "ci": [
+            0,
+            0
+          ]
+        },
+        "prior": {
+          "better": 0,
+          "worse": 0,
+          "ci": [
+            0,
+            0
+          ]
+        }
+      },
+      "activity": {
+        "intent_ok": 8,
+        "invalid": 0,
+        "requested": 0,
+        "wrong_tool": 0,
+        "early": 0,
+        "early24": 0,
+        "wrong_takeover": 0,
+        "failed_gn": 0,
+        "wrong_takeover_damage": 0,
+        "early_gn": 0,
+        "early_correct": 0,
+        "gn_generations": 62,
+        "policy_generations": 70,
+        "policy_with_direct_generations": 16,
+        "extra_image_encodings": 0
+      }
+    },
+    {
+      "n": 8,
+      "correct": {
+        "gn": 5,
+        "direct": 0,
+        "policy": 5,
+        "small": 5,
+        "always": 5,
+        "direct_return": 0,
+        "knn": 5,
+        "prior": 5
+      },
+      "comparisons": {
+        "gn": {
+          "better": 0,
+          "worse": 0,
+          "ci": [
+            0,
+            0
+          ]
+        },
+        "direct": {
+          "better": 5,
+          "worse": 0,
+          "ci": [
+            0.25,
+            0.875
+          ]
+        },
+        "small": {
+          "better": 0,
+          "worse": 0,
+          "ci": [
+            0,
+            0
+          ]
+        },
+        "always": {
+          "better": 0,
+          "worse": 0,
+          "ci": [
+            0,
+            0
+          ]
+        },
+        "direct_return": {
+          "better": 5,
+          "worse": 0,
+          "ci": [
+            0.25,
+            0.875
+          ]
+        },
+        "knn": {
+          "better": 0,
+          "worse": 0,
+          "ci": [
+            0,
+            0
+          ]
+        },
+        "prior": {
+          "better": 0,
+          "worse": 0,
+          "ci": [
+            0,
+            0
+          ]
+        }
+      },
+      "activity": {
+        "intent_ok": 8,
+        "invalid": 0,
+        "requested": 0,
+        "wrong_tool": 0,
+        "early": 0,
+        "early24": 0,
+        "wrong_takeover": 0,
+        "failed_gn": 0,
+        "wrong_takeover_damage": 0,
+        "early_gn": 0,
+        "early_correct": 0,
+        "gn_generations": 65,
+        "policy_generations": 73,
+        "policy_with_direct_generations": 16,
+        "extra_image_encodings": 0
+      }
+    },
+    {
+      "n": 8,
+      "correct": {
+        "gn": 0,
+        "direct": 0,
+        "policy": 0,
+        "small": 0,
+        "always": 0,
+        "direct_return": 0,
+        "knn": 0,
+        "prior": 0
+      },
+      "comparisons": {
+        "gn": {
+          "better": 0,
+          "worse": 0,
+          "ci": [
+            0,
+            0
+          ]
+        },
+        "direct": {
+          "better": 0,
+          "worse": 0,
+          "ci": [
+            0,
+            0
+          ]
+        },
+        "small": {
+          "better": 0,
+          "worse": 0,
+          "ci": [
+            0,
+            0
+          ]
+        },
+        "always": {
+          "better": 0,
+          "worse": 0,
+          "ci": [
+            0,
+            0
+          ]
+        },
+        "direct_return": {
+          "better": 0,
+          "worse": 0,
+          "ci": [
+            0,
+            0
+          ]
+        },
+        "knn": {
+          "better": 0,
+          "worse": 0,
+          "ci": [
+            0,
+            0
+          ]
+        },
+        "prior": {
+          "better": 0,
+          "worse": 0,
+          "ci": [
+            0,
+            0
+          ]
+        }
+      },
+      "activity": {
+        "intent_ok": 8,
+        "invalid": 0,
+        "requested": 0,
+        "wrong_tool": 0,
+        "early": 0,
+        "early24": 0,
+        "wrong_takeover": 0,
+        "failed_gn": 0,
+        "wrong_takeover_damage": 0,
+        "early_gn": 0,
+        "early_correct": 0,
+        "gn_generations": 64,
+        "policy_generations": 72,
+        "policy_with_direct_generations": 16,
+        "extra_image_encodings": 0
+      }
+    },
+    {
+      "n": 8,
+      "correct": {
+        "gn": 0,
+        "direct": 0,
+        "policy": 0,
+        "small": 0,
+        "always": 0,
+        "direct_return": 0,
+        "knn": 0,
+        "prior": 0
+      },
+      "comparisons": {
+        "gn": {
+          "better": 0,
+          "worse": 0,
+          "ci": [
+            0,
+            0
+          ]
+        },
+        "direct": {
+          "better": 0,
+          "worse": 0,
+          "ci": [
+            0,
+            0
+          ]
+        },
+        "small": {
+          "better": 0,
+          "worse": 0,
+          "ci": [
+            0,
+            0
+          ]
+        },
+        "always": {
+          "better": 0,
+          "worse": 0,
+          "ci": [
+            0,
+            0
+          ]
+        },
+        "direct_return": {
+          "better": 0,
+          "worse": 0,
+          "ci": [
+            0,
+            0
+          ]
+        },
+        "knn": {
+          "better": 0,
+          "worse": 0,
+          "ci": [
+            0,
+            0
+          ]
+        },
+        "prior": {
+          "better": 0,
+          "worse": 0,
+          "ci": [
+            0,
+            0
+          ]
+        }
+      },
+      "activity": {
+        "intent_ok": 8,
+        "invalid": 0,
+        "requested": 0,
+        "wrong_tool": 0,
+        "early": 0,
+        "early24": 0,
+        "wrong_takeover": 0,
+        "failed_gn": 4,
+        "wrong_takeover_damage": 0,
+        "early_gn": 0,
+        "early_correct": 0,
+        "gn_generations": 53,
+        "policy_generations": 61,
+        "policy_with_direct_generations": 16,
+        "extra_image_encodings": 0
+      }
+    }
+  ]
+}

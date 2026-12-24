@@ -1,0 +1,80 @@
+{
+  "known": {
+    "gold_inside": 189,
+    "known": 192,
+    "exact_question_matches": 0,
+    "phrases": 16
+  },
+  "correct_route_early_only": {
+    "gn": {
+      "all": {
+        "n": 163,
+        "base": 63,
+        "new": 141,
+        "gain": 81,
+        "loss": 3,
+        "gain_prior_wrong": 42,
+        "prior": 94,
+        "knn": 136,
+        "shuffled": 84
+      },
+      "inside": {
+        "n": 83,
+        "base": 63,
+        "new": 77,
+        "gain": 17,
+        "loss": 3,
+        "gain_prior_wrong": 12,
+        "prior": 58,
+        "knn": 75,
+        "shuffled": 48
+      },
+      "outside": {
+        "n": 80,
+        "base": 0,
+        "new": 64,
+        "gain": 64,
+        "loss": 0,
+        "gain_prior_wrong": 30,
+        "prior": 36,
+        "knn": 61,
+        "shuffled": 36
+      }
+    },
+    "direct": {
+      "all": {
+        "n": 163,
+        "base": 50,
+        "new": 141,
+        "gain": 94,
+        "loss": 3,
+        "gain_prior_wrong": 42,
+        "prior": 94,
+        "knn": 136,
+        "shuffled": 84
+      },
+      "inside": {
+        "n": 68,
+        "base": 50,
+        "new": 62,
+        "gain": 15,
+        "loss": 3,
+        "gain_prior_wrong": 7,
+        "prior": 48,
+        "knn": 60,
+        "shuffled": 40
+      },
+      "outside": {
+        "n": 95,
+        "base": 0,
+        "new": 79,
+        "gain": 79,
+        "loss": 0,
+        "gain_prior_wrong": 35,
+        "prior": 46,
+        "knn": 76,
+        "shuffled": 44
+      }
+    }
+  }
+}
