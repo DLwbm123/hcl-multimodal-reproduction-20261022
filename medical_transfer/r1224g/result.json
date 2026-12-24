@@ -1,0 +1,1398 @@
+{
+  "total": {
+    "n": 240,
+    "correct": {
+      "relative": 162,
+      "small": 152,
+      "global_gain": 165,
+      "absolute": 164,
+      "always": 165,
+      "gn": 81,
+      "direct": 73,
+      "legacy_return": 159
+    },
+    "paired": {
+      "small": {
+        "gain": 19,
+        "loss": 9,
+        "ci": [
+          0,
+          0.08333333333333333
+        ]
+      },
+      "global_gain": {
+        "gain": 0,
+        "loss": 3,
+        "ci": [
+          -0.025,
+          0
+        ]
+      },
+      "absolute": {
+        "gain": 4,
+        "loss": 6,
+        "ci": [
+          -0.03333333333333333,
+          0.016666666666666666
+        ]
+      },
+      "always": {
+        "gain": 0,
+        "loss": 3,
+        "ci": [
+          -0.025,
+          0
+        ]
+      },
+      "gn": {
+        "gain": 95,
+        "loss": 14,
+        "ci": [
+          0.275,
+          0.3958333333333333
+        ]
+      },
+      "direct": {
+        "gain": 98,
+        "loss": 9,
+        "ci": [
+          0.31666666666666665,
+          0.425
+        ]
+      },
+      "legacy_return": {
+        "gain": 14,
+        "loss": 11,
+        "ci": [
+          -0.020833333333333332,
+          0.04583333333333333
+        ]
+      }
+    },
+    "tool_accepted": {
+      "relative": 189,
+      "small": 166,
+      "global_gain": 196,
+      "absolute": 167,
+      "always": 196
+    },
+    "requests": 196,
+    "wrong_tool": 4,
+    "mixed": 2,
+    "expected": 164.5
+  },
+  "supported": {
+    "n": 192,
+    "correct": {
+      "relative": 156,
+      "small": 146,
+      "global_gain": 159,
+      "absolute": 158,
+      "always": 159,
+      "gn": 71,
+      "direct": 67,
+      "legacy_return": 149
+    },
+    "paired": {
+      "small": {
+        "gain": 19,
+        "loss": 9,
+        "ci": [
+          0,
+          0.10416666666666667
+        ]
+      },
+      "global_gain": {
+        "gain": 0,
+        "loss": 3,
+        "ci": [
+          -0.03125,
+          0
+        ]
+      },
+      "absolute": {
+        "gain": 4,
+        "loss": 6,
+        "ci": [
+          -0.041666666666666664,
+          0.020833333333333332
+        ]
+      },
+      "always": {
+        "gain": 0,
+        "loss": 3,
+        "ci": [
+          -0.03125,
+          0
+        ]
+      },
+      "gn": {
+        "gain": 92,
+        "loss": 7,
+        "ci": [
+          0.3697916666666667,
+          0.515625
+        ]
+      },
+      "direct": {
+        "gain": 98,
+        "loss": 9,
+        "ci": [
+          0.3958333333333333,
+          0.53125
+        ]
+      },
+      "legacy_return": {
+        "gain": 11,
+        "loss": 4,
+        "ci": [
+          0,
+          0.07291666666666667
+        ]
+      }
+    },
+    "tool_accepted": {
+      "relative": 186,
+      "small": 165,
+      "global_gain": 192,
+      "absolute": 163,
+      "always": 192
+    },
+    "requests": 192,
+    "wrong_tool": 0,
+    "mixed": 1,
+    "expected": 158.5
+  },
+  "unsupported": {
+    "n": 48,
+    "correct": {
+      "relative": 6,
+      "small": 6,
+      "global_gain": 6,
+      "absolute": 6,
+      "always": 6,
+      "gn": 10,
+      "direct": 6,
+      "legacy_return": 10
+    },
+    "paired": {
+      "small": {
+        "gain": 0,
+        "loss": 0,
+        "ci": [
+          0,
+          0
+        ]
+      },
+      "global_gain": {
+        "gain": 0,
+        "loss": 0,
+        "ci": [
+          0,
+          0
+        ]
+      },
+      "absolute": {
+        "gain": 0,
+        "loss": 0,
+        "ci": [
+          0,
+          0
+        ]
+      },
+      "always": {
+        "gain": 0,
+        "loss": 0,
+        "ci": [
+          0,
+          0
+        ]
+      },
+      "gn": {
+        "gain": 3,
+        "loss": 7,
+        "ci": [
+          -0.16666666666666666,
+          0.020833333333333332
+        ]
+      },
+      "direct": {
+        "gain": 0,
+        "loss": 0,
+        "ci": [
+          0,
+          0
+        ]
+      },
+      "legacy_return": {
+        "gain": 3,
+        "loss": 7,
+        "ci": [
+          -0.16666666666666666,
+          0.020833333333333332
+        ]
+      }
+    },
+    "tool_accepted": {
+      "relative": 3,
+      "small": 1,
+      "global_gain": 4,
+      "absolute": 4,
+      "always": 4
+    },
+    "requests": 4,
+    "wrong_tool": 4,
+    "mixed": 1,
+    "expected": 6
+  },
+  "per_task": [
+    {
+      "n": 24,
+      "correct": {
+        "relative": 21,
+        "small": 22,
+        "global_gain": 21,
+        "absolute": 21,
+        "always": 21,
+        "gn": 1,
+        "direct": 0,
+        "legacy_return": 21
+      },
+      "paired": {
+        "small": {
+          "gain": 1,
+          "loss": 2,
+          "ci": [
+            -0.20833333333333334,
+            0.08333333333333333
+          ]
+        },
+        "global_gain": {
+          "gain": 0,
+          "loss": 0,
+          "ci": [
+            0,
+            0
+          ]
+        },
+        "absolute": {
+          "gain": 0,
+          "loss": 0,
+          "ci": [
+            0,
+            0
+          ]
+        },
+        "always": {
+          "gain": 0,
+          "loss": 0,
+          "ci": [
+            0,
+            0
+          ]
+        },
+        "gn": {
+          "gain": 20,
+          "loss": 0,
+          "ci": [
+            0.6666666666666666,
+            0.9583333333333334
+          ]
+        },
+        "direct": {
+          "gain": 21,
+          "loss": 0,
+          "ci": [
+            0.7083333333333334,
+            1
+          ]
+        },
+        "legacy_return": {
+          "gain": 0,
+          "loss": 0,
+          "ci": [
+            0,
+            0
+          ]
+        }
+      },
+      "tool_accepted": {
+        "relative": 24,
+        "small": 24,
+        "global_gain": 24,
+        "absolute": 24,
+        "always": 24
+      },
+      "requests": 24,
+      "wrong_tool": 0,
+      "mixed": 0,
+      "expected": 21
+    },
+    {
+      "n": 24,
+      "correct": {
+        "relative": 20,
+        "small": 20,
+        "global_gain": 20,
+        "absolute": 20,
+        "always": 20,
+        "gn": 17,
+        "direct": 13,
+        "legacy_return": 20
+      },
+      "paired": {
+        "small": {
+          "gain": 0,
+          "loss": 0,
+          "ci": [
+            0,
+            0
+          ]
+        },
+        "global_gain": {
+          "gain": 0,
+          "loss": 0,
+          "ci": [
+            0,
+            0
+          ]
+        },
+        "absolute": {
+          "gain": 0,
+          "loss": 0,
+          "ci": [
+            0,
+            0
+          ]
+        },
+        "always": {
+          "gain": 0,
+          "loss": 0,
+          "ci": [
+            0,
+            0
+          ]
+        },
+        "gn": {
+          "gain": 4,
+          "loss": 1,
+          "ci": [
+            -0.041666666666666664,
+            0.2927083333333182
+          ]
+        },
+        "direct": {
+          "gain": 8,
+          "loss": 1,
+          "ci": [
+            0.08333333333333333,
+            0.5
+          ]
+        },
+        "legacy_return": {
+          "gain": 0,
+          "loss": 0,
+          "ci": [
+            0,
+            0
+          ]
+        }
+      },
+      "tool_accepted": {
+        "relative": 24,
+        "small": 24,
+        "global_gain": 24,
+        "absolute": 24,
+        "always": 24
+      },
+      "requests": 24,
+      "wrong_tool": 0,
+      "mixed": 0,
+      "expected": 20
+    },
+    {
+      "n": 24,
+      "correct": {
+        "relative": 22,
+        "small": 21,
+        "global_gain": 22,
+        "absolute": 23,
+        "always": 22,
+        "gn": 16,
+        "direct": 20,
+        "legacy_return": 22
+      },
+      "paired": {
+        "small": {
+          "gain": 2,
+          "loss": 1,
+          "ci": [
+            -0.08333333333333333,
+            0.20833333333333334
+          ]
+        },
+        "global_gain": {
+          "gain": 0,
+          "loss": 0,
+          "ci": [
+            0,
+            0
+          ]
+        },
+        "absolute": {
+          "gain": 0,
+          "loss": 1,
+          "ci": [
+            -0.125,
+            0
+          ]
+        },
+        "always": {
+          "gain": 0,
+          "loss": 0,
+          "ci": [
+            0,
+            0
+          ]
+        },
+        "gn": {
+          "gain": 7,
+          "loss": 1,
+          "ci": [
+            0.041666666666666664,
+            0.4583333333333333
+          ]
+        },
+        "direct": {
+          "gain": 4,
+          "loss": 2,
+          "ci": [
+            -0.125,
+            0.2916666666666667
+          ]
+        },
+        "legacy_return": {
+          "gain": 0,
+          "loss": 0,
+          "ci": [
+            0,
+            0
+          ]
+        }
+      },
+      "tool_accepted": {
+        "relative": 24,
+        "small": 15,
+        "global_gain": 24,
+        "absolute": 22,
+        "always": 24
+      },
+      "requests": 24,
+      "wrong_tool": 0,
+      "mixed": 0,
+      "expected": 22
+    },
+    {
+      "n": 24,
+      "correct": {
+        "relative": 18,
+        "small": 15,
+        "global_gain": 18,
+        "absolute": 18,
+        "always": 18,
+        "gn": 3,
+        "direct": 3,
+        "legacy_return": 18
+      },
+      "paired": {
+        "small": {
+          "gain": 3,
+          "loss": 0,
+          "ci": [
+            0,
+            0.25
+          ]
+        },
+        "global_gain": {
+          "gain": 0,
+          "loss": 0,
+          "ci": [
+            0,
+            0
+          ]
+        },
+        "absolute": {
+          "gain": 0,
+          "loss": 0,
+          "ci": [
+            0,
+            0
+          ]
+        },
+        "always": {
+          "gain": 0,
+          "loss": 0,
+          "ci": [
+            0,
+            0
+          ]
+        },
+        "gn": {
+          "gain": 15,
+          "loss": 0,
+          "ci": [
+            0.4166666666666667,
+            0.7916666666666666
+          ]
+        },
+        "direct": {
+          "gain": 15,
+          "loss": 0,
+          "ci": [
+            0.4166666666666667,
+            0.7916666666666666
+          ]
+        },
+        "legacy_return": {
+          "gain": 0,
+          "loss": 0,
+          "ci": [
+            0,
+            0
+          ]
+        }
+      },
+      "tool_accepted": {
+        "relative": 24,
+        "small": 24,
+        "global_gain": 24,
+        "absolute": 24,
+        "always": 24
+      },
+      "requests": 24,
+      "wrong_tool": 0,
+      "mixed": 0,
+      "expected": 18
+    },
+    {
+      "n": 24,
+      "correct": {
+        "relative": 23,
+        "small": 23,
+        "global_gain": 23,
+        "absolute": 24,
+        "always": 23,
+        "gn": 12,
+        "direct": 12,
+        "legacy_return": 23
+      },
+      "paired": {
+        "small": {
+          "gain": 0,
+          "loss": 0,
+          "ci": [
+            0,
+            0
+          ]
+        },
+        "global_gain": {
+          "gain": 0,
+          "loss": 0,
+          "ci": [
+            0,
+            0
+          ]
+        },
+        "absolute": {
+          "gain": 0,
+          "loss": 1,
+          "ci": [
+            -0.125,
+            0
+          ]
+        },
+        "always": {
+          "gain": 0,
+          "loss": 0,
+          "ci": [
+            0,
+            0
+          ]
+        },
+        "gn": {
+          "gain": 11,
+          "loss": 0,
+          "ci": [
+            0.25,
+            0.6666666666666666
+          ]
+        },
+        "direct": {
+          "gain": 12,
+          "loss": 1,
+          "ci": [
+            0.25,
+            0.6666666666666666
+          ]
+        },
+        "legacy_return": {
+          "gain": 0,
+          "loss": 0,
+          "ci": [
+            0,
+            0
+          ]
+        }
+      },
+      "tool_accepted": {
+        "relative": 24,
+        "small": 24,
+        "global_gain": 24,
+        "absolute": 23,
+        "always": 24
+      },
+      "requests": 24,
+      "wrong_tool": 0,
+      "mixed": 0,
+      "expected": 23
+    },
+    {
+      "n": 24,
+      "correct": {
+        "relative": 20,
+        "small": 17,
+        "global_gain": 20,
+        "absolute": 19,
+        "always": 20,
+        "gn": 9,
+        "direct": 1,
+        "legacy_return": 19
+      },
+      "paired": {
+        "small": {
+          "gain": 3,
+          "loss": 0,
+          "ci": [
+            0,
+            0.25
+          ]
+        },
+        "global_gain": {
+          "gain": 0,
+          "loss": 0,
+          "ci": [
+            0,
+            0
+          ]
+        },
+        "absolute": {
+          "gain": 1,
+          "loss": 0,
+          "ci": [
+            0,
+            0.125
+          ]
+        },
+        "always": {
+          "gain": 0,
+          "loss": 0,
+          "ci": [
+            0,
+            0
+          ]
+        },
+        "gn": {
+          "gain": 11,
+          "loss": 0,
+          "ci": [
+            0.25,
+            0.6666666666666666
+          ]
+        },
+        "direct": {
+          "gain": 19,
+          "loss": 0,
+          "ci": [
+            0.625,
+            0.9166666666666666
+          ]
+        },
+        "legacy_return": {
+          "gain": 1,
+          "loss": 0,
+          "ci": [
+            0,
+            0.125
+          ]
+        }
+      },
+      "tool_accepted": {
+        "relative": 24,
+        "small": 24,
+        "global_gain": 24,
+        "absolute": 22,
+        "always": 24
+      },
+      "requests": 24,
+      "wrong_tool": 0,
+      "mixed": 0,
+      "expected": 20
+    },
+    {
+      "n": 24,
+      "correct": {
+        "relative": 19,
+        "small": 15,
+        "global_gain": 19,
+        "absolute": 19,
+        "always": 19,
+        "gn": 6,
+        "direct": 4,
+        "legacy_return": 19
+      },
+      "paired": {
+        "small": {
+          "gain": 6,
+          "loss": 2,
+          "ci": [
+            -0.041666666666666664,
+            0.375
+          ]
+        },
+        "global_gain": {
+          "gain": 0,
+          "loss": 0,
+          "ci": [
+            0,
+            0
+          ]
+        },
+        "absolute": {
+          "gain": 0,
+          "loss": 0,
+          "ci": [
+            0,
+            0
+          ]
+        },
+        "always": {
+          "gain": 0,
+          "loss": 0,
+          "ci": [
+            0,
+            0
+          ]
+        },
+        "gn": {
+          "gain": 14,
+          "loss": 1,
+          "ci": [
+            0.2916666666666667,
+            0.75
+          ]
+        },
+        "direct": {
+          "gain": 16,
+          "loss": 1,
+          "ci": [
+            0.375,
+            0.8333333333333334
+          ]
+        },
+        "legacy_return": {
+          "gain": 0,
+          "loss": 0,
+          "ci": [
+            0,
+            0
+          ]
+        }
+      },
+      "tool_accepted": {
+        "relative": 24,
+        "small": 24,
+        "global_gain": 24,
+        "absolute": 24,
+        "always": 24
+      },
+      "requests": 24,
+      "wrong_tool": 0,
+      "mixed": 0,
+      "expected": 19
+    },
+    {
+      "n": 24,
+      "correct": {
+        "relative": 13,
+        "small": 13,
+        "global_gain": 16,
+        "absolute": 14,
+        "always": 16,
+        "gn": 7,
+        "direct": 14,
+        "legacy_return": 7
+      },
+      "paired": {
+        "small": {
+          "gain": 4,
+          "loss": 4,
+          "ci": [
+            -0.20833333333333334,
+            0.20833333333333334
+          ]
+        },
+        "global_gain": {
+          "gain": 0,
+          "loss": 3,
+          "ci": [
+            -0.25,
+            0
+          ]
+        },
+        "absolute": {
+          "gain": 3,
+          "loss": 4,
+          "ci": [
+            -0.25,
+            0.16666666666666666
+          ]
+        },
+        "always": {
+          "gain": 0,
+          "loss": 3,
+          "ci": [
+            -0.25,
+            0
+          ]
+        },
+        "gn": {
+          "gain": 10,
+          "loss": 4,
+          "ci": [
+            -0.041666666666666664,
+            0.5416666666666666
+          ]
+        },
+        "direct": {
+          "gain": 3,
+          "loss": 4,
+          "ci": [
+            -0.25,
+            0.16666666666666666
+          ]
+        },
+        "legacy_return": {
+          "gain": 10,
+          "loss": 4,
+          "ci": [
+            -0.041666666666666664,
+            0.5416666666666666
+          ]
+        }
+      },
+      "tool_accepted": {
+        "relative": 18,
+        "small": 6,
+        "global_gain": 24,
+        "absolute": 0,
+        "always": 24
+      },
+      "requests": 24,
+      "wrong_tool": 0,
+      "mixed": 1,
+      "expected": 15.5
+    },
+    {
+      "n": 8,
+      "correct": {
+        "relative": 3,
+        "small": 3,
+        "global_gain": 3,
+        "absolute": 3,
+        "always": 3,
+        "gn": 0,
+        "direct": 3,
+        "legacy_return": 0
+      },
+      "paired": {
+        "small": {
+          "gain": 0,
+          "loss": 0,
+          "ci": [
+            0,
+            0
+          ]
+        },
+        "global_gain": {
+          "gain": 0,
+          "loss": 0,
+          "ci": [
+            0,
+            0
+          ]
+        },
+        "absolute": {
+          "gain": 0,
+          "loss": 0,
+          "ci": [
+            0,
+            0
+          ]
+        },
+        "always": {
+          "gain": 0,
+          "loss": 0,
+          "ci": [
+            0,
+            0
+          ]
+        },
+        "gn": {
+          "gain": 3,
+          "loss": 0,
+          "ci": [
+            0,
+            0.75
+          ]
+        },
+        "direct": {
+          "gain": 0,
+          "loss": 0,
+          "ci": [
+            0,
+            0
+          ]
+        },
+        "legacy_return": {
+          "gain": 3,
+          "loss": 0,
+          "ci": [
+            0,
+            0.75
+          ]
+        }
+      },
+      "tool_accepted": {
+        "relative": 3,
+        "small": 1,
+        "global_gain": 4,
+        "absolute": 4,
+        "always": 4
+      },
+      "requests": 4,
+      "wrong_tool": 4,
+      "mixed": 1,
+      "expected": 3
+    },
+    {
+      "n": 8,
+      "correct": {
+        "relative": 0,
+        "small": 0,
+        "global_gain": 0,
+        "absolute": 0,
+        "always": 0,
+        "gn": 0,
+        "direct": 0,
+        "legacy_return": 0
+      },
+      "paired": {
+        "small": {
+          "gain": 0,
+          "loss": 0,
+          "ci": [
+            0,
+            0
+          ]
+        },
+        "global_gain": {
+          "gain": 0,
+          "loss": 0,
+          "ci": [
+            0,
+            0
+          ]
+        },
+        "absolute": {
+          "gain": 0,
+          "loss": 0,
+          "ci": [
+            0,
+            0
+          ]
+        },
+        "always": {
+          "gain": 0,
+          "loss": 0,
+          "ci": [
+            0,
+            0
+          ]
+        },
+        "gn": {
+          "gain": 0,
+          "loss": 0,
+          "ci": [
+            0,
+            0
+          ]
+        },
+        "direct": {
+          "gain": 0,
+          "loss": 0,
+          "ci": [
+            0,
+            0
+          ]
+        },
+        "legacy_return": {
+          "gain": 0,
+          "loss": 0,
+          "ci": [
+            0,
+            0
+          ]
+        }
+      },
+      "tool_accepted": {
+        "relative": 0,
+        "small": 0,
+        "global_gain": 0,
+        "absolute": 0,
+        "always": 0
+      },
+      "requests": 0,
+      "wrong_tool": 0,
+      "mixed": 0,
+      "expected": 0
+    },
+    {
+      "n": 8,
+      "correct": {
+        "relative": 3,
+        "small": 3,
+        "global_gain": 3,
+        "absolute": 3,
+        "always": 3,
+        "gn": 5,
+        "direct": 3,
+        "legacy_return": 5
+      },
+      "paired": {
+        "small": {
+          "gain": 0,
+          "loss": 0,
+          "ci": [
+            0,
+            0
+          ]
+        },
+        "global_gain": {
+          "gain": 0,
+          "loss": 0,
+          "ci": [
+            0,
+            0
+          ]
+        },
+        "absolute": {
+          "gain": 0,
+          "loss": 0,
+          "ci": [
+            0,
+            0
+          ]
+        },
+        "always": {
+          "gain": 0,
+          "loss": 0,
+          "ci": [
+            0,
+            0
+          ]
+        },
+        "gn": {
+          "gain": 0,
+          "loss": 2,
+          "ci": [
+            -0.625,
+            0
+          ]
+        },
+        "direct": {
+          "gain": 0,
+          "loss": 0,
+          "ci": [
+            0,
+            0
+          ]
+        },
+        "legacy_return": {
+          "gain": 0,
+          "loss": 2,
+          "ci": [
+            -0.625,
+            0
+          ]
+        }
+      },
+      "tool_accepted": {
+        "relative": 0,
+        "small": 0,
+        "global_gain": 0,
+        "absolute": 0,
+        "always": 0
+      },
+      "requests": 0,
+      "wrong_tool": 0,
+      "mixed": 0,
+      "expected": 3
+    },
+    {
+      "n": 8,
+      "correct": {
+        "relative": 0,
+        "small": 0,
+        "global_gain": 0,
+        "absolute": 0,
+        "always": 0,
+        "gn": 5,
+        "direct": 0,
+        "legacy_return": 5
+      },
+      "paired": {
+        "small": {
+          "gain": 0,
+          "loss": 0,
+          "ci": [
+            0,
+            0
+          ]
+        },
+        "global_gain": {
+          "gain": 0,
+          "loss": 0,
+          "ci": [
+            0,
+            0
+          ]
+        },
+        "absolute": {
+          "gain": 0,
+          "loss": 0,
+          "ci": [
+            0,
+            0
+          ]
+        },
+        "always": {
+          "gain": 0,
+          "loss": 0,
+          "ci": [
+            0,
+            0
+          ]
+        },
+        "gn": {
+          "gain": 0,
+          "loss": 5,
+          "ci": [
+            -0.875,
+            -0.25
+          ]
+        },
+        "direct": {
+          "gain": 0,
+          "loss": 0,
+          "ci": [
+            0,
+            0
+          ]
+        },
+        "legacy_return": {
+          "gain": 0,
+          "loss": 5,
+          "ci": [
+            -0.875,
+            -0.25
+          ]
+        }
+      },
+      "tool_accepted": {
+        "relative": 0,
+        "small": 0,
+        "global_gain": 0,
+        "absolute": 0,
+        "always": 0
+      },
+      "requests": 0,
+      "wrong_tool": 0,
+      "mixed": 0,
+      "expected": 0
+    },
+    {
+      "n": 8,
+      "correct": {
+        "relative": 0,
+        "small": 0,
+        "global_gain": 0,
+        "absolute": 0,
+        "always": 0,
+        "gn": 0,
+        "direct": 0,
+        "legacy_return": 0
+      },
+      "paired": {
+        "small": {
+          "gain": 0,
+          "loss": 0,
+          "ci": [
+            0,
+            0
+          ]
+        },
+        "global_gain": {
+          "gain": 0,
+          "loss": 0,
+          "ci": [
+            0,
+            0
+          ]
+        },
+        "absolute": {
+          "gain": 0,
+          "loss": 0,
+          "ci": [
+            0,
+            0
+          ]
+        },
+        "always": {
+          "gain": 0,
+          "loss": 0,
+          "ci": [
+            0,
+            0
+          ]
+        },
+        "gn": {
+          "gain": 0,
+          "loss": 0,
+          "ci": [
+            0,
+            0
+          ]
+        },
+        "direct": {
+          "gain": 0,
+          "loss": 0,
+          "ci": [
+            0,
+            0
+          ]
+        },
+        "legacy_return": {
+          "gain": 0,
+          "loss": 0,
+          "ci": [
+            0,
+            0
+          ]
+        }
+      },
+      "tool_accepted": {
+        "relative": 0,
+        "small": 0,
+        "global_gain": 0,
+        "absolute": 0,
+        "always": 0
+      },
+      "requests": 0,
+      "wrong_tool": 0,
+      "mixed": 0,
+      "expected": 0
+    },
+    {
+      "n": 8,
+      "correct": {
+        "relative": 0,
+        "small": 0,
+        "global_gain": 0,
+        "absolute": 0,
+        "always": 0,
+        "gn": 0,
+        "direct": 0,
+        "legacy_return": 0
+      },
+      "paired": {
+        "small": {
+          "gain": 0,
+          "loss": 0,
+          "ci": [
+            0,
+            0
+          ]
+        },
+        "global_gain": {
+          "gain": 0,
+          "loss": 0,
+          "ci": [
+            0,
+            0
+          ]
+        },
+        "absolute": {
+          "gain": 0,
+          "loss": 0,
+          "ci": [
+            0,
+            0
+          ]
+        },
+        "always": {
+          "gain": 0,
+          "loss": 0,
+          "ci": [
+            0,
+            0
+          ]
+        },
+        "gn": {
+          "gain": 0,
+          "loss": 0,
+          "ci": [
+            0,
+            0
+          ]
+        },
+        "direct": {
+          "gain": 0,
+          "loss": 0,
+          "ci": [
+            0,
+            0
+          ]
+        },
+        "legacy_return": {
+          "gain": 0,
+          "loss": 0,
+          "ci": [
+            0,
+            0
+          ]
+        }
+      },
+      "tool_accepted": {
+        "relative": 0,
+        "small": 0,
+        "global_gain": 0,
+        "absolute": 0,
+        "always": 0
+      },
+      "requests": 0,
+      "wrong_tool": 0,
+      "mixed": 0,
+      "expected": 0
+    }
+  ]
+}
