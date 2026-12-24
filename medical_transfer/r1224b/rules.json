@@ -1,0 +1,130 @@
+[
+  {
+    "task": 0,
+    "n": 24,
+    "threshold": 0.22339213166123212,
+    "covered": 22,
+    "hits": 20,
+    "lower": 0.7591355750079842
+  },
+  {
+    "task": 0,
+    "n": 96,
+    "threshold": 0.013798484812032663,
+    "covered": 96,
+    "hits": 92,
+    "lower": 0.9103819406983751
+  },
+  {
+    "task": 1,
+    "n": 24,
+    "threshold": 0.017931398234639406,
+    "covered": 24,
+    "hits": 22,
+    "lower": 0.7768791263393926
+  },
+  {
+    "task": 1,
+    "n": 96,
+    "threshold": 0.03802060089064224,
+    "covered": 96,
+    "hits": 91,
+    "lower": 0.896857730805463
+  },
+  {
+    "task": 2,
+    "n": 24,
+    "threshold": null,
+    "covered": 0,
+    "hits": 0,
+    "lower": null
+  },
+  {
+    "task": 2,
+    "n": 96,
+    "threshold": 0.04091139899330298,
+    "covered": 96,
+    "hits": 90,
+    "lower": 0.8836764863091491
+  },
+  {
+    "task": 3,
+    "n": 24,
+    "threshold": 0.15071972390280913,
+    "covered": 23,
+    "hits": 21,
+    "lower": 0.7683457036218552
+  },
+  {
+    "task": 3,
+    "n": 96,
+    "threshold": 0.004787678904296211,
+    "covered": 96,
+    "hits": 87,
+    "lower": 0.8455888577303119
+  },
+  {
+    "task": 4,
+    "n": 24,
+    "threshold": 0.08045526896696398,
+    "covered": 23,
+    "hits": 21,
+    "lower": 0.7683457036218552
+  },
+  {
+    "task": 4,
+    "n": 96,
+    "threshold": 0.127913528676612,
+    "covered": 96,
+    "hits": 95,
+    "lower": 0.954654783279594
+  },
+  {
+    "task": 5,
+    "n": 24,
+    "threshold": 0.3050877013213388,
+    "covered": 19,
+    "hits": 18,
+    "lower": 0.7950406965855937
+  },
+  {
+    "task": 5,
+    "n": 96,
+    "threshold": 0.09105441239876749,
+    "covered": 88,
+    "hits": 73,
+    "lower": 0.7540328192529905
+  },
+  {
+    "task": 6,
+    "n": 24,
+    "threshold": null,
+    "covered": 0,
+    "hits": 0,
+    "lower": null
+  },
+  {
+    "task": 6,
+    "n": 96,
+    "threshold": 0.0044571126013714935,
+    "covered": 96,
+    "hits": 88,
+    "lower": 0.8580834970156601
+  },
+  {
+    "task": 7,
+    "n": 24,
+    "threshold": null,
+    "covered": 0,
+    "hits": 0,
+    "lower": null
+  },
+  {
+    "task": 7,
+    "n": 96,
+    "threshold": null,
+    "covered": 0,
+    "hits": 0,
+    "lower": null
+  }
+]

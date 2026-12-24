@@ -1,0 +1,8 @@
+{
+  "support_queries": 768,
+  "support_groups": 584,
+  "evaluation_groups": 256,
+  "original_test_read": false,
+  "disjoint_checked": true,
+  "seed": 241225
+}
