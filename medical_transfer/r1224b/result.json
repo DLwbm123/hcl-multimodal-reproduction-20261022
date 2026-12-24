@@ -1,0 +1,787 @@
+{
+  "total": {
+    "n": 256,
+    "correct": {
+      "gn": 101,
+      "small": 180,
+      "policy": 212,
+      "small_memory": 218,
+      "memory": 228,
+      "knn": 220,
+      "prior": 158,
+      "shuffled": 142
+    },
+    "early": 221,
+    "early_correct": 205,
+    "gn_on_early": 94,
+    "early24": 147,
+    "gn_failures": 0,
+    "calls": {
+      "gn": 2035,
+      "policy": 278,
+      "small": 866
+    },
+    "tools": {
+      "gn": 511,
+      "policy": 70,
+      "small": 218
+    },
+    "paired": {
+      "gn": {
+        "gain": 114,
+        "harm": 3,
+        "ci": [
+          0.3828125,
+          0.484375
+        ]
+      },
+      "small": {
+        "gain": 35,
+        "harm": 3,
+        "ci": [
+          0.0859375,
+          0.16796875
+        ]
+      },
+      "small_memory": {
+        "gain": 17,
+        "harm": 23,
+        "ci": [
+          -0.06640625,
+          0.01953125
+        ]
+      },
+      "memory": {
+        "gain": 6,
+        "harm": 22,
+        "ci": [
+          -0.09375,
+          -0.02734375
+        ]
+      },
+      "knn": {
+        "gain": 14,
+        "harm": 22,
+        "ci": [
+          -0.06640625,
+          0.0078125
+        ]
+      },
+      "prior": {
+        "gain": 76,
+        "harm": 22,
+        "ci": [
+          0.15234375,
+          0.2734375
+        ]
+      },
+      "shuffled": {
+        "gain": 80,
+        "harm": 10,
+        "ci": [
+          0.21484375,
+          0.33203125
+        ]
+      }
+    },
+    "random_expected": 210.34375
+  },
+  "tasks": [
+    {
+      "n": 32,
+      "correct": {
+        "gn": 0,
+        "small": 29,
+        "policy": 32,
+        "small_memory": 32,
+        "memory": 32,
+        "knn": 32,
+        "prior": 10,
+        "shuffled": 12
+      },
+      "early": 32,
+      "early_correct": 32,
+      "gn_on_early": 0,
+      "early24": 29,
+      "gn_failures": 0,
+      "calls": {
+        "gn": 256,
+        "policy": 0,
+        "small": 24
+      },
+      "tools": {
+        "gn": 64,
+        "policy": 0,
+        "small": 6
+      },
+      "paired": {
+        "gn": {
+          "gain": 32,
+          "harm": 0,
+          "ci": [
+            1,
+            1
+          ]
+        },
+        "small": {
+          "gain": 3,
+          "harm": 0,
+          "ci": [
+            0,
+            0.1875
+          ]
+        },
+        "small_memory": {
+          "gain": 0,
+          "harm": 0,
+          "ci": [
+            0,
+            0
+          ]
+        },
+        "memory": {
+          "gain": 0,
+          "harm": 0,
+          "ci": [
+            0,
+            0
+          ]
+        },
+        "knn": {
+          "gain": 0,
+          "harm": 0,
+          "ci": [
+            0,
+            0
+          ]
+        },
+        "prior": {
+          "gain": 22,
+          "harm": 0,
+          "ci": [
+            0.53125,
+            0.84375
+          ]
+        },
+        "shuffled": {
+          "gain": 20,
+          "harm": 0,
+          "ci": [
+            0.46875,
+            0.78125
+          ]
+        }
+      },
+      "random_expected": 32
+    },
+    {
+      "n": 32,
+      "correct": {
+        "gn": 21,
+        "small": 30,
+        "policy": 29,
+        "small_memory": 30,
+        "memory": 29,
+        "knn": 28,
+        "prior": 18,
+        "shuffled": 21
+      },
+      "early": 32,
+      "early_correct": 29,
+      "gn_on_early": 21,
+      "early24": 32,
+      "gn_failures": 0,
+      "calls": {
+        "gn": 250,
+        "policy": 0,
+        "small": 0
+      },
+      "tools": {
+        "gn": 63,
+        "policy": 0,
+        "small": 0
+      },
+      "paired": {
+        "gn": {
+          "gain": 9,
+          "harm": 1,
+          "ci": [
+            0.09375,
+            0.4375
+          ]
+        },
+        "small": {
+          "gain": 0,
+          "harm": 1,
+          "ci": [
+            -0.09375,
+            0
+          ]
+        },
+        "small_memory": {
+          "gain": 0,
+          "harm": 1,
+          "ci": [
+            -0.09375,
+            0
+          ]
+        },
+        "memory": {
+          "gain": 0,
+          "harm": 0,
+          "ci": [
+            0,
+            0
+          ]
+        },
+        "knn": {
+          "gain": 1,
+          "harm": 0,
+          "ci": [
+            0,
+            0.09375
+          ]
+        },
+        "prior": {
+          "gain": 11,
+          "harm": 0,
+          "ci": [
+            0.1875,
+            0.5
+          ]
+        },
+        "shuffled": {
+          "gain": 8,
+          "harm": 0,
+          "ci": [
+            0.09375,
+            0.40625
+          ]
+        }
+      },
+      "random_expected": 29
+    },
+    {
+      "n": 32,
+      "correct": {
+        "gn": 24,
+        "small": 24,
+        "policy": 29,
+        "small_memory": 26,
+        "memory": 29,
+        "knn": 26,
+        "prior": 20,
+        "shuffled": 18
+      },
+      "early": 31,
+      "early_correct": 28,
+      "gn_on_early": 23,
+      "early24": 0,
+      "gn_failures": 0,
+      "calls": {
+        "gn": 254,
+        "policy": 7,
+        "small": 254
+      },
+      "tools": {
+        "gn": 64,
+        "policy": 2,
+        "small": 64
+      },
+      "paired": {
+        "gn": {
+          "gain": 7,
+          "harm": 2,
+          "ci": [
+            0,
+            0.34375
+          ]
+        },
+        "small": {
+          "gain": 7,
+          "harm": 2,
+          "ci": [
+            0,
+            0.34375
+          ]
+        },
+        "small_memory": {
+          "gain": 3,
+          "harm": 0,
+          "ci": [
+            0,
+            0.21875
+          ]
+        },
+        "memory": {
+          "gain": 0,
+          "harm": 0,
+          "ci": [
+            0,
+            0
+          ]
+        },
+        "knn": {
+          "gain": 3,
+          "harm": 0,
+          "ci": [
+            0,
+            0.21875
+          ]
+        },
+        "prior": {
+          "gain": 9,
+          "harm": 0,
+          "ci": [
+            0.125,
+            0.4375
+          ]
+        },
+        "shuffled": {
+          "gain": 11,
+          "harm": 0,
+          "ci": [
+            0.1875,
+            0.5
+          ]
+        }
+      },
+      "random_expected": 28.84375
+    },
+    {
+      "n": 32,
+      "correct": {
+        "gn": 13,
+        "small": 25,
+        "policy": 29,
+        "small_memory": 24,
+        "memory": 29,
+        "knn": 24,
+        "prior": 19,
+        "shuffled": 18
+      },
+      "early": 32,
+      "early_correct": 29,
+      "gn_on_early": 13,
+      "early24": 29,
+      "gn_failures": 0,
+      "calls": {
+        "gn": 254,
+        "policy": 0,
+        "small": 23
+      },
+      "tools": {
+        "gn": 64,
+        "policy": 0,
+        "small": 6
+      },
+      "paired": {
+        "gn": {
+          "gain": 16,
+          "harm": 0,
+          "ci": [
+            0.34375,
+            0.6875
+          ]
+        },
+        "small": {
+          "gain": 4,
+          "harm": 0,
+          "ci": [
+            0.03125,
+            0.25
+          ]
+        },
+        "small_memory": {
+          "gain": 5,
+          "harm": 0,
+          "ci": [
+            0.03125,
+            0.28125
+          ]
+        },
+        "memory": {
+          "gain": 0,
+          "harm": 0,
+          "ci": [
+            0,
+            0
+          ]
+        },
+        "knn": {
+          "gain": 5,
+          "harm": 0,
+          "ci": [
+            0.03125,
+            0.28125
+          ]
+        },
+        "prior": {
+          "gain": 10,
+          "harm": 0,
+          "ci": [
+            0.15625,
+            0.46875
+          ]
+        },
+        "shuffled": {
+          "gain": 11,
+          "harm": 0,
+          "ci": [
+            0.1875,
+            0.5
+          ]
+        }
+      },
+      "random_expected": 29
+    },
+    {
+      "n": 32,
+      "correct": {
+        "gn": 23,
+        "small": 31,
+        "policy": 32,
+        "small_memory": 31,
+        "memory": 32,
+        "knn": 31,
+        "prior": 23,
+        "shuffled": 22
+      },
+      "early": 32,
+      "early_correct": 32,
+      "gn_on_early": 23,
+      "early24": 32,
+      "gn_failures": 0,
+      "calls": {
+        "gn": 256,
+        "policy": 0,
+        "small": 0
+      },
+      "tools": {
+        "gn": 64,
+        "policy": 0,
+        "small": 0
+      },
+      "paired": {
+        "gn": {
+          "gain": 9,
+          "harm": 0,
+          "ci": [
+            0.125,
+            0.4375
+          ]
+        },
+        "small": {
+          "gain": 1,
+          "harm": 0,
+          "ci": [
+            0,
+            0.09375
+          ]
+        },
+        "small_memory": {
+          "gain": 1,
+          "harm": 0,
+          "ci": [
+            0,
+            0.09375
+          ]
+        },
+        "memory": {
+          "gain": 0,
+          "harm": 0,
+          "ci": [
+            0,
+            0
+          ]
+        },
+        "knn": {
+          "gain": 1,
+          "harm": 0,
+          "ci": [
+            0,
+            0.09375
+          ]
+        },
+        "prior": {
+          "gain": 9,
+          "harm": 0,
+          "ci": [
+            0.125,
+            0.4375
+          ]
+        },
+        "shuffled": {
+          "gain": 10,
+          "harm": 0,
+          "ci": [
+            0.15625,
+            0.46875
+          ]
+        }
+      },
+      "random_expected": 32
+    },
+    {
+      "n": 32,
+      "correct": {
+        "gn": 3,
+        "small": 24,
+        "policy": 27,
+        "small_memory": 27,
+        "memory": 27,
+        "knn": 27,
+        "prior": 26,
+        "shuffled": 22
+      },
+      "early": 30,
+      "early_correct": 27,
+      "gn_on_early": 3,
+      "early24": 25,
+      "gn_failures": 0,
+      "calls": {
+        "gn": 256,
+        "policy": 16,
+        "small": 56
+      },
+      "tools": {
+        "gn": 64,
+        "policy": 4,
+        "small": 14
+      },
+      "paired": {
+        "gn": {
+          "gain": 24,
+          "harm": 0,
+          "ci": [
+            0.59375,
+            0.90625
+          ]
+        },
+        "small": {
+          "gain": 3,
+          "harm": 0,
+          "ci": [
+            0,
+            0.21875
+          ]
+        },
+        "small_memory": {
+          "gain": 0,
+          "harm": 0,
+          "ci": [
+            0,
+            0
+          ]
+        },
+        "memory": {
+          "gain": 0,
+          "harm": 0,
+          "ci": [
+            0,
+            0
+          ]
+        },
+        "knn": {
+          "gain": 0,
+          "harm": 0,
+          "ci": [
+            0,
+            0
+          ]
+        },
+        "prior": {
+          "gain": 1,
+          "harm": 0,
+          "ci": [
+            0,
+            0.09375
+          ]
+        },
+        "shuffled": {
+          "gain": 5,
+          "harm": 0,
+          "ci": [
+            0.03125,
+            0.28125
+          ]
+        }
+      },
+      "random_expected": 25.5
+    },
+    {
+      "n": 32,
+      "correct": {
+        "gn": 11,
+        "small": 11,
+        "policy": 28,
+        "small_memory": 25,
+        "memory": 28,
+        "knn": 28,
+        "prior": 21,
+        "shuffled": 18
+      },
+      "early": 32,
+      "early_correct": 28,
+      "gn_on_early": 11,
+      "early24": 0,
+      "gn_failures": 0,
+      "calls": {
+        "gn": 254,
+        "policy": 0,
+        "small": 254
+      },
+      "tools": {
+        "gn": 64,
+        "policy": 0,
+        "small": 64
+      },
+      "paired": {
+        "gn": {
+          "gain": 17,
+          "harm": 0,
+          "ci": [
+            0.375,
+            0.6875
+          ]
+        },
+        "small": {
+          "gain": 17,
+          "harm": 0,
+          "ci": [
+            0.375,
+            0.6875
+          ]
+        },
+        "small_memory": {
+          "gain": 5,
+          "harm": 2,
+          "ci": [
+            -0.0625,
+            0.25
+          ]
+        },
+        "memory": {
+          "gain": 0,
+          "harm": 0,
+          "ci": [
+            0,
+            0
+          ]
+        },
+        "knn": {
+          "gain": 1,
+          "harm": 1,
+          "ci": [
+            -0.09375,
+            0.09375
+          ]
+        },
+        "prior": {
+          "gain": 8,
+          "harm": 1,
+          "ci": [
+            0.0625,
+            0.375
+          ]
+        },
+        "shuffled": {
+          "gain": 11,
+          "harm": 1,
+          "ci": [
+            0.125,
+            0.5
+          ]
+        }
+      },
+      "random_expected": 28
+    },
+    {
+      "n": 32,
+      "correct": {
+        "gn": 6,
+        "small": 6,
+        "policy": 6,
+        "small_memory": 23,
+        "memory": 22,
+        "knn": 24,
+        "prior": 21,
+        "shuffled": 11
+      },
+      "early": 0,
+      "early_correct": 0,
+      "gn_on_early": 0,
+      "early24": 0,
+      "gn_failures": 0,
+      "calls": {
+        "gn": 255,
+        "policy": 255,
+        "small": 255
+      },
+      "tools": {
+        "gn": 64,
+        "policy": 64,
+        "small": 64
+      },
+      "paired": {
+        "gn": {
+          "gain": 0,
+          "harm": 0,
+          "ci": [
+            0,
+            0
+          ]
+        },
+        "small": {
+          "gain": 0,
+          "harm": 0,
+          "ci": [
+            0,
+            0
+          ]
+        },
+        "small_memory": {
+          "gain": 3,
+          "harm": 20,
+          "ci": [
+            -0.75,
+            -0.28125
+          ]
+        },
+        "memory": {
+          "gain": 6,
+          "harm": 22,
+          "ci": [
+            -0.75,
+            -0.21875
+          ]
+        },
+        "knn": {
+          "gain": 3,
+          "harm": 21,
+          "ci": [
+            -0.78125,
+            -0.3125
+          ]
+        },
+        "prior": {
+          "gain": 6,
+          "harm": 21,
+          "ci": [
+            -0.71875,
+            -0.1875
+          ]
+        },
+        "shuffled": {
+          "gain": 4,
+          "harm": 9,
+          "ci": [
+            -0.375,
+            0.0625
+          ]
+        }
+      },
+      "random_expected": 6
+    }
+  ]
+}

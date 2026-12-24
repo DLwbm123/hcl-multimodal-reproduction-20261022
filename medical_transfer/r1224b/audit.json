@@ -1,0 +1,195 @@
+{
+  "summary": {
+    "0": {
+      "n": 32,
+      "gn": 0,
+      "mem": 32,
+      "policy": 32,
+      "majority": 10,
+      "knn": 32,
+      "shuffled": 12,
+      "policy_gain": 32,
+      "policy_harm": 0,
+      "gains_off_prior": 22,
+      "mem_gain": 32,
+      "mem_harm": 0,
+      "outside": 0
+    },
+    "1": {
+      "n": 32,
+      "gn": 21,
+      "mem": 29,
+      "policy": 29,
+      "majority": 18,
+      "knn": 28,
+      "shuffled": 21,
+      "policy_gain": 9,
+      "policy_harm": 1,
+      "gains_off_prior": 8,
+      "mem_gain": 9,
+      "mem_harm": 1,
+      "outside": 0
+    },
+    "2": {
+      "n": 32,
+      "gn": 24,
+      "mem": 29,
+      "policy": 29,
+      "majority": 20,
+      "knn": 26,
+      "shuffled": 18,
+      "policy_gain": 7,
+      "policy_harm": 2,
+      "gains_off_prior": 3,
+      "mem_gain": 7,
+      "mem_harm": 2,
+      "outside": 0
+    },
+    "3": {
+      "n": 32,
+      "gn": 13,
+      "mem": 29,
+      "policy": 29,
+      "majority": 19,
+      "knn": 24,
+      "shuffled": 18,
+      "policy_gain": 16,
+      "policy_harm": 0,
+      "gains_off_prior": 5,
+      "mem_gain": 16,
+      "mem_harm": 0,
+      "outside": 1
+    },
+    "4": {
+      "n": 32,
+      "gn": 23,
+      "mem": 32,
+      "policy": 32,
+      "majority": 23,
+      "knn": 31,
+      "shuffled": 22,
+      "policy_gain": 9,
+      "policy_harm": 0,
+      "gains_off_prior": 9,
+      "mem_gain": 9,
+      "mem_harm": 0,
+      "outside": 0
+    },
+    "5": {
+      "n": 32,
+      "gn": 3,
+      "mem": 27,
+      "policy": 27,
+      "majority": 26,
+      "knn": 27,
+      "shuffled": 22,
+      "policy_gain": 24,
+      "policy_harm": 0,
+      "gains_off_prior": 1,
+      "mem_gain": 24,
+      "mem_harm": 0,
+      "outside": 0
+    },
+    "6": {
+      "n": 32,
+      "gn": 11,
+      "mem": 28,
+      "policy": 28,
+      "majority": 21,
+      "knn": 28,
+      "shuffled": 18,
+      "policy_gain": 17,
+      "policy_harm": 0,
+      "gains_off_prior": 8,
+      "mem_gain": 17,
+      "mem_harm": 0,
+      "outside": 0
+    },
+    "7": {
+      "n": 32,
+      "gn": 6,
+      "mem": 22,
+      "policy": 6,
+      "majority": 21,
+      "knn": 24,
+      "shuffled": 11,
+      "policy_gain": 0,
+      "policy_harm": 0,
+      "gains_off_prior": 0,
+      "mem_gain": 22,
+      "mem_harm": 6,
+      "outside": 0
+    },
+    "all": {
+      "n": 256,
+      "gn": 101,
+      "mem": 228,
+      "policy": 212,
+      "majority": 158,
+      "knn": 220,
+      "shuffled": 142,
+      "policy_gain": 114,
+      "policy_harm": 3,
+      "gains_off_prior": 56,
+      "mem_gain": 136,
+      "mem_harm": 9,
+      "outside": 1
+    },
+    "known": {
+      "n": 170,
+      "gn": 101,
+      "mem": 151,
+      "policy": 135,
+      "majority": 112,
+      "knn": 143,
+      "shuffled": 98,
+      "policy_gain": 37,
+      "policy_harm": 3,
+      "gains_off_prior": 24,
+      "mem_gain": 59,
+      "mem_harm": 9,
+      "outside": 1
+    },
+    "other": {
+      "n": 86,
+      "gn": 0,
+      "mem": 77,
+      "policy": 77,
+      "majority": 46,
+      "knn": 77,
+      "shuffled": 44,
+      "policy_gain": 77,
+      "policy_harm": 0,
+      "gains_off_prior": 32,
+      "mem_gain": 77,
+      "mem_harm": 0,
+      "outside": 0
+    }
+  },
+  "memory": {
+    "knn": {
+      "gain": 14,
+      "loss": 6,
+      "ci": [
+        0,
+        0.06640625
+      ]
+    },
+    "prior": {
+      "gain": 73,
+      "loss": 3,
+      "ci": [
+        0.22265625,
+        0.328125
+      ]
+    },
+    "shuffle": {
+      "gain": 90,
+      "loss": 4,
+      "ci": [
+        0.2734375,
+        0.3984375
+      ]
+    }
+  }
+}
