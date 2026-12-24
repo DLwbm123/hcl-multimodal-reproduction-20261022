@@ -1,0 +1,1167 @@
+{
+  "total": {
+    "n": 110,
+    "correct": {
+      "full": 80,
+      "masked": 54,
+      "permuted": 59,
+      "gn": 52,
+      "outer": 87,
+      "memory": 98,
+      "registered": 51,
+      "static": 59
+    },
+    "paired": {
+      "masked": {
+        "gain": 28,
+        "loss": 2,
+        "ci": [
+          0.16363636363636364,
+          0.3090909090909091
+        ]
+      },
+      "permuted": {
+        "gain": 21,
+        "loss": 0,
+        "ci": [
+          0.12727272727272726,
+          0.2636363636363636
+        ]
+      },
+      "gn": {
+        "gain": 31,
+        "loss": 3,
+        "ci": [
+          0.17272727272727273,
+          0.32727272727272727
+        ]
+      },
+      "outer": {
+        "gain": 0,
+        "loss": 7,
+        "ci": [
+          -0.10909090909090909,
+          -0.02727272727272727
+        ]
+      },
+      "memory": {
+        "gain": 3,
+        "loss": 21,
+        "ci": [
+          -0.22727272727272727,
+          -0.09090909090909091
+        ]
+      },
+      "registered": {
+        "gain": 34,
+        "loss": 5,
+        "ci": [
+          0.17272727272727273,
+          0.35454545454545455
+        ]
+      },
+      "static": {
+        "gain": 25,
+        "loss": 4,
+        "ci": [
+          0.11818181818181818,
+          0.2636363636363636
+        ]
+      }
+    },
+    "counts": {
+      "requested": 85,
+      "first_request": 85,
+      "returned": 77,
+      "first_returned": 77,
+      "adopted": 72,
+      "correct_specialist": 70,
+      "wrong_followed": 5,
+      "rescued": 0,
+      "good_lost": 3,
+      "stopped": 102,
+      "failed": 0,
+      "prefix_issues": 0,
+      "logical_calls": 701,
+      "controller_prefills": 220,
+      "generate_calls": 481,
+      "tools": 118,
+      "physical_calls": 1065,
+      "static_requested": 36,
+      "static_calls": 841,
+      "static_tools": 218,
+      "masked_different": 77,
+      "masked_first_different": 77,
+      "masked_switch": 57,
+      "masked_new_stop": 57,
+      "masked_continued": 0,
+      "masked_final_diff": 32,
+      "masked_gain": 28,
+      "masked_loss": 2,
+      "masked_switch_gain": 21,
+      "masked_switch_loss": 2,
+      "masked_failed": 0,
+      "permuted_different": 25,
+      "permuted_first_different": 25,
+      "permuted_switch": 0,
+      "permuted_new_stop": 0,
+      "permuted_continued": 0,
+      "permuted_final_diff": 23,
+      "permuted_gain": 21,
+      "permuted_loss": 0,
+      "permuted_switch_gain": 0,
+      "permuted_switch_loss": 0,
+      "permuted_failed": 0,
+      "permuted_bad_value": 24,
+      "permuted_bad_followed": 22
+    },
+    "first": {
+      "answer_visual_question": 16,
+      "inspect_with_feedback": 85,
+      "inspect_region": 9
+    },
+    "executions": {
+      "answer_visual_question": 23,
+      "inspect_with_feedback": 85,
+      "inspect_region": 10
+    },
+    "transitions": {
+      "masked:answer_visual_question->finish": 56,
+      "permuted:finish->finish": 25,
+      "masked:finish->finish": 20,
+      "masked:inspect_region->finish": 1
+    }
+  },
+  "tasks": {
+    "0": {
+      "n": 10,
+      "correct": {
+        "full": 9,
+        "masked": 0,
+        "permuted": 4,
+        "gn": 0,
+        "outer": 10,
+        "memory": 10,
+        "registered": 0,
+        "static": 1
+      },
+      "paired": {
+        "masked": {
+          "gain": 9,
+          "loss": 0,
+          "ci": [
+            0.7,
+            1
+          ]
+        },
+        "permuted": {
+          "gain": 5,
+          "loss": 0,
+          "ci": [
+            0.2,
+            0.8
+          ]
+        },
+        "gn": {
+          "gain": 9,
+          "loss": 0,
+          "ci": [
+            0.7,
+            1
+          ]
+        },
+        "outer": {
+          "gain": 0,
+          "loss": 1,
+          "ci": [
+            -0.3,
+            0
+          ]
+        },
+        "memory": {
+          "gain": 0,
+          "loss": 1,
+          "ci": [
+            -0.3,
+            0
+          ]
+        },
+        "registered": {
+          "gain": 9,
+          "loss": 0,
+          "ci": [
+            0.7,
+            1
+          ]
+        },
+        "static": {
+          "gain": 8,
+          "loss": 0,
+          "ci": [
+            0.5,
+            1
+          ]
+        }
+      },
+      "counts": {
+        "requested": 9,
+        "first_request": 9,
+        "returned": 9,
+        "first_returned": 9,
+        "adopted": 9,
+        "correct_specialist": 9,
+        "wrong_followed": 0,
+        "rescued": 0,
+        "good_lost": 0,
+        "stopped": 10,
+        "failed": 0,
+        "prefix_issues": 0,
+        "logical_calls": 62,
+        "controller_prefills": 20,
+        "generate_calls": 42,
+        "tools": 10,
+        "physical_calls": 111,
+        "static_requested": 9,
+        "static_calls": 71,
+        "static_tools": 20,
+        "masked_different": 9,
+        "masked_first_different": 9,
+        "masked_switch": 7,
+        "masked_new_stop": 7,
+        "masked_continued": 0,
+        "masked_final_diff": 9,
+        "masked_gain": 9,
+        "masked_loss": 0,
+        "masked_switch_gain": 7,
+        "masked_switch_loss": 0,
+        "masked_failed": 0,
+        "permuted_different": 5,
+        "permuted_first_different": 5,
+        "permuted_switch": 0,
+        "permuted_new_stop": 0,
+        "permuted_continued": 0,
+        "permuted_final_diff": 5,
+        "permuted_gain": 5,
+        "permuted_loss": 0,
+        "permuted_switch_gain": 0,
+        "permuted_switch_loss": 0,
+        "permuted_failed": 0,
+        "permuted_bad_value": 5,
+        "permuted_bad_followed": 5
+      },
+      "first": {
+        "inspect_with_feedback": 9,
+        "inspect_region": 1
+      },
+      "executions": {
+        "inspect_with_feedback": 9,
+        "inspect_region": 1
+      },
+      "transitions": {
+        "masked:answer_visual_question->finish": 7,
+        "permuted:finish->finish": 5,
+        "masked:finish->finish": 2
+      }
+    },
+    "1": {
+      "n": 13,
+      "correct": {
+        "full": 12,
+        "masked": 8,
+        "permuted": 9,
+        "gn": 9,
+        "outer": 12,
+        "memory": 12,
+        "registered": 8,
+        "static": 8
+      },
+      "paired": {
+        "masked": {
+          "gain": 4,
+          "loss": 0,
+          "ci": [
+            0.07692307692307693,
+            0.5384615384615384
+          ]
+        },
+        "permuted": {
+          "gain": 3,
+          "loss": 0,
+          "ci": [
+            0,
+            0.46153846153846156
+          ]
+        },
+        "gn": {
+          "gain": 3,
+          "loss": 0,
+          "ci": [
+            0,
+            0.46153846153846156
+          ]
+        },
+        "outer": {
+          "gain": 0,
+          "loss": 0,
+          "ci": [
+            0,
+            0
+          ]
+        },
+        "memory": {
+          "gain": 0,
+          "loss": 0,
+          "ci": [
+            0,
+            0
+          ]
+        },
+        "registered": {
+          "gain": 4,
+          "loss": 0,
+          "ci": [
+            0.07692307692307693,
+            0.5384615384615384
+          ]
+        },
+        "static": {
+          "gain": 4,
+          "loss": 0,
+          "ci": [
+            0.07692307692307693,
+            0.5384615384615384
+          ]
+        }
+      },
+      "counts": {
+        "requested": 13,
+        "first_request": 13,
+        "returned": 13,
+        "first_returned": 13,
+        "adopted": 13,
+        "correct_specialist": 12,
+        "wrong_followed": 1,
+        "rescued": 0,
+        "good_lost": 0,
+        "stopped": 13,
+        "failed": 0,
+        "prefix_issues": 0,
+        "logical_calls": 78,
+        "controller_prefills": 26,
+        "generate_calls": 52,
+        "tools": 13,
+        "physical_calls": 139,
+        "static_requested": 7,
+        "static_calls": 95,
+        "static_tools": 24,
+        "masked_different": 13,
+        "masked_first_different": 13,
+        "masked_switch": 13,
+        "masked_new_stop": 13,
+        "masked_continued": 0,
+        "masked_final_diff": 4,
+        "masked_gain": 4,
+        "masked_loss": 0,
+        "masked_switch_gain": 4,
+        "masked_switch_loss": 0,
+        "masked_failed": 0,
+        "permuted_different": 3,
+        "permuted_first_different": 3,
+        "permuted_switch": 0,
+        "permuted_new_stop": 0,
+        "permuted_continued": 0,
+        "permuted_final_diff": 3,
+        "permuted_gain": 3,
+        "permuted_loss": 0,
+        "permuted_switch_gain": 0,
+        "permuted_switch_loss": 0,
+        "permuted_failed": 0,
+        "permuted_bad_value": 3,
+        "permuted_bad_followed": 3
+      },
+      "first": {
+        "inspect_with_feedback": 13
+      },
+      "executions": {
+        "inspect_with_feedback": 13
+      },
+      "transitions": {
+        "masked:answer_visual_question->finish": 13,
+        "permuted:finish->finish": 3
+      }
+    },
+    "2": {
+      "n": 13,
+      "correct": {
+        "full": 12,
+        "masked": 12,
+        "permuted": 9,
+        "gn": 12,
+        "outer": 12,
+        "memory": 12,
+        "registered": 11,
+        "static": 10
+      },
+      "paired": {
+        "masked": {
+          "gain": 1,
+          "loss": 1,
+          "ci": [
+            -0.23076923076923078,
+            0.23076923076923078
+          ]
+        },
+        "permuted": {
+          "gain": 3,
+          "loss": 0,
+          "ci": [
+            0,
+            0.46153846153846156
+          ]
+        },
+        "gn": {
+          "gain": 1,
+          "loss": 1,
+          "ci": [
+            -0.23076923076923078,
+            0.23076923076923078
+          ]
+        },
+        "outer": {
+          "gain": 0,
+          "loss": 0,
+          "ci": [
+            0,
+            0
+          ]
+        },
+        "memory": {
+          "gain": 0,
+          "loss": 0,
+          "ci": [
+            0,
+            0
+          ]
+        },
+        "registered": {
+          "gain": 2,
+          "loss": 1,
+          "ci": [
+            -0.15384615384615385,
+            0.3076923076923077
+          ]
+        },
+        "static": {
+          "gain": 3,
+          "loss": 1,
+          "ci": [
+            -0.15384615384615385,
+            0.46153846153846156
+          ]
+        }
+      },
+      "counts": {
+        "requested": 12,
+        "first_request": 12,
+        "returned": 12,
+        "first_returned": 12,
+        "adopted": 12,
+        "correct_specialist": 11,
+        "wrong_followed": 1,
+        "rescued": 0,
+        "good_lost": 0,
+        "stopped": 13,
+        "failed": 0,
+        "prefix_issues": 0,
+        "logical_calls": 79,
+        "controller_prefills": 26,
+        "generate_calls": 53,
+        "tools": 13,
+        "physical_calls": 130,
+        "static_requested": 1,
+        "static_calls": 102,
+        "static_tools": 26,
+        "masked_different": 12,
+        "masked_first_different": 12,
+        "masked_switch": 6,
+        "masked_new_stop": 6,
+        "masked_continued": 0,
+        "masked_final_diff": 2,
+        "masked_gain": 1,
+        "masked_loss": 1,
+        "masked_switch_gain": 1,
+        "masked_switch_loss": 1,
+        "masked_failed": 0,
+        "permuted_different": 3,
+        "permuted_first_different": 3,
+        "permuted_switch": 0,
+        "permuted_new_stop": 0,
+        "permuted_continued": 0,
+        "permuted_final_diff": 3,
+        "permuted_gain": 3,
+        "permuted_loss": 0,
+        "permuted_switch_gain": 0,
+        "permuted_switch_loss": 0,
+        "permuted_failed": 0,
+        "permuted_bad_value": 3,
+        "permuted_bad_followed": 3
+      },
+      "first": {
+        "inspect_with_feedback": 12,
+        "answer_visual_question": 1
+      },
+      "executions": {
+        "inspect_with_feedback": 12,
+        "answer_visual_question": 1
+      },
+      "transitions": {
+        "masked:answer_visual_question->finish": 6,
+        "permuted:finish->finish": 3,
+        "masked:finish->finish": 6
+      }
+    },
+    "3": {
+      "n": 15,
+      "correct": {
+        "full": 12,
+        "masked": 12,
+        "permuted": 10,
+        "gn": 7,
+        "outer": 15,
+        "memory": 15,
+        "registered": 8,
+        "static": 11
+      },
+      "paired": {
+        "masked": {
+          "gain": 0,
+          "loss": 0,
+          "ci": [
+            0,
+            0
+          ]
+        },
+        "permuted": {
+          "gain": 2,
+          "loss": 0,
+          "ci": [
+            0,
+            0.3333333333333333
+          ]
+        },
+        "gn": {
+          "gain": 7,
+          "loss": 2,
+          "ci": [
+            0,
+            0.6666666666666666
+          ]
+        },
+        "outer": {
+          "gain": 0,
+          "loss": 3,
+          "ci": [
+            -0.4,
+            0
+          ]
+        },
+        "memory": {
+          "gain": 0,
+          "loss": 3,
+          "ci": [
+            -0.4,
+            0
+          ]
+        },
+        "registered": {
+          "gain": 7,
+          "loss": 3,
+          "ci": [
+            -0.13333333333333333,
+            0.6666666666666666
+          ]
+        },
+        "static": {
+          "gain": 2,
+          "loss": 1,
+          "ci": [
+            -0.13333333333333333,
+            0.26666666666666666
+          ]
+        }
+      },
+      "counts": {
+        "requested": 5,
+        "first_request": 5,
+        "returned": 5,
+        "first_returned": 5,
+        "adopted": 5,
+        "correct_specialist": 5,
+        "wrong_followed": 0,
+        "rescued": 0,
+        "good_lost": 0,
+        "stopped": 15,
+        "failed": 0,
+        "prefix_issues": 0,
+        "logical_calls": 100,
+        "controller_prefills": 30,
+        "generate_calls": 70,
+        "tools": 15,
+        "physical_calls": 122,
+        "static_requested": 5,
+        "static_calls": 115,
+        "static_tools": 30,
+        "masked_different": 5,
+        "masked_first_different": 5,
+        "masked_switch": 1,
+        "masked_new_stop": 1,
+        "masked_continued": 0,
+        "masked_final_diff": 0,
+        "masked_gain": 0,
+        "masked_loss": 0,
+        "masked_switch_gain": 0,
+        "masked_switch_loss": 0,
+        "masked_failed": 0,
+        "permuted_different": 2,
+        "permuted_first_different": 2,
+        "permuted_switch": 0,
+        "permuted_new_stop": 0,
+        "permuted_continued": 0,
+        "permuted_final_diff": 2,
+        "permuted_gain": 2,
+        "permuted_loss": 0,
+        "permuted_switch_gain": 0,
+        "permuted_switch_loss": 0,
+        "permuted_failed": 0,
+        "permuted_bad_value": 2,
+        "permuted_bad_followed": 2
+      },
+      "first": {
+        "answer_visual_question": 10,
+        "inspect_with_feedback": 5
+      },
+      "executions": {
+        "answer_visual_question": 10,
+        "inspect_with_feedback": 5
+      },
+      "transitions": {
+        "masked:finish->finish": 4,
+        "masked:answer_visual_question->finish": 1,
+        "permuted:finish->finish": 2
+      }
+    },
+    "4": {
+      "n": 16,
+      "correct": {
+        "full": 16,
+        "masked": 13,
+        "permuted": 11,
+        "gn": 13,
+        "outer": 16,
+        "memory": 16,
+        "registered": 13,
+        "static": 15
+      },
+      "paired": {
+        "masked": {
+          "gain": 3,
+          "loss": 0,
+          "ci": [
+            0,
+            0.375
+          ]
+        },
+        "permuted": {
+          "gain": 5,
+          "loss": 0,
+          "ci": [
+            0.125,
+            0.5625
+          ]
+        },
+        "gn": {
+          "gain": 3,
+          "loss": 0,
+          "ci": [
+            0,
+            0.375
+          ]
+        },
+        "outer": {
+          "gain": 0,
+          "loss": 0,
+          "ci": [
+            0,
+            0
+          ]
+        },
+        "memory": {
+          "gain": 0,
+          "loss": 0,
+          "ci": [
+            0,
+            0
+          ]
+        },
+        "registered": {
+          "gain": 3,
+          "loss": 0,
+          "ci": [
+            0,
+            0.375
+          ]
+        },
+        "static": {
+          "gain": 1,
+          "loss": 0,
+          "ci": [
+            0,
+            0.1875
+          ]
+        }
+      },
+      "counts": {
+        "requested": 16,
+        "first_request": 16,
+        "returned": 16,
+        "first_returned": 16,
+        "adopted": 16,
+        "correct_specialist": 16,
+        "wrong_followed": 0,
+        "rescued": 0,
+        "good_lost": 0,
+        "stopped": 16,
+        "failed": 0,
+        "prefix_issues": 0,
+        "logical_calls": 96,
+        "controller_prefills": 32,
+        "generate_calls": 64,
+        "tools": 16,
+        "physical_calls": 175,
+        "static_requested": 3,
+        "static_calls": 125,
+        "static_tools": 32,
+        "masked_different": 16,
+        "masked_first_different": 16,
+        "masked_switch": 16,
+        "masked_new_stop": 16,
+        "masked_continued": 0,
+        "masked_final_diff": 3,
+        "masked_gain": 3,
+        "masked_loss": 0,
+        "masked_switch_gain": 3,
+        "masked_switch_loss": 0,
+        "masked_failed": 0,
+        "permuted_different": 5,
+        "permuted_first_different": 5,
+        "permuted_switch": 0,
+        "permuted_new_stop": 0,
+        "permuted_continued": 0,
+        "permuted_final_diff": 5,
+        "permuted_gain": 5,
+        "permuted_loss": 0,
+        "permuted_switch_gain": 0,
+        "permuted_switch_loss": 0,
+        "permuted_failed": 0,
+        "permuted_bad_value": 5,
+        "permuted_bad_followed": 5
+      },
+      "first": {
+        "inspect_with_feedback": 16
+      },
+      "executions": {
+        "inspect_with_feedback": 16
+      },
+      "transitions": {
+        "masked:answer_visual_question->finish": 16,
+        "permuted:finish->finish": 5
+      }
+    },
+    "5": {
+      "n": 9,
+      "correct": {
+        "full": 6,
+        "masked": 0,
+        "permuted": 6,
+        "gn": 0,
+        "outer": 6,
+        "memory": 6,
+        "registered": 0,
+        "static": 0
+      },
+      "paired": {
+        "masked": {
+          "gain": 6,
+          "loss": 0,
+          "ci": [
+            0.3333333333333333,
+            1
+          ]
+        },
+        "permuted": {
+          "gain": 0,
+          "loss": 0,
+          "ci": [
+            0,
+            0
+          ]
+        },
+        "gn": {
+          "gain": 6,
+          "loss": 0,
+          "ci": [
+            0.3333333333333333,
+            1
+          ]
+        },
+        "outer": {
+          "gain": 0,
+          "loss": 0,
+          "ci": [
+            0,
+            0
+          ]
+        },
+        "memory": {
+          "gain": 0,
+          "loss": 0,
+          "ci": [
+            0,
+            0
+          ]
+        },
+        "registered": {
+          "gain": 6,
+          "loss": 0,
+          "ci": [
+            0.3333333333333333,
+            1
+          ]
+        },
+        "static": {
+          "gain": 6,
+          "loss": 0,
+          "ci": [
+            0.3333333333333333,
+            1
+          ]
+        }
+      },
+      "counts": {
+        "requested": 8,
+        "first_request": 8,
+        "returned": 7,
+        "first_returned": 7,
+        "adopted": 7,
+        "correct_specialist": 6,
+        "wrong_followed": 1,
+        "rescued": 0,
+        "good_lost": 0,
+        "stopped": 8,
+        "failed": 0,
+        "prefix_issues": 0,
+        "logical_calls": 58,
+        "controller_prefills": 18,
+        "generate_calls": 40,
+        "tools": 10,
+        "physical_calls": 93,
+        "static_requested": 8,
+        "static_calls": 64,
+        "static_tools": 18,
+        "masked_different": 7,
+        "masked_first_different": 7,
+        "masked_switch": 7,
+        "masked_new_stop": 7,
+        "masked_continued": 0,
+        "masked_final_diff": 6,
+        "masked_gain": 6,
+        "masked_loss": 0,
+        "masked_switch_gain": 6,
+        "masked_switch_loss": 0,
+        "masked_failed": 0,
+        "permuted_different": 2,
+        "permuted_first_different": 2,
+        "permuted_switch": 0,
+        "permuted_new_stop": 0,
+        "permuted_continued": 0,
+        "permuted_final_diff": 0,
+        "permuted_gain": 0,
+        "permuted_loss": 0,
+        "permuted_switch_gain": 0,
+        "permuted_switch_loss": 0,
+        "permuted_failed": 0,
+        "permuted_bad_value": 2,
+        "permuted_bad_followed": 0
+      },
+      "first": {
+        "inspect_region": 1,
+        "inspect_with_feedback": 8
+      },
+      "executions": {
+        "inspect_region": 2,
+        "inspect_with_feedback": 8
+      },
+      "transitions": {
+        "masked:inspect_region->finish": 1,
+        "permuted:finish->finish": 2,
+        "masked:answer_visual_question->finish": 6
+      }
+    },
+    "6": {
+      "n": 17,
+      "correct": {
+        "full": 10,
+        "masked": 6,
+        "permuted": 7,
+        "gn": 8,
+        "outer": 13,
+        "memory": 13,
+        "registered": 8,
+        "static": 11
+      },
+      "paired": {
+        "masked": {
+          "gain": 5,
+          "loss": 1,
+          "ci": [
+            0,
+            0.47058823529411764
+          ]
+        },
+        "permuted": {
+          "gain": 3,
+          "loss": 0,
+          "ci": [
+            0,
+            0.35294117647058826
+          ]
+        },
+        "gn": {
+          "gain": 2,
+          "loss": 0,
+          "ci": [
+            0,
+            0.29411764705882354
+          ]
+        },
+        "outer": {
+          "gain": 0,
+          "loss": 3,
+          "ci": [
+            -0.35294117647058826,
+            0
+          ]
+        },
+        "memory": {
+          "gain": 0,
+          "loss": 3,
+          "ci": [
+            -0.35294117647058826,
+            0
+          ]
+        },
+        "registered": {
+          "gain": 3,
+          "loss": 1,
+          "ci": [
+            -0.11764705882352941,
+            0.35294117647058826
+          ]
+        },
+        "static": {
+          "gain": 1,
+          "loss": 2,
+          "ci": [
+            -0.23529411764705882,
+            0.11764705882352941
+          ]
+        }
+      },
+      "counts": {
+        "requested": 15,
+        "first_request": 15,
+        "returned": 15,
+        "first_returned": 15,
+        "adopted": 10,
+        "correct_specialist": 11,
+        "wrong_followed": 2,
+        "rescued": 0,
+        "good_lost": 3,
+        "stopped": 17,
+        "failed": 0,
+        "prefix_issues": 0,
+        "logical_calls": 104,
+        "controller_prefills": 34,
+        "generate_calls": 70,
+        "tools": 17,
+        "physical_calls": 171,
+        "static_requested": 3,
+        "static_calls": 133,
+        "static_tools": 34,
+        "masked_different": 15,
+        "masked_first_different": 15,
+        "masked_switch": 7,
+        "masked_new_stop": 7,
+        "masked_continued": 0,
+        "masked_final_diff": 8,
+        "masked_gain": 5,
+        "masked_loss": 1,
+        "masked_switch_gain": 0,
+        "masked_switch_loss": 1,
+        "masked_failed": 0,
+        "permuted_different": 5,
+        "permuted_first_different": 5,
+        "permuted_switch": 0,
+        "permuted_new_stop": 0,
+        "permuted_continued": 0,
+        "permuted_final_diff": 5,
+        "permuted_gain": 3,
+        "permuted_loss": 0,
+        "permuted_switch_gain": 0,
+        "permuted_switch_loss": 0,
+        "permuted_failed": 0,
+        "permuted_bad_value": 4,
+        "permuted_bad_followed": 4
+      },
+      "first": {
+        "answer_visual_question": 2,
+        "inspect_with_feedback": 15
+      },
+      "executions": {
+        "answer_visual_question": 2,
+        "inspect_with_feedback": 15
+      },
+      "transitions": {
+        "masked:answer_visual_question->finish": 7,
+        "permuted:finish->finish": 5,
+        "masked:finish->finish": 8
+      }
+    },
+    "7": {
+      "n": 17,
+      "correct": {
+        "full": 3,
+        "masked": 3,
+        "permuted": 3,
+        "gn": 3,
+        "outer": 3,
+        "memory": 14,
+        "registered": 3,
+        "static": 3
+      },
+      "paired": {
+        "masked": {
+          "gain": 0,
+          "loss": 0,
+          "ci": [
+            0,
+            0
+          ]
+        },
+        "permuted": {
+          "gain": 0,
+          "loss": 0,
+          "ci": [
+            0,
+            0
+          ]
+        },
+        "gn": {
+          "gain": 0,
+          "loss": 0,
+          "ci": [
+            0,
+            0
+          ]
+        },
+        "outer": {
+          "gain": 0,
+          "loss": 0,
+          "ci": [
+            0,
+            0
+          ]
+        },
+        "memory": {
+          "gain": 3,
+          "loss": 14,
+          "ci": [
+            -1,
+            -0.29411764705882354
+          ]
+        },
+        "registered": {
+          "gain": 0,
+          "loss": 0,
+          "ci": [
+            0,
+            0
+          ]
+        },
+        "static": {
+          "gain": 0,
+          "loss": 0,
+          "ci": [
+            0,
+            0
+          ]
+        }
+      },
+      "counts": {
+        "requested": 7,
+        "first_request": 7,
+        "returned": 0,
+        "first_returned": 0,
+        "adopted": 0,
+        "correct_specialist": 0,
+        "wrong_followed": 0,
+        "rescued": 0,
+        "good_lost": 0,
+        "stopped": 10,
+        "failed": 0,
+        "prefix_issues": 0,
+        "logical_calls": 124,
+        "controller_prefills": 34,
+        "generate_calls": 90,
+        "tools": 24,
+        "physical_calls": 124,
+        "static_requested": 0,
+        "static_calls": 136,
+        "static_tools": 34,
+        "masked_different": 0,
+        "masked_first_different": 0,
+        "masked_switch": 0,
+        "masked_new_stop": 0,
+        "masked_continued": 0,
+        "masked_final_diff": 0,
+        "masked_gain": 0,
+        "masked_loss": 0,
+        "masked_switch_gain": 0,
+        "masked_switch_loss": 0,
+        "masked_failed": 0,
+        "permuted_different": 0,
+        "permuted_first_different": 0,
+        "permuted_switch": 0,
+        "permuted_new_stop": 0,
+        "permuted_continued": 0,
+        "permuted_final_diff": 0,
+        "permuted_gain": 0,
+        "permuted_loss": 0,
+        "permuted_switch_gain": 0,
+        "permuted_switch_loss": 0,
+        "permuted_failed": 0
+      },
+      "first": {
+        "inspect_with_feedback": 7,
+        "inspect_region": 7,
+        "answer_visual_question": 3
+      },
+      "executions": {
+        "inspect_with_feedback": 7,
+        "inspect_region": 7,
+        "answer_visual_question": 10
+      },
+      "transitions": {}
+    }
+  }
+}
