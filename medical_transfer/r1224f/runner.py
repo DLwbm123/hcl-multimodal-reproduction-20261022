@@ -23,6 +23,30 @@ The specialist can check the exact current question. Recommended first action:
 {"tool":"inspect_with_feedback","arguments":{}}
 If the specialist returns status ok and a sufficient answer, prefer {"finish":true} without repeating the query. If it abstains, use an appropriate general image tool. Choose the action that best addresses the request, using the exact JSON contract.
 """
+class BoundTool(reg.FeedbackTool):
+    """Keep both identities intact when the interface edits punctuation or spelling."""
+    def execute(self,name,args,state,backend):
+        if name==reg.TOOL:
+            assert self.bound_id==self.v['id']
+            assert state['question']==self.visible_text
+            # The classifier always belongs to the original request. Only its private
+            # state copy receives that key. The controller still sees its prior text.
+            state={**state,'question':self.v['question']}
+        return super().execute(name,args,state,backend)
+
+
+class BoundFork(reg.Fork):
+    def generate(self,prompt,*,state):
+        v=self.runtime.v
+        assert state['internal_sample_id']==v['id']
+        assert [Path(x['path']).resolve() for x in state['task_context']['files'] if x['type']=='image']==[Path(v['image']).resolve()]
+        self.runtime.bound_id=state['internal_sample_id']
+        self.runtime.visible_text=state['question']
+        answer=super().generate(prompt,state=state)
+        self.data['changed_surface']=state['question'].splitlines()[0].strip()!=v['question']
+        return answer
+
+
 class Guided(reg.base.Boundary):
     def generate(self,prompt,*,state):
         phase=state.get('router_phase')
@@ -75,7 +99,7 @@ def main():
     assert not backend._model.training and all(not x.requires_grad for x in backend._model.parameters())
     out=R/('attempt_'+str(int(time.time())));out.mkdir()
     proc=AutoProcessor.from_pretrained(P['model_path'],min_pixels=256*784,max_pixels=256*784,local_files_only=True)
-    runtime=reg.FeedbackTool(out/'artifacts',backend._model,proc,read(B/'support.json'))
+    runtime=BoundTool(out/'artifacts',backend._model,proc,read(B/'support.json'))
     with np.load(D/'bank.npz') as data:runtime.bank={t:data[str(t)] for t in range(len(QUESTIONS))}
     boundary=Guided(ReferenceBackend(backend,out/'ref.jsonl',P['method']['reference_max_side']),out/'coord.jsonl')
     locked=fit(boundary,runtime,inputs,out)
@@ -85,7 +109,7 @@ def main():
     graph=connect(pipe,boundary,out/'trace.jsonl',runtime,P,registry=registry)
     graph.tools={reg.TOOL:reg.DESCRIPTION,**graph.tools}
     assert len(graph.tools)==7
-    fork=reg.Fork(graph,runtime,boundary);pipe.model.graph=fork
+    fork=BoundFork(graph,runtime,boundary);pipe.model.graph=fork
     state=snapshot(pipe)
     store=R/'episodes';store.mkdir(exist_ok=True)
     for i,v in enumerate(inputs,start=128):
