@@ -1,0 +1,64 @@
+{
+  "branch_checks": {
+    "full": true,
+    "masked": true,
+    "permuted": true
+  },
+  "scores": {
+    "full": true,
+    "masked": true,
+    "permuted": true
+  },
+  "unchanged": true,
+  "prefix": true,
+  "original_calls": 13,
+  "recorded_calls": 13,
+  "phases": [
+    "structure_task",
+    "plan_workflow",
+    "select_memory",
+    "action_prefill",
+    "action_prefill",
+    "graph_finalize",
+    "action_prefill",
+    "action_prefill",
+    "graph_tool",
+    "graph_finalize",
+    "action_prefill",
+    "action_prefill",
+    "graph_finalize"
+  ],
+  "current_images": [
+    0,
+    0,
+    0,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+  ],
+  "historical_images": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "same_initial_action": true,
+  "second_differs_only_in_receipt": true,
+  "swapped_final_prompt_differs_only_in_receipt": true
+}
