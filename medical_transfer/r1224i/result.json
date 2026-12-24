@@ -1,0 +1,106 @@
+{
+  "checks": {
+    "same_actions": 19,
+    "same_answer": 19,
+    "failed": 0,
+    "final_triplets": 19,
+    "calls": 190,
+    "bound_changed_text": 1,
+    "text_only_changed_text": 0,
+    "verified_references": 19
+  },
+  "total": {
+    "n": 100,
+    "correct": {
+      "archive": 57,
+      "original": 57,
+      "bound": 57,
+      "text": 57
+    },
+    "bound_vs": {
+      "archive": {
+        "gain": 0,
+        "loss": 0
+      },
+      "original": {
+        "gain": 0,
+        "loss": 0
+      },
+      "text": {
+        "gain": 0,
+        "loss": 0
+      }
+    }
+  },
+  "affected": {
+    "n": 19,
+    "correct": {
+      "archive": 6,
+      "original": 6,
+      "bound": 6,
+      "text": 6
+    },
+    "bound_vs": {
+      "archive": {
+        "gain": 0,
+        "loss": 0
+      },
+      "original": {
+        "gain": 0,
+        "loss": 0
+      },
+      "text": {
+        "gain": 0,
+        "loss": 0
+      }
+    }
+  },
+  "by_question": {
+    "count": {
+      "n": 5,
+      "correct": {
+        "archive": 3,
+        "original": 3,
+        "bound": 3,
+        "text": 3
+      },
+      "bound_vs": {
+        "archive": {
+          "gain": 0,
+          "loss": 0
+        },
+        "original": {
+          "gain": 0,
+          "loss": 0
+        },
+        "text": {
+          "gain": 0,
+          "loss": 0
+        }
+      }
+    },
+    "color": {
+      "n": 14,
+      "correct": {
+        "archive": 3,
+        "original": 3,
+        "bound": 3,
+        "text": 3
+      },
+      "bound_vs": {
+        "archive": {
+          "gain": 0,
+          "loss": 0
+        },
+        "original": {
+          "gain": 0,
+          "loss": 0
+        },
+        "text": {
+          "gain": 0,
+          "loss": 0
+        }
+      }
+    }
+  }
+}

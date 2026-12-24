@@ -1,0 +1,12 @@
+{
+  "unchanged": true,
+  "episodes": 19,
+  "lookup": {
+    "total": 100,
+    "matched": 100,
+    "original": 60,
+    "bound": 79,
+    "changed": 19
+  },
+  "peak_bytes": 18391253504
+}
