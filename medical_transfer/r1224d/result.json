@@ -1,0 +1,756 @@
+{
+  "total": {
+    "n": 256,
+    "correct": {
+      "full": 106,
+      "small": 106,
+      "masked": 106,
+      "gn": 101,
+      "outer": 212,
+      "memory": 228
+    },
+    "paired": {
+      "small": {
+        "gain": 0,
+        "loss": 0,
+        "ci": [
+          0,
+          0
+        ],
+        "p": 1
+      },
+      "masked": {
+        "gain": 0,
+        "loss": 0,
+        "ci": [
+          0,
+          0
+        ],
+        "p": 1
+      },
+      "gn": {
+        "gain": 11,
+        "loss": 6,
+        "ci": [
+          -0.01171875,
+          0.05078125
+        ],
+        "p": 0.332305908203125
+      },
+      "outer": {
+        "gain": 4,
+        "loss": 110,
+        "ci": [
+          -0.46875,
+          -0.359375
+        ],
+        "p": 6.663617459222728e-28
+      },
+      "memory": {
+        "gain": 10,
+        "loss": 132,
+        "ci": [
+          -0.5390625,
+          -0.4140625
+        ],
+        "p": 2.5747366898777346e-28
+      }
+    },
+    "same_prefix": 256,
+    "actual_calls": 2007,
+    "workflow": {
+      "full": {
+        "calls": 2007,
+        "executions": 485,
+        "stopped_after_first": 27
+      },
+      "small": {
+        "calls": 2007,
+        "executions": 485,
+        "stopped_after_first": 27
+      },
+      "masked": {
+        "calls": 2007,
+        "executions": 485,
+        "stopped_after_first": 27
+      },
+      "gn": {
+        "calls": 2035,
+        "executions": 511,
+        "stopped_after_first": 1
+      }
+    },
+    "change": {
+      "masked": {},
+      "small": {}
+    }
+  },
+  "tasks": [
+    {
+      "n": 32,
+      "correct": {
+        "full": 0,
+        "small": 0,
+        "masked": 0,
+        "gn": 0,
+        "outer": 32,
+        "memory": 32
+      },
+      "paired": {
+        "small": {
+          "gain": 0,
+          "loss": 0,
+          "ci": [
+            0,
+            0
+          ],
+          "p": 1
+        },
+        "masked": {
+          "gain": 0,
+          "loss": 0,
+          "ci": [
+            0,
+            0
+          ],
+          "p": 1
+        },
+        "gn": {
+          "gain": 0,
+          "loss": 0,
+          "ci": [
+            0,
+            0
+          ],
+          "p": 1
+        },
+        "outer": {
+          "gain": 0,
+          "loss": 32,
+          "ci": [
+            -1,
+            -1
+          ],
+          "p": 4.656612873077393e-10
+        },
+        "memory": {
+          "gain": 0,
+          "loss": 32,
+          "ci": [
+            -1,
+            -1
+          ],
+          "p": 4.656612873077393e-10
+        }
+      },
+      "same_prefix": 32,
+      "actual_calls": 256,
+      "workflow": {
+        "full": {
+          "calls": 256,
+          "executions": 64
+        },
+        "small": {
+          "calls": 256,
+          "executions": 64
+        },
+        "masked": {
+          "calls": 256,
+          "executions": 64
+        },
+        "gn": {
+          "calls": 256,
+          "executions": 64
+        }
+      },
+      "change": {
+        "masked": {},
+        "small": {}
+      }
+    },
+    {
+      "n": 32,
+      "correct": {
+        "full": 19,
+        "small": 19,
+        "masked": 19,
+        "gn": 21,
+        "outer": 29,
+        "memory": 29
+      },
+      "paired": {
+        "small": {
+          "gain": 0,
+          "loss": 0,
+          "ci": [
+            0,
+            0
+          ],
+          "p": 1
+        },
+        "masked": {
+          "gain": 0,
+          "loss": 0,
+          "ci": [
+            0,
+            0
+          ],
+          "p": 1
+        },
+        "gn": {
+          "gain": 1,
+          "loss": 3,
+          "ci": [
+            -0.1875,
+            0.0625
+          ],
+          "p": 0.625
+        },
+        "outer": {
+          "gain": 1,
+          "loss": 11,
+          "ci": [
+            -0.5,
+            -0.125
+          ],
+          "p": 0.00634765625
+        },
+        "memory": {
+          "gain": 1,
+          "loss": 11,
+          "ci": [
+            -0.5,
+            -0.125
+          ],
+          "p": 0.00634765625
+        }
+      },
+      "same_prefix": 32,
+      "actual_calls": 240,
+      "workflow": {
+        "full": {
+          "calls": 240,
+          "executions": 53,
+          "stopped_after_first": 11
+        },
+        "small": {
+          "calls": 240,
+          "executions": 53,
+          "stopped_after_first": 11
+        },
+        "masked": {
+          "calls": 240,
+          "executions": 53,
+          "stopped_after_first": 11
+        },
+        "gn": {
+          "calls": 250,
+          "executions": 63,
+          "stopped_after_first": 1
+        }
+      },
+      "change": {
+        "masked": {},
+        "small": {}
+      }
+    },
+    {
+      "n": 32,
+      "correct": {
+        "full": 24,
+        "small": 24,
+        "masked": 24,
+        "gn": 24,
+        "outer": 29,
+        "memory": 29
+      },
+      "paired": {
+        "small": {
+          "gain": 0,
+          "loss": 0,
+          "ci": [
+            0,
+            0
+          ],
+          "p": 1
+        },
+        "masked": {
+          "gain": 0,
+          "loss": 0,
+          "ci": [
+            0,
+            0
+          ],
+          "p": 1
+        },
+        "gn": {
+          "gain": 1,
+          "loss": 1,
+          "ci": [
+            -0.09375,
+            0.09375
+          ],
+          "p": 1
+        },
+        "outer": {
+          "gain": 2,
+          "loss": 7,
+          "ci": [
+            -0.34375,
+            0.03125
+          ],
+          "p": 0.1796875
+        },
+        "memory": {
+          "gain": 2,
+          "loss": 7,
+          "ci": [
+            -0.34375,
+            0.03125
+          ],
+          "p": 0.1796875
+        }
+      },
+      "same_prefix": 32,
+      "actual_calls": 253,
+      "workflow": {
+        "full": {
+          "calls": 253,
+          "executions": 64
+        },
+        "small": {
+          "calls": 253,
+          "executions": 64
+        },
+        "masked": {
+          "calls": 253,
+          "executions": 64
+        },
+        "gn": {
+          "calls": 254,
+          "executions": 64
+        }
+      },
+      "change": {
+        "masked": {},
+        "small": {}
+      }
+    },
+    {
+      "n": 32,
+      "correct": {
+        "full": 16,
+        "small": 16,
+        "masked": 16,
+        "gn": 13,
+        "outer": 29,
+        "memory": 29
+      },
+      "paired": {
+        "small": {
+          "gain": 0,
+          "loss": 0,
+          "ci": [
+            0,
+            0
+          ],
+          "p": 1
+        },
+        "masked": {
+          "gain": 0,
+          "loss": 0,
+          "ci": [
+            0,
+            0
+          ],
+          "p": 1
+        },
+        "gn": {
+          "gain": 4,
+          "loss": 1,
+          "ci": [
+            -0.03125,
+            0.21875
+          ],
+          "p": 0.375
+        },
+        "outer": {
+          "gain": 1,
+          "loss": 14,
+          "ci": [
+            -0.59375,
+            -0.21875
+          ],
+          "p": 0.0009765625
+        },
+        "memory": {
+          "gain": 1,
+          "loss": 14,
+          "ci": [
+            -0.59375,
+            -0.21875
+          ],
+          "p": 0.0009765625
+        }
+      },
+      "same_prefix": 32,
+      "actual_calls": 248,
+      "workflow": {
+        "full": {
+          "calls": 248,
+          "executions": 59,
+          "stopped_after_first": 5
+        },
+        "small": {
+          "calls": 248,
+          "executions": 59,
+          "stopped_after_first": 5
+        },
+        "masked": {
+          "calls": 248,
+          "executions": 59,
+          "stopped_after_first": 5
+        },
+        "gn": {
+          "calls": 254,
+          "executions": 64
+        }
+      },
+      "change": {
+        "masked": {},
+        "small": {}
+      }
+    },
+    {
+      "n": 32,
+      "correct": {
+        "full": 23,
+        "small": 23,
+        "masked": 23,
+        "gn": 23,
+        "outer": 32,
+        "memory": 32
+      },
+      "paired": {
+        "small": {
+          "gain": 0,
+          "loss": 0,
+          "ci": [
+            0,
+            0
+          ],
+          "p": 1
+        },
+        "masked": {
+          "gain": 0,
+          "loss": 0,
+          "ci": [
+            0,
+            0
+          ],
+          "p": 1
+        },
+        "gn": {
+          "gain": 0,
+          "loss": 0,
+          "ci": [
+            0,
+            0
+          ],
+          "p": 1
+        },
+        "outer": {
+          "gain": 0,
+          "loss": 9,
+          "ci": [
+            -0.4375,
+            -0.125
+          ],
+          "p": 0.00390625
+        },
+        "memory": {
+          "gain": 0,
+          "loss": 9,
+          "ci": [
+            -0.4375,
+            -0.125
+          ],
+          "p": 0.00390625
+        }
+      },
+      "same_prefix": 32,
+      "actual_calls": 256,
+      "workflow": {
+        "full": {
+          "calls": 256,
+          "executions": 64
+        },
+        "small": {
+          "calls": 256,
+          "executions": 64
+        },
+        "masked": {
+          "calls": 256,
+          "executions": 64
+        },
+        "gn": {
+          "calls": 256,
+          "executions": 64
+        }
+      },
+      "change": {
+        "masked": {},
+        "small": {}
+      }
+    },
+    {
+      "n": 32,
+      "correct": {
+        "full": 5,
+        "small": 5,
+        "masked": 5,
+        "gn": 3,
+        "outer": 27,
+        "memory": 27
+      },
+      "paired": {
+        "small": {
+          "gain": 0,
+          "loss": 0,
+          "ci": [
+            0,
+            0
+          ],
+          "p": 1
+        },
+        "masked": {
+          "gain": 0,
+          "loss": 0,
+          "ci": [
+            0,
+            0
+          ],
+          "p": 1
+        },
+        "gn": {
+          "gain": 2,
+          "loss": 0,
+          "ci": [
+            0,
+            0.15625
+          ],
+          "p": 0.5
+        },
+        "outer": {
+          "gain": 0,
+          "loss": 22,
+          "ci": [
+            -0.84375,
+            -0.53125
+          ],
+          "p": 4.76837158203125e-07
+        },
+        "memory": {
+          "gain": 0,
+          "loss": 22,
+          "ci": [
+            -0.84375,
+            -0.53125
+          ],
+          "p": 4.76837158203125e-07
+        }
+      },
+      "same_prefix": 32,
+      "actual_calls": 245,
+      "workflow": {
+        "full": {
+          "stopped_after_first": 11,
+          "calls": 245,
+          "executions": 53
+        },
+        "small": {
+          "stopped_after_first": 11,
+          "calls": 245,
+          "executions": 53
+        },
+        "masked": {
+          "stopped_after_first": 11,
+          "calls": 245,
+          "executions": 53
+        },
+        "gn": {
+          "calls": 256,
+          "executions": 64
+        }
+      },
+      "change": {
+        "masked": {},
+        "small": {}
+      }
+    },
+    {
+      "n": 32,
+      "correct": {
+        "full": 13,
+        "small": 13,
+        "masked": 13,
+        "gn": 11,
+        "outer": 28,
+        "memory": 28
+      },
+      "paired": {
+        "small": {
+          "gain": 0,
+          "loss": 0,
+          "ci": [
+            0,
+            0
+          ],
+          "p": 1
+        },
+        "masked": {
+          "gain": 0,
+          "loss": 0,
+          "ci": [
+            0,
+            0
+          ],
+          "p": 1
+        },
+        "gn": {
+          "gain": 3,
+          "loss": 1,
+          "ci": [
+            -0.0625,
+            0.1875
+          ],
+          "p": 0.625
+        },
+        "outer": {
+          "gain": 0,
+          "loss": 15,
+          "ci": [
+            -0.625,
+            -0.3125
+          ],
+          "p": 6.103515625e-05
+        },
+        "memory": {
+          "gain": 0,
+          "loss": 15,
+          "ci": [
+            -0.625,
+            -0.3125
+          ],
+          "p": 6.103515625e-05
+        }
+      },
+      "same_prefix": 32,
+      "actual_calls": 253,
+      "workflow": {
+        "full": {
+          "calls": 253,
+          "executions": 64
+        },
+        "small": {
+          "calls": 253,
+          "executions": 64
+        },
+        "masked": {
+          "calls": 253,
+          "executions": 64
+        },
+        "gn": {
+          "calls": 254,
+          "executions": 64
+        }
+      },
+      "change": {
+        "masked": {},
+        "small": {}
+      }
+    },
+    {
+      "n": 32,
+      "correct": {
+        "full": 6,
+        "small": 6,
+        "masked": 6,
+        "gn": 6,
+        "outer": 6,
+        "memory": 22
+      },
+      "paired": {
+        "small": {
+          "gain": 0,
+          "loss": 0,
+          "ci": [
+            0,
+            0
+          ],
+          "p": 1
+        },
+        "masked": {
+          "gain": 0,
+          "loss": 0,
+          "ci": [
+            0,
+            0
+          ],
+          "p": 1
+        },
+        "gn": {
+          "gain": 0,
+          "loss": 0,
+          "ci": [
+            0,
+            0
+          ],
+          "p": 1
+        },
+        "outer": {
+          "gain": 0,
+          "loss": 0,
+          "ci": [
+            0,
+            0
+          ],
+          "p": 1
+        },
+        "memory": {
+          "gain": 6,
+          "loss": 22,
+          "ci": [
+            -0.75,
+            -0.21875
+          ],
+          "p": 0.0037191659212112427
+        }
+      },
+      "same_prefix": 32,
+      "actual_calls": 256,
+      "workflow": {
+        "full": {
+          "calls": 256,
+          "executions": 64
+        },
+        "small": {
+          "calls": 256,
+          "executions": 64
+        },
+        "masked": {
+          "calls": 256,
+          "executions": 64
+        },
+        "gn": {
+          "calls": 255,
+          "executions": 64
+        }
+      },
+      "change": {
+        "masked": {},
+        "small": {}
+      }
+    }
+  ]
+}

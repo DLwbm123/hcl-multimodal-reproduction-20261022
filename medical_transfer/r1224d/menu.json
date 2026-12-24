@@ -1,0 +1,40 @@
+{
+  "counts": {
+    "new_controller_outputs": 512,
+    "mentions_new_tool": 0,
+    "tool_order_change": 109,
+    "action_change": 161,
+    "answer_string_change": 49,
+    "new_repeated_identical": 127,
+    "old_repeated_identical": 116
+  },
+  "first_action": [
+    {
+      "answer_visual_question": 178,
+      "inspect_region": 33,
+      "classify_image": 42,
+      "localize_region": 1,
+      "analyze_image_quality": 2
+    },
+    {
+      "answer_visual_question": 154,
+      "inspect_region": 90,
+      "classify_image": 12
+    }
+  ],
+  "total_tools": [
+    {
+      "answer_visual_question": 405,
+      "inspect_region": 55,
+      "classify_image": 45,
+      "localize_region": 3,
+      "analyze_image_quality": 2,
+      "segmentation": 1
+    },
+    {
+      "answer_visual_question": 349,
+      "inspect_region": 124,
+      "classify_image": 12
+    }
+  ]
+}
