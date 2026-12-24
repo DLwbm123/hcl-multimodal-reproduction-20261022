@@ -1,0 +1,32 @@
+{
+  "visual": {
+    "known_n": 35,
+    "known_old": 26,
+    "known_new": 33,
+    "known_majority": 19,
+    "other_n": 3,
+    "other_old": 0,
+    "other_new": 3,
+    "other_majority": 2,
+    "other_gain": 3,
+    "known_loss": 1,
+    "other_gain_against_prior": 1,
+    "known_gain": 8,
+    "known_gain_against_prior": 6
+  },
+  "stable": {
+    "known_n": 40,
+    "known_old": 33,
+    "known_new": 38,
+    "known_majority": 28,
+    "other_n": 41,
+    "other_old": 0,
+    "other_new": 39,
+    "other_majority": 29,
+    "other_gain": 39,
+    "known_loss": 1,
+    "known_gain": 6,
+    "other_gain_against_prior": 10,
+    "known_gain_against_prior": 5
+  }
+}
