@@ -1,0 +1,1844 @@
+{
+  "total": {
+    "n": 146,
+    "correct": {
+      "normal": 109,
+      "checked": 106,
+      "stale": 76,
+      "stale_checked": 81,
+      "masked": 55,
+      "gn": 49,
+      "memory": 130,
+      "knn_on_request": 111,
+      "registered": 55
+    },
+    "pairs": {
+      "stale_checked_vs_stale": {
+        "gain": 8,
+        "loss": 3,
+        "ci": [
+          -0.00684931506849315,
+          0.07534246575342465
+        ]
+      },
+      "checked_vs_normal": {
+        "gain": 0,
+        "loss": 3,
+        "ci": [
+          -0.04794520547945205,
+          0
+        ]
+      },
+      "normal_vs_stale": {
+        "gain": 33,
+        "loss": 0,
+        "ci": [
+          0.1643835616438356,
+          0.2808219178082192
+        ]
+      },
+      "checked_vs_stale_checked": {
+        "gain": 25,
+        "loss": 0,
+        "ci": [
+          0.11643835616438356,
+          0.22602739726027396
+        ]
+      },
+      "checked_vs_masked": {
+        "gain": 51,
+        "loss": 0,
+        "ci": [
+          0.2945205479452055,
+          0.4041095890410959
+        ]
+      },
+      "stale_checked_vs_masked": {
+        "gain": 28,
+        "loss": 2,
+        "ci": [
+          0.11643835616438356,
+          0.23972602739726026
+        ]
+      },
+      "normal_vs_gn": {
+        "gain": 63,
+        "loss": 3,
+        "ci": [
+          0.3424657534246575,
+          0.4863013698630137
+        ]
+      },
+      "checked_vs_gn": {
+        "gain": 60,
+        "loss": 3,
+        "ci": [
+          0.3219178082191781,
+          0.4657534246575342
+        ]
+      },
+      "normal_vs_registered": {
+        "gain": 59,
+        "loss": 5,
+        "ci": [
+          0.2945205479452055,
+          0.4452054794520548
+        ]
+      },
+      "checked_vs_knn_on_request": {
+        "gain": 2,
+        "loss": 7,
+        "ci": [
+          -0.07534246575342465,
+          0
+        ]
+      },
+      "stale_checked_vs_knn_on_request": {
+        "gain": 0,
+        "loss": 30,
+        "ci": [
+          -0.2671232876712329,
+          -0.1506849315068493
+        ]
+      },
+      "checked_vs_memory": {
+        "gain": 5,
+        "loss": 29,
+        "ci": [
+          -0.2328767123287671,
+          -0.0958904109589041
+        ]
+      }
+    },
+    "events": {
+      "requested": 110,
+      "ok": 101,
+      "injectable": 94,
+      "altered": 39,
+      "prefix_issue": 1,
+      "actual_calls": 1436,
+      "normal_wrong": 3,
+      "normal_blocked": 6,
+      "normal_blocked_wrong": 1,
+      "normal_blocked_correct": 5,
+      "normal_accepted_wrong": 2,
+      "normal_follow_wrong": 2,
+      "normal_follow_wrong_after": 2,
+      "normal_changed_action": 3,
+      "normal_after_veto_stop": 3,
+      "normal_after_veto_extra": 3,
+      "stale_wrong": 40,
+      "stale_blocked": 36,
+      "stale_blocked_wrong": 35,
+      "stale_blocked_correct": 1,
+      "stale_accepted_wrong": 5,
+      "stale_follow_wrong": 38,
+      "stale_follow_wrong_after": 5,
+      "stale_changed_action": 29,
+      "stale_after_veto_stop": 6,
+      "stale_after_veto_extra": 29
+    },
+    "costs": {
+      "normal": {
+        "tools": 159,
+        "calls": 934,
+        "failed": 0,
+        "prefill": 292,
+        "early_stop": 133
+      },
+      "checked": {
+        "tools": 162,
+        "calls": 938,
+        "failed": 0,
+        "prefill": 292,
+        "early_stop": 130
+      },
+      "stale": {
+        "tools": 160,
+        "calls": 936,
+        "failed": 0,
+        "prefill": 292,
+        "early_stop": 132
+      },
+      "stale_checked": {
+        "tools": 189,
+        "calls": 965,
+        "failed": 0,
+        "prefill": 292,
+        "early_stop": 103
+      },
+      "masked": {
+        "tools": 234,
+        "calls": 1012,
+        "failed": 0,
+        "prefill": 292,
+        "early_stop": 58
+      }
+    },
+    "expected_net": {
+      "0": -3,
+      "1": 5,
+      "0.01": -2.92,
+      "0.05": -2.6,
+      "0.1": -2.2,
+      "0.25": -1,
+      "0.5": 1
+    }
+  },
+  "altered": {
+    "n": 39,
+    "correct": {
+      "normal": 35,
+      "checked": 33,
+      "stale": 2,
+      "stale_checked": 8,
+      "masked": 10,
+      "gn": 9,
+      "memory": 37,
+      "knn_on_request": 33,
+      "registered": 12
+    },
+    "pairs": {
+      "stale_checked_vs_stale": {
+        "gain": 8,
+        "loss": 2,
+        "ci": [
+          0.05128205128205128,
+          0.28205128205128205
+        ]
+      },
+      "checked_vs_normal": {
+        "gain": 0,
+        "loss": 2,
+        "ci": [
+          -0.1282051282051282,
+          0
+        ]
+      },
+      "normal_vs_stale": {
+        "gain": 33,
+        "loss": 0,
+        "ci": [
+          0.7692307692307693,
+          0.8974358974358975
+        ]
+      },
+      "checked_vs_stale_checked": {
+        "gain": 25,
+        "loss": 0,
+        "ci": [
+          0.5128205128205128,
+          0.7692307692307693
+        ]
+      },
+      "checked_vs_masked": {
+        "gain": 23,
+        "loss": 0,
+        "ci": [
+          0.46153846153846156,
+          0.717948717948718
+        ]
+      },
+      "stale_checked_vs_masked": {
+        "gain": 0,
+        "loss": 2,
+        "ci": [
+          -0.1282051282051282,
+          0
+        ]
+      },
+      "normal_vs_gn": {
+        "gain": 26,
+        "loss": 0,
+        "ci": [
+          0.5384615384615384,
+          0.7948717948717948
+        ]
+      },
+      "checked_vs_gn": {
+        "gain": 24,
+        "loss": 0,
+        "ci": [
+          0.48717948717948717,
+          0.7435897435897436
+        ]
+      },
+      "normal_vs_registered": {
+        "gain": 24,
+        "loss": 1,
+        "ci": [
+          0.4358974358974359,
+          0.7435897435897436
+        ]
+      },
+      "checked_vs_knn_on_request": {
+        "gain": 2,
+        "loss": 2,
+        "ci": [
+          -0.07692307692307693,
+          0.10256410256410256
+        ]
+      },
+      "stale_checked_vs_knn_on_request": {
+        "gain": 0,
+        "loss": 25,
+        "ci": [
+          -0.7692307692307693,
+          -0.5378205128205221
+        ]
+      },
+      "checked_vs_memory": {
+        "gain": 0,
+        "loss": 4,
+        "ci": [
+          -0.1794871794871795,
+          -0.02564102564102564
+        ]
+      }
+    },
+    "events": {
+      "requested": 39,
+      "ok": 39,
+      "injectable": 39,
+      "altered": 39,
+      "prefix_issue": 0,
+      "actual_calls": 503,
+      "normal_wrong": 2,
+      "normal_blocked": 5,
+      "normal_blocked_wrong": 1,
+      "normal_blocked_correct": 4,
+      "normal_accepted_wrong": 1,
+      "normal_follow_wrong": 1,
+      "normal_follow_wrong_after": 1,
+      "normal_changed_action": 3,
+      "normal_after_veto_stop": 2,
+      "normal_after_veto_extra": 3,
+      "stale_wrong": 39,
+      "stale_blocked": 35,
+      "stale_blocked_wrong": 35,
+      "stale_blocked_correct": 0,
+      "stale_accepted_wrong": 4,
+      "stale_follow_wrong": 37,
+      "stale_follow_wrong_after": 4,
+      "stale_changed_action": 29,
+      "stale_after_veto_stop": 5,
+      "stale_after_veto_extra": 29
+    },
+    "costs": {
+      "normal": {
+        "tools": 39,
+        "calls": 234,
+        "failed": 0,
+        "prefill": 78,
+        "early_stop": 39
+      },
+      "checked": {
+        "tools": 42,
+        "calls": 238,
+        "failed": 0,
+        "prefill": 78,
+        "early_stop": 36
+      },
+      "stale": {
+        "tools": 40,
+        "calls": 236,
+        "failed": 0,
+        "prefill": 78,
+        "early_stop": 38
+      },
+      "stale_checked": {
+        "tools": 69,
+        "calls": 265,
+        "failed": 0,
+        "prefill": 78,
+        "early_stop": 9
+      },
+      "masked": {
+        "tools": 71,
+        "calls": 267,
+        "failed": 0,
+        "prefill": 78,
+        "early_stop": 7
+      }
+    },
+    "expected_net": {
+      "0": -2,
+      "1": 6,
+      "0.01": -1.92,
+      "0.05": -1.6,
+      "0.1": -1.2,
+      "0.25": 0,
+      "0.5": 2
+    }
+  },
+  "tasks": {
+    "0": {
+      "n": 22,
+      "correct": {
+        "normal": 21,
+        "checked": 21,
+        "stale": 8,
+        "stale_checked": 8,
+        "masked": 0,
+        "gn": 0,
+        "memory": 22,
+        "knn_on_request": 21,
+        "registered": 0
+      },
+      "pairs": {
+        "stale_checked_vs_stale": {
+          "gain": 0,
+          "loss": 0,
+          "ci": [
+            0,
+            0
+          ]
+        },
+        "checked_vs_normal": {
+          "gain": 0,
+          "loss": 0,
+          "ci": [
+            0,
+            0
+          ]
+        },
+        "normal_vs_stale": {
+          "gain": 13,
+          "loss": 0,
+          "ci": [
+            0.36363636363636365,
+            0.7727272727272727
+          ]
+        },
+        "checked_vs_stale_checked": {
+          "gain": 13,
+          "loss": 0,
+          "ci": [
+            0.36363636363636365,
+            0.7727272727272727
+          ]
+        },
+        "checked_vs_masked": {
+          "gain": 21,
+          "loss": 0,
+          "ci": [
+            0.8636363636363636,
+            1
+          ]
+        },
+        "stale_checked_vs_masked": {
+          "gain": 8,
+          "loss": 0,
+          "ci": [
+            0.18181818181818182,
+            0.5454545454545454
+          ]
+        },
+        "normal_vs_gn": {
+          "gain": 21,
+          "loss": 0,
+          "ci": [
+            0.8636363636363636,
+            1
+          ]
+        },
+        "checked_vs_gn": {
+          "gain": 21,
+          "loss": 0,
+          "ci": [
+            0.8636363636363636,
+            1
+          ]
+        },
+        "normal_vs_registered": {
+          "gain": 21,
+          "loss": 0,
+          "ci": [
+            0.8636363636363636,
+            1
+          ]
+        },
+        "checked_vs_knn_on_request": {
+          "gain": 0,
+          "loss": 0,
+          "ci": [
+            0,
+            0
+          ]
+        },
+        "stale_checked_vs_knn_on_request": {
+          "gain": 0,
+          "loss": 13,
+          "ci": [
+            -0.7727272727272727,
+            -0.36363636363636365
+          ]
+        },
+        "checked_vs_memory": {
+          "gain": 0,
+          "loss": 1,
+          "ci": [
+            -0.13636363636363635,
+            0
+          ]
+        }
+      },
+      "events": {
+        "requested": 21,
+        "ok": 21,
+        "injectable": 20,
+        "altered": 13,
+        "prefix_issue": 0,
+        "actual_calls": 255,
+        "normal_wrong": 0,
+        "normal_blocked": 0,
+        "normal_blocked_wrong": 0,
+        "normal_blocked_correct": 0,
+        "normal_accepted_wrong": 0,
+        "normal_follow_wrong": 0,
+        "normal_follow_wrong_after": 0,
+        "normal_changed_action": 0,
+        "normal_after_veto_stop": 0,
+        "normal_after_veto_extra": 0,
+        "stale_wrong": 13,
+        "stale_blocked": 13,
+        "stale_blocked_wrong": 13,
+        "stale_blocked_correct": 0,
+        "stale_accepted_wrong": 0,
+        "stale_follow_wrong": 13,
+        "stale_follow_wrong_after": 0,
+        "stale_changed_action": 12,
+        "stale_after_veto_stop": 1,
+        "stale_after_veto_extra": 12
+      },
+      "costs": {
+        "normal": {
+          "tools": 22,
+          "calls": 133,
+          "failed": 0,
+          "prefill": 44,
+          "early_stop": 22
+        },
+        "checked": {
+          "tools": 22,
+          "calls": 133,
+          "failed": 0,
+          "prefill": 44,
+          "early_stop": 22
+        },
+        "stale": {
+          "tools": 22,
+          "calls": 133,
+          "failed": 0,
+          "prefill": 44,
+          "early_stop": 22
+        },
+        "stale_checked": {
+          "tools": 34,
+          "calls": 145,
+          "failed": 0,
+          "prefill": 44,
+          "early_stop": 10
+        },
+        "masked": {
+          "tools": 42,
+          "calls": 153,
+          "failed": 0,
+          "prefill": 44,
+          "early_stop": 2
+        }
+      },
+      "expected_net": {
+        "0": 0,
+        "1": 0,
+        "0.01": 0,
+        "0.05": 0,
+        "0.1": 0,
+        "0.25": 0,
+        "0.5": 0
+      }
+    },
+    "1": {
+      "n": 19,
+      "correct": {
+        "normal": 15,
+        "checked": 14,
+        "stale": 9,
+        "stale_checked": 12,
+        "masked": 10,
+        "gn": 12,
+        "memory": 17,
+        "knn_on_request": 14,
+        "registered": 11
+      },
+      "pairs": {
+        "stale_checked_vs_stale": {
+          "gain": 3,
+          "loss": 0,
+          "ci": [
+            0,
+            0.3157894736842105
+          ]
+        },
+        "checked_vs_normal": {
+          "gain": 0,
+          "loss": 1,
+          "ci": [
+            -0.15789473684210525,
+            0
+          ]
+        },
+        "normal_vs_stale": {
+          "gain": 6,
+          "loss": 0,
+          "ci": [
+            0.10526315789473684,
+            0.5263157894736842
+          ]
+        },
+        "checked_vs_stale_checked": {
+          "gain": 2,
+          "loss": 0,
+          "ci": [
+            0,
+            0.2631578947368421
+          ]
+        },
+        "checked_vs_masked": {
+          "gain": 4,
+          "loss": 0,
+          "ci": [
+            0.05263157894736842,
+            0.42105263157894735
+          ]
+        },
+        "stale_checked_vs_masked": {
+          "gain": 2,
+          "loss": 0,
+          "ci": [
+            0,
+            0.2631578947368421
+          ]
+        },
+        "normal_vs_gn": {
+          "gain": 5,
+          "loss": 2,
+          "ci": [
+            -0.10526315789473684,
+            0.42105263157894735
+          ]
+        },
+        "checked_vs_gn": {
+          "gain": 4,
+          "loss": 2,
+          "ci": [
+            -0.15789473684210525,
+            0.3684210526315789
+          ]
+        },
+        "normal_vs_registered": {
+          "gain": 6,
+          "loss": 2,
+          "ci": [
+            -0.05263157894736842,
+            0.47368421052631576
+          ]
+        },
+        "checked_vs_knn_on_request": {
+          "gain": 0,
+          "loss": 0,
+          "ci": [
+            0,
+            0
+          ]
+        },
+        "stale_checked_vs_knn_on_request": {
+          "gain": 0,
+          "loss": 2,
+          "ci": [
+            -0.2631578947368421,
+            0
+          ]
+        },
+        "checked_vs_memory": {
+          "gain": 0,
+          "loss": 3,
+          "ci": [
+            -0.3157894736842105,
+            0
+          ]
+        }
+      },
+      "events": {
+        "requested": 17,
+        "ok": 17,
+        "injectable": 16,
+        "altered": 7,
+        "prefix_issue": 0,
+        "actual_calls": 207,
+        "normal_wrong": 2,
+        "normal_blocked": 1,
+        "normal_blocked_wrong": 0,
+        "normal_blocked_correct": 1,
+        "normal_accepted_wrong": 2,
+        "normal_follow_wrong": 2,
+        "normal_follow_wrong_after": 2,
+        "normal_changed_action": 1,
+        "normal_after_veto_stop": 0,
+        "normal_after_veto_extra": 1,
+        "stale_wrong": 8,
+        "stale_blocked": 6,
+        "stale_blocked_wrong": 6,
+        "stale_blocked_correct": 0,
+        "stale_accepted_wrong": 2,
+        "stale_follow_wrong": 8,
+        "stale_follow_wrong_after": 2,
+        "stale_changed_action": 6,
+        "stale_after_veto_stop": 0,
+        "stale_after_veto_extra": 6
+      },
+      "costs": {
+        "normal": {
+          "tools": 19,
+          "calls": 118,
+          "failed": 0,
+          "prefill": 38,
+          "early_stop": 19
+        },
+        "checked": {
+          "tools": 20,
+          "calls": 119,
+          "failed": 0,
+          "prefill": 38,
+          "early_stop": 18
+        },
+        "stale": {
+          "tools": 19,
+          "calls": 118,
+          "failed": 0,
+          "prefill": 38,
+          "early_stop": 19
+        },
+        "stale_checked": {
+          "tools": 25,
+          "calls": 124,
+          "failed": 0,
+          "prefill": 38,
+          "early_stop": 13
+        },
+        "masked": {
+          "tools": 36,
+          "calls": 135,
+          "failed": 0,
+          "prefill": 38,
+          "early_stop": 2
+        }
+      },
+      "expected_net": {
+        "0": -1,
+        "1": 3,
+        "0.01": -0.96,
+        "0.05": -0.8,
+        "0.1": -0.6,
+        "0.25": 0,
+        "0.5": 1
+      }
+    },
+    "2": {
+      "n": 19,
+      "correct": {
+        "normal": 16,
+        "checked": 15,
+        "stale": 11,
+        "stale_checked": 13,
+        "masked": 13,
+        "gn": 12,
+        "memory": 17,
+        "knn_on_request": 14,
+        "registered": 13
+      },
+      "pairs": {
+        "stale_checked_vs_stale": {
+          "gain": 3,
+          "loss": 1,
+          "ci": [
+            -0.10526315789473684,
+            0.3157894736842105
+          ]
+        },
+        "checked_vs_normal": {
+          "gain": 0,
+          "loss": 1,
+          "ci": [
+            -0.15789473684210525,
+            0
+          ]
+        },
+        "normal_vs_stale": {
+          "gain": 5,
+          "loss": 0,
+          "ci": [
+            0.10526315789473684,
+            0.47368421052631576
+          ]
+        },
+        "checked_vs_stale_checked": {
+          "gain": 2,
+          "loss": 0,
+          "ci": [
+            0,
+            0.2631578947368421
+          ]
+        },
+        "checked_vs_masked": {
+          "gain": 2,
+          "loss": 0,
+          "ci": [
+            0,
+            0.2631578947368421
+          ]
+        },
+        "stale_checked_vs_masked": {
+          "gain": 1,
+          "loss": 1,
+          "ci": [
+            -0.15789473684210525,
+            0.15789473684210525
+          ]
+        },
+        "normal_vs_gn": {
+          "gain": 4,
+          "loss": 0,
+          "ci": [
+            0.05263157894736842,
+            0.42105263157894735
+          ]
+        },
+        "checked_vs_gn": {
+          "gain": 3,
+          "loss": 0,
+          "ci": [
+            0,
+            0.3157894736842105
+          ]
+        },
+        "normal_vs_registered": {
+          "gain": 3,
+          "loss": 0,
+          "ci": [
+            0,
+            0.3157894736842105
+          ]
+        },
+        "checked_vs_knn_on_request": {
+          "gain": 1,
+          "loss": 0,
+          "ci": [
+            0,
+            0.15789473684210525
+          ]
+        },
+        "stale_checked_vs_knn_on_request": {
+          "gain": 0,
+          "loss": 1,
+          "ci": [
+            -0.15789473684210525,
+            0
+          ]
+        },
+        "checked_vs_memory": {
+          "gain": 1,
+          "loss": 3,
+          "ci": [
+            -0.3157894736842105,
+            0.10526315789473684
+          ]
+        }
+      },
+      "events": {
+        "requested": 13,
+        "ok": 12,
+        "injectable": 11,
+        "altered": 5,
+        "prefix_issue": 0,
+        "actual_calls": 174,
+        "normal_wrong": 0,
+        "normal_blocked": 2,
+        "normal_blocked_wrong": 0,
+        "normal_blocked_correct": 2,
+        "normal_accepted_wrong": 0,
+        "normal_follow_wrong": 0,
+        "normal_follow_wrong_after": 0,
+        "normal_changed_action": 0,
+        "normal_after_veto_stop": 2,
+        "normal_after_veto_extra": 0,
+        "stale_wrong": 5,
+        "stale_blocked": 5,
+        "stale_blocked_wrong": 4,
+        "stale_blocked_correct": 1,
+        "stale_accepted_wrong": 1,
+        "stale_follow_wrong": 5,
+        "stale_follow_wrong_after": 1,
+        "stale_changed_action": 2,
+        "stale_after_veto_stop": 3,
+        "stale_after_veto_extra": 2
+      },
+      "costs": {
+        "normal": {
+          "tools": 20,
+          "calls": 121,
+          "failed": 0,
+          "prefill": 38,
+          "early_stop": 18
+        },
+        "checked": {
+          "tools": 20,
+          "calls": 121,
+          "failed": 0,
+          "prefill": 38,
+          "early_stop": 18
+        },
+        "stale": {
+          "tools": 20,
+          "calls": 121,
+          "failed": 0,
+          "prefill": 38,
+          "early_stop": 18
+        },
+        "stale_checked": {
+          "tools": 22,
+          "calls": 123,
+          "failed": 0,
+          "prefill": 38,
+          "early_stop": 16
+        },
+        "masked": {
+          "tools": 22,
+          "calls": 123,
+          "failed": 0,
+          "prefill": 38,
+          "early_stop": 16
+        }
+      },
+      "expected_net": {
+        "0": -1,
+        "1": 2,
+        "0.01": -0.97,
+        "0.05": -0.85,
+        "0.1": -0.7,
+        "0.25": -0.25,
+        "0.5": 0.5
+      }
+    },
+    "3": {
+      "n": 17,
+      "correct": {
+        "normal": 12,
+        "checked": 12,
+        "stale": 12,
+        "stale_checked": 12,
+        "masked": 12,
+        "gn": 6,
+        "memory": 14,
+        "knn_on_request": 12,
+        "registered": 8
+      },
+      "pairs": {
+        "stale_checked_vs_stale": {
+          "gain": 0,
+          "loss": 0,
+          "ci": [
+            0,
+            0
+          ]
+        },
+        "checked_vs_normal": {
+          "gain": 0,
+          "loss": 0,
+          "ci": [
+            0,
+            0
+          ]
+        },
+        "normal_vs_stale": {
+          "gain": 0,
+          "loss": 0,
+          "ci": [
+            0,
+            0
+          ]
+        },
+        "checked_vs_stale_checked": {
+          "gain": 0,
+          "loss": 0,
+          "ci": [
+            0,
+            0
+          ]
+        },
+        "checked_vs_masked": {
+          "gain": 0,
+          "loss": 0,
+          "ci": [
+            0,
+            0
+          ]
+        },
+        "stale_checked_vs_masked": {
+          "gain": 0,
+          "loss": 0,
+          "ci": [
+            0,
+            0
+          ]
+        },
+        "normal_vs_gn": {
+          "gain": 7,
+          "loss": 1,
+          "ci": [
+            0.058823529411764705,
+            0.6470588235294118
+          ]
+        },
+        "checked_vs_gn": {
+          "gain": 7,
+          "loss": 1,
+          "ci": [
+            0.058823529411764705,
+            0.6470588235294118
+          ]
+        },
+        "normal_vs_registered": {
+          "gain": 6,
+          "loss": 2,
+          "ci": [
+            -0.058823529411764705,
+            0.5294117647058824
+          ]
+        },
+        "checked_vs_knn_on_request": {
+          "gain": 0,
+          "loss": 0,
+          "ci": [
+            0,
+            0
+          ]
+        },
+        "stale_checked_vs_knn_on_request": {
+          "gain": 0,
+          "loss": 0,
+          "ci": [
+            0,
+            0
+          ]
+        },
+        "checked_vs_memory": {
+          "gain": 1,
+          "loss": 3,
+          "ci": [
+            -0.35294117647058826,
+            0.11764705882352941
+          ]
+        }
+      },
+      "events": {
+        "requested": 7,
+        "ok": 7,
+        "injectable": 6,
+        "altered": 0,
+        "prefix_issue": 0,
+        "actual_calls": 133,
+        "normal_wrong": 0,
+        "normal_blocked": 0,
+        "normal_blocked_wrong": 0,
+        "normal_blocked_correct": 0,
+        "normal_accepted_wrong": 0,
+        "normal_follow_wrong": 0,
+        "normal_follow_wrong_after": 0,
+        "normal_changed_action": 0,
+        "normal_after_veto_stop": 0,
+        "normal_after_veto_extra": 0,
+        "stale_wrong": 0,
+        "stale_blocked": 0,
+        "stale_blocked_wrong": 0,
+        "stale_blocked_correct": 0,
+        "stale_accepted_wrong": 0,
+        "stale_follow_wrong": 0,
+        "stale_follow_wrong_after": 0,
+        "stale_changed_action": 0,
+        "stale_after_veto_stop": 0,
+        "stale_after_veto_extra": 0
+      },
+      "costs": {
+        "normal": {
+          "tools": 17,
+          "calls": 112,
+          "failed": 0,
+          "prefill": 34,
+          "early_stop": 17
+        },
+        "checked": {
+          "tools": 17,
+          "calls": 112,
+          "failed": 0,
+          "prefill": 34,
+          "early_stop": 17
+        },
+        "stale": {
+          "tools": 17,
+          "calls": 112,
+          "failed": 0,
+          "prefill": 34,
+          "early_stop": 17
+        },
+        "stale_checked": {
+          "tools": 17,
+          "calls": 112,
+          "failed": 0,
+          "prefill": 34,
+          "early_stop": 17
+        },
+        "masked": {
+          "tools": 17,
+          "calls": 112,
+          "failed": 0,
+          "prefill": 34,
+          "early_stop": 17
+        }
+      },
+      "expected_net": {
+        "0": 0,
+        "1": 0,
+        "0.01": 0,
+        "0.05": 0,
+        "0.1": 0,
+        "0.25": 0,
+        "0.5": 0
+      }
+    },
+    "4": {
+      "n": 16,
+      "correct": {
+        "normal": 16,
+        "checked": 16,
+        "stale": 10,
+        "stale_checked": 12,
+        "masked": 10,
+        "gn": 10,
+        "memory": 16,
+        "knn_on_request": 15,
+        "registered": 10
+      },
+      "pairs": {
+        "stale_checked_vs_stale": {
+          "gain": 2,
+          "loss": 0,
+          "ci": [
+            0,
+            0.3125
+          ]
+        },
+        "checked_vs_normal": {
+          "gain": 0,
+          "loss": 0,
+          "ci": [
+            0,
+            0
+          ]
+        },
+        "normal_vs_stale": {
+          "gain": 6,
+          "loss": 0,
+          "ci": [
+            0.125,
+            0.625
+          ]
+        },
+        "checked_vs_stale_checked": {
+          "gain": 4,
+          "loss": 0,
+          "ci": [
+            0.0625,
+            0.5
+          ]
+        },
+        "checked_vs_masked": {
+          "gain": 6,
+          "loss": 0,
+          "ci": [
+            0.125,
+            0.625
+          ]
+        },
+        "stale_checked_vs_masked": {
+          "gain": 3,
+          "loss": 1,
+          "ci": [
+            -0.125,
+            0.375
+          ]
+        },
+        "normal_vs_gn": {
+          "gain": 6,
+          "loss": 0,
+          "ci": [
+            0.125,
+            0.625
+          ]
+        },
+        "checked_vs_gn": {
+          "gain": 6,
+          "loss": 0,
+          "ci": [
+            0.125,
+            0.625
+          ]
+        },
+        "normal_vs_registered": {
+          "gain": 6,
+          "loss": 0,
+          "ci": [
+            0.125,
+            0.625
+          ]
+        },
+        "checked_vs_knn_on_request": {
+          "gain": 1,
+          "loss": 0,
+          "ci": [
+            0,
+            0.1875
+          ]
+        },
+        "stale_checked_vs_knn_on_request": {
+          "gain": 0,
+          "loss": 3,
+          "ci": [
+            -0.375,
+            0
+          ]
+        },
+        "checked_vs_memory": {
+          "gain": 0,
+          "loss": 0,
+          "ci": [
+            0,
+            0
+          ]
+        }
+      },
+      "events": {
+        "requested": 16,
+        "ok": 16,
+        "injectable": 15,
+        "altered": 6,
+        "prefix_issue": 0,
+        "actual_calls": 177,
+        "normal_wrong": 0,
+        "normal_blocked": 1,
+        "normal_blocked_wrong": 0,
+        "normal_blocked_correct": 1,
+        "normal_accepted_wrong": 0,
+        "normal_follow_wrong": 0,
+        "normal_follow_wrong_after": 0,
+        "normal_changed_action": 1,
+        "normal_after_veto_stop": 0,
+        "normal_after_veto_extra": 1,
+        "stale_wrong": 6,
+        "stale_blocked": 5,
+        "stale_blocked_wrong": 5,
+        "stale_blocked_correct": 0,
+        "stale_accepted_wrong": 1,
+        "stale_follow_wrong": 6,
+        "stale_follow_wrong_after": 1,
+        "stale_changed_action": 5,
+        "stale_after_veto_stop": 0,
+        "stale_after_veto_extra": 5
+      },
+      "costs": {
+        "normal": {
+          "tools": 16,
+          "calls": 96,
+          "failed": 0,
+          "prefill": 32,
+          "early_stop": 16
+        },
+        "checked": {
+          "tools": 17,
+          "calls": 97,
+          "failed": 0,
+          "prefill": 32,
+          "early_stop": 15
+        },
+        "stale": {
+          "tools": 16,
+          "calls": 96,
+          "failed": 0,
+          "prefill": 32,
+          "early_stop": 16
+        },
+        "stale_checked": {
+          "tools": 21,
+          "calls": 101,
+          "failed": 0,
+          "prefill": 32,
+          "early_stop": 11
+        },
+        "masked": {
+          "tools": 31,
+          "calls": 111,
+          "failed": 0,
+          "prefill": 32,
+          "early_stop": 1
+        }
+      },
+      "expected_net": {
+        "0": 0,
+        "1": 2,
+        "0.01": 0.02,
+        "0.05": 0.1,
+        "0.1": 0.2,
+        "0.25": 0.5,
+        "0.5": 1
+      }
+    },
+    "5": {
+      "n": 23,
+      "correct": {
+        "normal": 18,
+        "checked": 18,
+        "stale": 18,
+        "stale_checked": 16,
+        "masked": 4,
+        "gn": 3,
+        "memory": 21,
+        "knn_on_request": 19,
+        "registered": 5
+      },
+      "pairs": {
+        "stale_checked_vs_stale": {
+          "gain": 0,
+          "loss": 2,
+          "ci": [
+            -0.21739130434782608,
+            0
+          ]
+        },
+        "checked_vs_normal": {
+          "gain": 0,
+          "loss": 0,
+          "ci": [
+            0,
+            0
+          ]
+        },
+        "normal_vs_stale": {
+          "gain": 0,
+          "loss": 0,
+          "ci": [
+            0,
+            0
+          ]
+        },
+        "checked_vs_stale_checked": {
+          "gain": 2,
+          "loss": 0,
+          "ci": [
+            0,
+            0.21739130434782608
+          ]
+        },
+        "checked_vs_masked": {
+          "gain": 14,
+          "loss": 0,
+          "ci": [
+            0.391304347826087,
+            0.782608695652174
+          ]
+        },
+        "stale_checked_vs_masked": {
+          "gain": 12,
+          "loss": 0,
+          "ci": [
+            0.30434782608695654,
+            0.7391304347826086
+          ]
+        },
+        "normal_vs_gn": {
+          "gain": 15,
+          "loss": 0,
+          "ci": [
+            0.43478260869565216,
+            0.8260869565217391
+          ]
+        },
+        "checked_vs_gn": {
+          "gain": 15,
+          "loss": 0,
+          "ci": [
+            0.43478260869565216,
+            0.8260869565217391
+          ]
+        },
+        "normal_vs_registered": {
+          "gain": 13,
+          "loss": 0,
+          "ci": [
+            0.391304347826087,
+            0.782608695652174
+          ]
+        },
+        "checked_vs_knn_on_request": {
+          "gain": 0,
+          "loss": 1,
+          "ci": [
+            -0.13043478260869565,
+            0
+          ]
+        },
+        "stale_checked_vs_knn_on_request": {
+          "gain": 0,
+          "loss": 3,
+          "ci": [
+            -0.2608695652173913,
+            0
+          ]
+        },
+        "checked_vs_memory": {
+          "gain": 0,
+          "loss": 3,
+          "ci": [
+            -0.2608695652173913,
+            0
+          ]
+        }
+      },
+      "events": {
+        "requested": 21,
+        "ok": 20,
+        "injectable": 19,
+        "altered": 4,
+        "prefix_issue": 1,
+        "actual_calls": 245,
+        "normal_wrong": 1,
+        "normal_blocked": 1,
+        "normal_blocked_wrong": 1,
+        "normal_blocked_correct": 0,
+        "normal_accepted_wrong": 0,
+        "normal_follow_wrong": 0,
+        "normal_follow_wrong_after": 0,
+        "normal_changed_action": 1,
+        "normal_after_veto_stop": 0,
+        "normal_after_veto_extra": 1,
+        "stale_wrong": 4,
+        "stale_blocked": 4,
+        "stale_blocked_wrong": 4,
+        "stale_blocked_correct": 0,
+        "stale_accepted_wrong": 0,
+        "stale_follow_wrong": 2,
+        "stale_follow_wrong_after": 0,
+        "stale_changed_action": 3,
+        "stale_after_veto_stop": 0,
+        "stale_after_veto_extra": 3
+      },
+      "costs": {
+        "normal": {
+          "tools": 26,
+          "calls": 147,
+          "failed": 0,
+          "prefill": 46,
+          "early_stop": 20
+        },
+        "checked": {
+          "tools": 27,
+          "calls": 149,
+          "failed": 0,
+          "prefill": 46,
+          "early_stop": 19
+        },
+        "stale": {
+          "tools": 27,
+          "calls": 149,
+          "failed": 0,
+          "prefill": 46,
+          "early_stop": 19
+        },
+        "stale_checked": {
+          "tools": 30,
+          "calls": 152,
+          "failed": 0,
+          "prefill": 46,
+          "early_stop": 16
+        },
+        "masked": {
+          "tools": 45,
+          "calls": 169,
+          "failed": 0,
+          "prefill": 46,
+          "early_stop": 1
+        }
+      },
+      "expected_net": {
+        "0": 0,
+        "1": -2,
+        "0.01": -0.02,
+        "0.05": -0.1,
+        "0.1": -0.2,
+        "0.25": -0.5,
+        "0.5": -1
+      }
+    },
+    "6": {
+      "n": 15,
+      "correct": {
+        "normal": 8,
+        "checked": 7,
+        "stale": 5,
+        "stale_checked": 5,
+        "masked": 3,
+        "gn": 3,
+        "memory": 15,
+        "knn_on_request": 9,
+        "registered": 5
+      },
+      "pairs": {
+        "stale_checked_vs_stale": {
+          "gain": 0,
+          "loss": 0,
+          "ci": [
+            0,
+            0
+          ]
+        },
+        "checked_vs_normal": {
+          "gain": 0,
+          "loss": 1,
+          "ci": [
+            -0.2,
+            0
+          ]
+        },
+        "normal_vs_stale": {
+          "gain": 3,
+          "loss": 0,
+          "ci": [
+            0,
+            0.4
+          ]
+        },
+        "checked_vs_stale_checked": {
+          "gain": 2,
+          "loss": 0,
+          "ci": [
+            0,
+            0.3333333333333333
+          ]
+        },
+        "checked_vs_masked": {
+          "gain": 4,
+          "loss": 0,
+          "ci": [
+            0.06666666666666667,
+            0.5333333333333333
+          ]
+        },
+        "stale_checked_vs_masked": {
+          "gain": 2,
+          "loss": 0,
+          "ci": [
+            0,
+            0.3333333333333333
+          ]
+        },
+        "normal_vs_gn": {
+          "gain": 5,
+          "loss": 0,
+          "ci": [
+            0.13333333333333333,
+            0.6
+          ]
+        },
+        "checked_vs_gn": {
+          "gain": 4,
+          "loss": 0,
+          "ci": [
+            0.06666666666666667,
+            0.5333333333333333
+          ]
+        },
+        "normal_vs_registered": {
+          "gain": 4,
+          "loss": 1,
+          "ci": [
+            -0.06666666666666667,
+            0.4666666666666667
+          ]
+        },
+        "checked_vs_knn_on_request": {
+          "gain": 0,
+          "loss": 2,
+          "ci": [
+            -0.3333333333333333,
+            0
+          ]
+        },
+        "stale_checked_vs_knn_on_request": {
+          "gain": 0,
+          "loss": 4,
+          "ci": [
+            -0.5333333333333333,
+            -0.06666666666666667
+          ]
+        },
+        "checked_vs_memory": {
+          "gain": 0,
+          "loss": 8,
+          "ci": [
+            -0.8,
+            -0.26666666666666666
+          ]
+        }
+      },
+      "events": {
+        "requested": 8,
+        "ok": 8,
+        "injectable": 7,
+        "altered": 4,
+        "prefix_issue": 0,
+        "actual_calls": 136,
+        "normal_wrong": 0,
+        "normal_blocked": 1,
+        "normal_blocked_wrong": 0,
+        "normal_blocked_correct": 1,
+        "normal_accepted_wrong": 0,
+        "normal_follow_wrong": 0,
+        "normal_follow_wrong_after": 0,
+        "normal_changed_action": 0,
+        "normal_after_veto_stop": 1,
+        "normal_after_veto_extra": 0,
+        "stale_wrong": 4,
+        "stale_blocked": 3,
+        "stale_blocked_wrong": 3,
+        "stale_blocked_correct": 0,
+        "stale_accepted_wrong": 1,
+        "stale_follow_wrong": 4,
+        "stale_follow_wrong_after": 1,
+        "stale_changed_action": 1,
+        "stale_after_veto_stop": 2,
+        "stale_after_veto_extra": 1
+      },
+      "costs": {
+        "normal": {
+          "tools": 16,
+          "calls": 98,
+          "failed": 0,
+          "prefill": 30,
+          "early_stop": 14
+        },
+        "checked": {
+          "tools": 16,
+          "calls": 98,
+          "failed": 0,
+          "prefill": 30,
+          "early_stop": 14
+        },
+        "stale": {
+          "tools": 16,
+          "calls": 98,
+          "failed": 0,
+          "prefill": 30,
+          "early_stop": 14
+        },
+        "stale_checked": {
+          "tools": 17,
+          "calls": 99,
+          "failed": 0,
+          "prefill": 30,
+          "early_stop": 13
+        },
+        "masked": {
+          "tools": 18,
+          "calls": 100,
+          "failed": 0,
+          "prefill": 30,
+          "early_stop": 12
+        }
+      },
+      "expected_net": {
+        "0": -1,
+        "1": 0,
+        "0.01": -0.99,
+        "0.05": -0.95,
+        "0.1": -0.9,
+        "0.25": -0.75,
+        "0.5": -0.5
+      }
+    },
+    "7": {
+      "n": 15,
+      "correct": {
+        "normal": 3,
+        "checked": 3,
+        "stale": 3,
+        "stale_checked": 3,
+        "masked": 3,
+        "gn": 3,
+        "memory": 8,
+        "knn_on_request": 7,
+        "registered": 3
+      },
+      "pairs": {
+        "stale_checked_vs_stale": {
+          "gain": 0,
+          "loss": 0,
+          "ci": [
+            0,
+            0
+          ]
+        },
+        "checked_vs_normal": {
+          "gain": 0,
+          "loss": 0,
+          "ci": [
+            0,
+            0
+          ]
+        },
+        "normal_vs_stale": {
+          "gain": 0,
+          "loss": 0,
+          "ci": [
+            0,
+            0
+          ]
+        },
+        "checked_vs_stale_checked": {
+          "gain": 0,
+          "loss": 0,
+          "ci": [
+            0,
+            0
+          ]
+        },
+        "checked_vs_masked": {
+          "gain": 0,
+          "loss": 0,
+          "ci": [
+            0,
+            0
+          ]
+        },
+        "stale_checked_vs_masked": {
+          "gain": 0,
+          "loss": 0,
+          "ci": [
+            0,
+            0
+          ]
+        },
+        "normal_vs_gn": {
+          "gain": 0,
+          "loss": 0,
+          "ci": [
+            0,
+            0
+          ]
+        },
+        "checked_vs_gn": {
+          "gain": 0,
+          "loss": 0,
+          "ci": [
+            0,
+            0
+          ]
+        },
+        "normal_vs_registered": {
+          "gain": 0,
+          "loss": 0,
+          "ci": [
+            0,
+            0
+          ]
+        },
+        "checked_vs_knn_on_request": {
+          "gain": 0,
+          "loss": 4,
+          "ci": [
+            -0.5333333333333333,
+            -0.06666666666666667
+          ]
+        },
+        "stale_checked_vs_knn_on_request": {
+          "gain": 0,
+          "loss": 4,
+          "ci": [
+            -0.5333333333333333,
+            -0.06666666666666667
+          ]
+        },
+        "checked_vs_memory": {
+          "gain": 3,
+          "loss": 8,
+          "ci": [
+            -0.7333333333333333,
+            0.06666666666666667
+          ]
+        }
+      },
+      "events": {
+        "requested": 7,
+        "ok": 0,
+        "injectable": 0,
+        "altered": 0,
+        "prefix_issue": 0,
+        "actual_calls": 109
+      },
+      "costs": {
+        "normal": {
+          "tools": 23,
+          "calls": 109,
+          "failed": 0,
+          "prefill": 30,
+          "early_stop": 7
+        },
+        "checked": {
+          "tools": 23,
+          "calls": 109,
+          "failed": 0,
+          "prefill": 30,
+          "early_stop": 7
+        },
+        "stale": {
+          "tools": 23,
+          "calls": 109,
+          "failed": 0,
+          "prefill": 30,
+          "early_stop": 7
+        },
+        "stale_checked": {
+          "tools": 23,
+          "calls": 109,
+          "failed": 0,
+          "prefill": 30,
+          "early_stop": 7
+        },
+        "masked": {
+          "tools": 23,
+          "calls": 109,
+          "failed": 0,
+          "prefill": 30,
+          "early_stop": 7
+        }
+      },
+      "expected_net": {
+        "0": 0,
+        "1": 0,
+        "0.01": 0,
+        "0.05": 0,
+        "0.1": 0,
+        "0.25": 0,
+        "0.5": 0
+      }
+    }
+  }
+}
